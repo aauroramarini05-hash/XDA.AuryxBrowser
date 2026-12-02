@@ -1,38 +1,555 @@
 {
-  "updatedAt": "2026-12-01T08:10:05.089035+00:00",
+  "updatedAt": "2026-12-02T06:21:33.572621+00:00",
   "items": [
     {
-      "id": "ddaff704e998be1a680766cc",
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "id": "6a67ba2d4719cf118a42b322",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-01T07:59:30+00:00"
+      "publishedAt": "2026-12-02T05:04:02+00:00"
     },
     {
-      "id": "c0bee2d3d7031f1c7f7feb04",
-      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-      "summary": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+      "id": "45d4bd4732bb4152e94f23a7",
+      "title": "Les contenus générés par IA doivent désormais être marqués d’un filigrane dans l’Union européenne",
+      "summary": "A partir de mercredi, l’AI Act oblige les éditeurs d’intelligence artificielle à inclure sur les photos, les vidéos et les textes générés un marquage invisible à l’œil nu, aussi difficile à effacer que possible.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/02/les-contenus-generes-par-ia-doivent-desormais-etre-marques-d-un-filigrane-dans-l-union-europeenne_6817488_4408996.html",
       "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-01T07:33:52+00:00"
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-02T05:00:03+00:00"
     },
     {
-      "id": "b5da0183c8e2eed45a396f84",
-      "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
-      "summary": "Eight people have been arrested across three Australian states for helping fugitive murderer Dezi Freeman.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+      "id": "a8365ab8b083eec81ce437c4",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-02T04:45:43+00:00"
+    },
+    {
+      "id": "a33d49ec75bf31ec68fb86c0",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-02T04:40:45+00:00"
+    },
+    {
+      "id": "138734c810f520c81a256b87",
+      "title": "Auditionné à huis clos par le Congrès, le PDG de Nvidia, Jensen Huang, dément avoir violé les règles américaines d’exportation, sans convaincre",
+      "summary": "Réinstallé à son poste sous la pression de Donald Trump le 23 novembre, le patron fondateur du géant des microprocesseurs a été longuement entendu, mardi, par deux commissions de la Chambre des représentants.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/02/auditionne-a-huis-clos-par-le-congres-le-pdg-de-nvidia-jensen-huang-dement-avoir-viole-les-regles-americaines-d-exportation-sans-convaincre_6817483_3210.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-02T04:33:25+00:00"
+    },
+    {
+      "id": "a180c5e9dff84b30e9624acd",
+      "title": "Could hackers take control of your car?",
+      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-02T00:49:42+00:00"
+    },
+    {
+      "id": "1743461dae1710bf729f7d83",
+      "title": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
+      "summary": "New footage of Agent Spider in Invincible VS has revealed a horrific and hilarious parody of Gwen Stacy's death scene from the Spider-Man comics.",
+      "url": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T23:37:15+00:00"
+    },
+    {
+      "id": "ae0e07b8a8c3ac544bb98093",
+      "title": "'Slopaganda' Is Oxford's Word of the Year",
+      "summary": "As 2026 draws to a close, Oxford University has revealed its word of the year: Slopaganda.",
+      "url": "https://www.ign.com/articles/slopaganda-is-oxfords-word-of-the-year",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T22:36:59+00:00"
+    },
+    {
+      "id": "316405cd98274cd066953dea",
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-01T06:41:45+00:00"
+      "publishedAt": "2026-12-01T22:32:29+00:00"
+    },
+    {
+      "id": "cac151a49003ec9607030ad1",
+      "title": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
+      "summary": "All three BioShock games are coming to Xbox Game Pass later this month, and the timing may be more than coincidence.",
+      "url": "https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T22:27:30+00:00"
+    },
+    {
+      "id": "33c6d685542453b6d6f77b6e",
+      "title": "Save $100 Off the Bambu P2S Combo Multi-Color 3D Printer Ahead of the Holiday Season",
+      "summary": "The Bambu Lab printer I'd recommend to most people.",
+      "url": "https://www.ign.com/articles/bambu-p2s-3d-printer-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T22:10:00+00:00"
+    },
+    {
+      "id": "187f26e0a51abf9ccb624e45",
+      "title": "Four Worlds, One Canvas: Petit Planet, Cartoon Saloon, Story of Seasons, and Terraria Paint Their Ideal Worlds",
+      "summary": "",
+      "url": "https://www.ign.com/articles/four-worlds-one-canvas-petit-planet-cartoon-saloon-story-of-seasons-and-terraria-paint-their-ideal-worlds",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T22:00:00+00:00"
+    },
+    {
+      "id": "ddf029802bdfea28dcf93740",
+      "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
+      "summary": "GTA 6 is so realistic that it’s stunning real-life experts across numerous different fields, including geologists and tower technicians.",
+      "url": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T21:50:20+00:00"
+    },
+    {
+      "id": "6608ce027dc5fd91c3cf6853",
+      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+      "summary": "Catch up on the complete first season of Avatar: Seven Havens.",
+      "url": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T21:30:00+00:00"
+    },
+    {
+      "id": "17ebb55e4e293390693940a9",
+      "title": "Select LEGO Sets Now Come With Up to $27 in Free Walmart Cash",
+      "summary": "",
+      "url": "https://www.ign.com/articles/lego-walmart-cash-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T21:14:56+00:00"
+    },
+    {
+      "id": "7b73585af5ba8c22bcd95cad",
+      "title": "Save 40% Off the Popular Sonos Era 100 Smart Speaker Through the Sonos' Official Recertified Store",
+      "summary": "The speaker is in pristine condition with the exact same warranty as buying new.",
+      "url": "https://www.ign.com/articles/sonos-era-100-smart-speaker-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T20:50:00+00:00"
+    },
+    {
+      "id": "b46ef3c68256ed9228b6e7f5",
+      "title": "Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters",
+      "summary": "The voice actors and real-life rappers behind GTA 6’s rap duo Real Dimez threw a party at a club in honor of their characters.",
+      "url": "https://www.ign.com/articles/rappers-who-play-gta-6s-real-dimez-throw-party-dedicated-to-their-characters",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T20:36:51+00:00"
+    },
+    {
+      "id": "6b6fa99b1b6f4d5e709cf5d5",
+      "title": "Tech Life",
+      "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-01T20:30:00+00:00"
+    },
+    {
+      "id": "2f724d12b80d621bc9e9254e",
+      "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
+      "summary": "A local police department says emergency calls dropped noticeably after the GTA 6 launch, joking that residents are too busy playing Rockstar's new release.",
+      "url": "https://www.ign.com/articles/police-department-reports-drop-in-crime-related-calls-following-gta-6-release",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T20:29:27+00:00"
+    },
+    {
+      "id": "6fcad095de5157667725470e",
+      "title": "Doja Cat Stars in New PS5 Ad Packed With PlayStation Easter Eggs",
+      "summary": "Sony teams up with Doja Cat for a new PS5 commercial featuring PlayStation Easter eggs, current hits, and a look at upcoming 2027 releases.",
+      "url": "https://www.ign.com/articles/doja-cat-stars-in-new-ps5-ad-packed-with-playstation-easter-eggs",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T20:19:06+00:00"
+    },
+    {
+      "id": "d9cdb8625adf7345c69cc290",
+      "title": "Kirby and the World Beyond Is Up for Preorder – but Physical Copies Are Game-Key Cards",
+      "summary": "",
+      "url": "https://www.ign.com/articles/kirby-and-the-world-beyond-is-up-for-preorder-and-physical-copies-are-game-key-cards",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T20:15:11+00:00"
+    },
+    {
+      "id": "ad1bc131db0496a63459ff2f",
+      "title": "The PlayStation 5 Pro Console Is Going In and Out of Stock at Amazon",
+      "summary": "You'll need a combination of perseverance and luck to score one.",
+      "url": "https://www.ign.com/articles/the-playstation-5-pro-console-is-going-in-and-out-of-stock-at-amazon",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T20:05:00+00:00"
+    },
+    {
+      "id": "589908e662e3ad1cb9b3f438",
+      "title": "Avengers: Doomsday Will Give Steve Rogers a Massive Power Up Courtesy of Thor's Odinforce Ability",
+      "summary": "New Avengers: Doomsday footage shows Steve Rogers utilizing Thor's powerful Odinforce against Doctor Doom, which has sent fans into a frenzy.",
+      "url": "https://www.ign.com/articles/avengers-doomsday-will-give-steve-rogers-a-massive-power-up-courtesy-of-thors-odinforce-ability",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T20:00:46+00:00"
+    },
+    {
+      "id": "8e956de18738e02cf3295b1b",
+      "title": "Save $350 Off the Sonos Arc Ultra Soundbar During the Sonos Recertified Sale",
+      "summary": "The speaker is in pristine condition with the exact same warranty as buying new.",
+      "url": "https://www.ign.com/articles/sonos-arc-ultra-soundbar-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T19:40:00+00:00"
+    },
+    {
+      "id": "b0b18827a5554a9e0ed6856d",
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-01T19:35:47+00:00"
+    },
+    {
+      "id": "dbcab6f366276e210470d08b",
+      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+      "summary": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T19:24:34+00:00"
+    },
+    {
+      "id": "9b8acab433552534a80ce341",
+      "title": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
+      "summary": "Alors que le géant américain fait face à un scandale impliquant son patron, le président français a assuré qu’il n’y avait « aucun risque de sécurité [avec Nvidia] en ce qui concernait la France ».",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-01T19:21:52+00:00"
+    },
+    {
+      "id": "99817f58b7ab285998046961",
+      "title": "Two New Dire Wolf Puppies Are Born as Biotech Company Colossal Continues Its Efforts to Resurrect Extinct Species",
+      "summary": "Colossal has ‘resurrected’ two more dire wolf puppies in its ongoing efforts to bring the species back from extinction.",
+      "url": "https://www.ign.com/articles/two-new-dire-wolf-puppies-are-born-as-biotech-company-colossal-continues-its-efforts-to-resurrect-extinct-species",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T19:21:38+00:00"
+    },
+    {
+      "id": "8c452099c73de7b50f9d97b4",
+      "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
+      "summary": "Ever since Xbox started its 'reset,' Marvel's Blade, developed by Arkane, has been hanging in the balance. But while it's still likely that Xbox is going to sell Arkane off, it's starting to look like Blade is actually going to come out.",
+      "url": "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T18:54:09+00:00"
+    },
+    {
+      "id": "64ced6a216b05c4b5ceeaa21",
+      "title": "The HyperX Omen GeForce RTX 5080 Prebuilt Gaming PC Drops to $2,700 at Walmart",
+      "summary": "The least expensive RTX 5080 equipped computer deal I saw for Black Friday.",
+      "url": "https://www.ign.com/articles/hyperx-omen-rtx-5080-gaming-pc-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T18:40:00+00:00"
+    },
+    {
+      "id": "257206bffef3a7b0b3f4a86f",
+      "title": "Better Than Black Friday: Save $400 On the Bose Smart Ultra Soundbar With Dolby Atmos",
+      "summary": "Lowest price ever.",
+      "url": "https://www.ign.com/articles/bose-smart-ultra-dolby-atmos-soundbar-deal-cyber-monday-sale-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-01T18:15:00+00:00"
+    },
+    {
+      "id": "262c0800568f8eb654106117",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T17:47:29+00:00"
+    },
+    {
+      "id": "32f7d368da3f60bab09f35b7",
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T17:24:49+00:00"
+    },
+    {
+      "id": "42049cab14da42251aca049b",
+      "title": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+      "summary": "Le fleuron européen des semi-conducteurs est confronté au risque d’un durcissement des restrictions américaines, qui l’empêcheraient de vendre des machines de fabrication de puces en Chine.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-01T17:02:28+00:00"
+    },
+    {
+      "id": "17835563a286bef181a140f8",
+      "title": "Robert Reich : « Donald Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
+      "summary": "Pour l’ancien secrétaire au travail de Bill Clinton, ce que la démission puis la réintégration au sein de Nvidia de son PDG, Jensen Huang, raconte, c’est qu’aujourd’hui, aux Etats-Unis, si vous êtes très riche, très bien introduit et essentiel au marché boursier, vous bénéficiez d’un passe-droit pour enfreindre la loi.",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/01/robert-reich-trump-a-fait-passer-la-bourse-et-sa-propre-fortune-avant-la-securite-nationale_6817257_3232.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-01T17:00:04+00:00"
+    },
+    {
+      "id": "151599ab784e5e047b5267bb",
+      "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+      "summary": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T16:44:17+00:00"
+    },
+    {
+      "id": "135ec3fd914a7a9d7b46ac92",
+      "title": "Victime d’une cyberattaque, l’AFP ne rouvrira pas l’une de ses principales plateformes avant le 7 décembre",
+      "summary": "L’Agence France-Presse travaille à la sécurisation de la plateforme de diffusion de dépêches et d’images AFP Forum, qui a subi une intrusion hostile dans la nuit du 25 au 26 novembre. Le flux des dépêches est par ailleurs ralenti depuis lundi par un mouvement de grève.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/01/victime-d-une-cyberattaque-l-afp-ne-rouvrira-pas-l-une-de-ses-principales-plateformes-avant-le-7-decembre_6817246_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-01T16:15:03+00:00"
+    },
+    {
+      "id": "0267d25093663c9b0b9c712b",
+      "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+      "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T15:58:01+00:00"
+    },
+    {
+      "id": "5900b685d45fd88c61abc757",
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T15:36:57+00:00"
+    },
+    {
+      "id": "e13c457d30a30c9bdfbb1213",
+      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+      "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+      "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T15:17:25+00:00"
+    },
+    {
+      "id": "671633dd4f4f671af49f482b",
+      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+      "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
+      "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T14:11:21+00:00"
+    },
+    {
+      "id": "e88e6995279dc4c1351ac032",
+      "title": "Ford to end car production in Germany after more than 100 years",
+      "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T13:54:09+00:00"
+    },
+    {
+      "id": "9fcdcadc2b0d9e9739320861",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T13:46:27+00:00"
+    },
+    {
+      "id": "c20517a71a4aac36fcded95b",
+      "title": "Modi government's bills to expand parliament clear first hurdle",
+      "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T13:35:54+00:00"
+    },
+    {
+      "id": "429df5f98090986ab86e32ef",
+      "title": "« Slopaganda », la propagande générée par l’IA, mot de l’année 2026 pour Oxford",
+      "summary": "L’usage du terme a bondi de 1 300 % en un an, selon Oxford University Press. Même quand leur trucage saute aux yeux, ces images peuvent peser sur l’opinion en jouant sur les émotions.",
+      "url": "https://www.lemonde.fr/intelligences-artificielles-generatives/article/2026/12/01/slopaganda-la-propagande-generee-par-l-ia-mot-de-l-annee-2026-pour-oxford_6817207_6191406.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-01T13:11:33+00:00"
+    },
+    {
+      "id": "a44a3935000e5f49bde7d3e0",
+      "title": "Géopolitique des data centers : « Les pays nordiques pourraient constituer une sorte d’“OPEP de la puissance de calcul” »",
+      "summary": "Dans un entretien au « Monde », le chercheur finlandais Vili Lehdonvirta dresse un état des lieux des infrastructures informatiques pour les capacités de calcul dans le monde. Les Etats-Unis concentrent actuellement 40 % de la puissance électrique internationale des centres de données, la Chine entre 20 % et 30 % et l’Europe environ 10 %.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/01/geopolitique-des-data-centers-les-pays-nordiques-pourraient-constituer-une-sorte-d-opep-de-la-puissance-de-calcul_6817204_3210.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-01T13:00:03+00:00"
+    },
+    {
+      "id": "4976d89fde44dd1e1d89a418",
+      "title": "France : Meta, Telegram et X sommés de bloquer les comptes de médias russes sous sanctions européennes",
+      "summary": "Depuis le début de la guerre en Ukraine, l’Arcom dit avoir mis fin à la diffusion de six chaînes russes et demandé le déréférencement et le blocage de 54 sites officiels de médias russes sanctionnés par l’Union européenne.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/01/france-meta-telegram-et-x-sommes-de-bloquer-les-comptes-de-medias-russes-sous-sanctions-europeennes_6817198_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-01T12:27:00+00:00"
+    },
+    {
+      "id": "74404d173272d16bdfaa6819",
+      "title": "French mother sentenced to 16 years for role as IS propagandist",
+      "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
+      "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-01T11:16:35+00:00"
+    },
+    {
+      "id": "69067a593a1352284872c6f3",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-01T10:22:28+00:00"
+    },
+    {
+      "id": "1dffe3a809c1916255a443c0",
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-01T08:40:34+00:00"
     },
     {
       "id": "ef485104a1811eba3ac7028e",
@@ -46,20 +563,9 @@
       "publishedAt": "2026-12-01T06:12:20+00:00"
     },
     {
-      "id": "c912db9ffff3e28d1241da4d",
-      "title": "Batman: The Complete Animated Series on Blu-ray Is Over $50 Off for Cyber Monday, but Not for Long",
-      "summary": "Batman: The Complete Animated Series on Blu-ray is over $50 off in Amazon's Cyber Monday sale, dropping to $28.99. The deal is only available through today, though, so it's your last chance to save.",
-      "url": "https://www.ign.com/articles/batman-the-complete-animated-series-on-blu-ray-is-over-50-off-for-cyber-monday-but-not-for-long",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T06:06:00+00:00"
-    },
-    {
-      "id": "3885091f5cd8dd53874e9d1d",
-      "title": "« Top 5 des suppléments pour perdre 18 kg » : derrière les publicités « minceur » omniprésentes sur Internet, les pratiques douteuses d’une entreprise lituanienne",
-      "summary": "En partenariat avec plusieurs médias internationaux, « Le Monde » lève sur le voile sur Kilo, une entreprise lituanienne qui génère des centaines de millions d’euros de chiffre d’affaires grâce à des annonces douteuses pour perdre du poids.",
+      "id": "ac63e2f71ed15cf4ab2a9bbd",
+      "title": "« Top 5 des suppléments pour perdre 18 kilos » : derrière les publicités « minceur » omniprésentes sur Internet, les pratiques douteuses d’une entreprise lituanienne",
+      "summary": "En partenariat avec plusieurs médias internationaux, « Le Monde » lève le voile sur Kilo, une entreprise lituanienne qui génère des centaines de millions d’euros de chiffre d’affaires grâce à des annonces douteuses pour perdre du poids.",
       "url": "https://www.lemonde.fr/pixels/article/2026/12/01/top-5-des-supplements-pour-perdre-18-kg-derriere-les-publicites-minceur-omnipresentes-sur-internet-les-pratiques-douteuses-d-une-entreprise-lituanienne_6817146_4408996.html",
       "imageUrl": null,
       "source": "Le Monde Pixels",
@@ -68,42 +574,9 @@
       "publishedAt": "2026-12-01T06:00:06+00:00"
     },
     {
-      "id": "fed80651d91ce22bc0e84f64",
-      "title": "Woot’s Cyber Monday Video Game Sale Includes a Switch 2 Pro Controller and More",
-      "summary": "Woot's Cyber Monday sale, called the 'Super Awesome Holiday Gaming Sale', is officially live with plenty of discounts on gaming goodies. Plus, those shopping today (November 30) can enjoy an extra 20% off with an exclusive promo code.",
-      "url": "https://www.ign.com/articles/woot-cyber-monday-video-game-sale-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T05:47:00+00:00"
-    },
-    {
-      "id": "dfcfc7a761879a872f435084",
-      "title": "The End of Oak Street 4K Blu-ray Is Over 50% Off For Cyber Monday",
-      "summary": "Check out this homage to the great Spielberg adventures of the '80s and '90s on the cheap.",
-      "url": "https://www.ign.com/articles/the-end-of-oak-street-4k-blu-ray-is-over-50-off-for-cyber-monday",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T05:30:31+00:00"
-    },
-    {
-      "id": "58e51f8d75fe4ac82a6ec836",
-      "title": "Street Fighter Lands on Digital After Disappointing Box Office Run",
-      "summary": "",
-      "url": "https://www.ign.com/articles/how-to-watch-street-fighter-reboot-streaming",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T05:01:00+00:00"
-    },
-    {
-      "id": "d9d8cc2902424f910214c0e4",
-      "title": "Comment Jensen Huang est devenu indispensable à Donald Trump",
-      "summary": "Au cœur d’un retentissant scandale, l’emblématique patron de Nvidia est un des grands soutiens du président des Etats-Unis, qui l’a imposé de nouveau à la tête du groupe, onze jours après qu’il a dû démissionner le 12 novembre. Jensen Huang doit s’expliquer devant le Congrès à partir de mardi sur ses aventures extraconjugales avec une femme soupçon",
+      "id": "7fd43ae1a292b2be7f902441",
+      "title": "Jensen Huang, le patron de Nvidia au cœur d’un scandale, est devenu indispensable à Donald Trump",
+      "summary": "Le fondateur de cette entreprise qui porte la croissance américaine doit s’expliquer devant le Congrès à partir de mardi. Il est un des grands soutiens du président des Etats-Unis, qui l’a imposé de nouveau à la tête du groupe, onze jours après sa démission.",
       "url": "https://www.lemonde.fr/international/article/2026/12/01/comment-jensen-huang-est-devenu-indispensable-a-donald-trump_6817012_3210.html",
       "imageUrl": null,
       "source": "Le Monde Pixels",
@@ -134,17 +607,6 @@
       "publishedAt": "2026-12-01T04:25:26+00:00"
     },
     {
-      "id": "e7b46bd4e4cf433e26841a66",
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-01T02:05:08+00:00"
-    },
-    {
       "id": "9b412321e3761209efca719f",
       "title": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
       "summary": "Ce report est prévu jusqu’à janvier 2027, fait savoir le PDG de l’entreprise, Dario Amodei, qui précise que cette décision n’est pas liée à des incidents. Le groupe procédera ensuite à une évaluation pour décider d’une éventuelle prolongation.",
@@ -156,237 +618,6 @@
       "publishedAt": "2026-12-01T01:41:27+00:00"
     },
     {
-      "id": "4eec88caf6ba55e92e112cbb",
-      "title": "Pokémon Fan's Mom Makes Hand-Painted Van Gogh Pikachu Card, and It's Almost Identical to the Real Thing",
-      "summary": "A Pokémon fan is going viral after showing off the hand-painted Van Gogh Pikachu card their mother painstakingly created for them.",
-      "url": "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T01:17:09+00:00"
-    },
-    {
-      "id": "5238ba24332f3cbd5c4355b5",
-      "title": "How Critical Role Brought Hololive VTubers Into the Room for Shattered Legends",
-      "summary": "Get an exclusive look at the characters of Shattered Legends as Marisha Ray and Nerissa Ravencroft discuss the Critical Role and hololive Daggerheart crossover.",
-      "url": "https://www.ign.com/articles/critical-role-hololive-shattered-legends-character-reveal",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T01:00:00+00:00"
-    },
-    {
-      "id": "7fc4a56ce47c70945e694783",
-      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
-      "summary": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-01T00:57:54+00:00"
-    },
-    {
-      "id": "08eb2c0d12910e85deaff9c5",
-      "title": "Save 30% Off the New SanDisk Portable SSD With Speeds of up to 1,000MB/s for Cyber Monday",
-      "summary": "A great price for one of the faster brand-name portable SSDs in today's market.",
-      "url": "https://www.ign.com/articles/sandisk-portable-ssd-deal-cyber-monday-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:50:00+00:00"
-    },
-    {
-      "id": "e13c457d30a30c9bdfbb1213",
-      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
-      "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
-      "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-01T00:40:19+00:00"
-    },
-    {
-      "id": "6d2e0bb78b278e886bbed730",
-      "title": "The Best Cyber Monday Deals: The Last Big Sale of 2026",
-      "summary": "Plenty of new deals we didn't see on Black Friday.",
-      "url": "https://www.ign.com/articles/best-cyber-monday-sales-and-deals",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:40:00+00:00"
-    },
-    {
-      "id": "f68e4ec5ee912fe4e0bbd556",
-      "title": "The CyberPowerPC GeForce RTX 5080 Prebuilt Gaming PC Drops Below $3K for Cyber Monday",
-      "summary": "This B&H DealZone deal only lasts a few hours.",
-      "url": "https://www.ign.com/articles/cyberpowerpc-rtx-5080-prebuilt-gaming-pc-deal-cyber-monday-sale-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:40:00+00:00"
-    },
-    {
-      "id": "2d87895d835be83af23a1e2e",
-      "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-      "summary": "GTA 6 has been designed with longevity in mind, according to Rockstar Games.",
-      "url": "https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:37:15+00:00"
-    },
-    {
-      "id": "570ff2d9d8c44d209fa8367a",
-      "title": "The Legend of Zelda: Ocarina of Time Remake Players Are Experiencing the Sheik Reveal for the First Time, and Their Reactions Are Priceless",
-      "summary": "The Legend of Zelda: Ocarina of Time remake players who somehow went almost 30 years without having the big Sheik reveal spoiled are now seeing it for the first time, and their reactions are priceless.",
-      "url": "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-are-experiencing-the-sheik-reveal-for-the-first-time-and-their-reactions-are-priceless",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:35:20+00:00"
-    },
-    {
-      "id": "a8bea55b514be49014018a05",
-      "title": "GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing",
-      "summary": "GTA 6 fans are so enamored by the game’s fashion that they created an entire website cataloguing players' outfits, with one even making a dress up game based on Lucia’s clothes and hairstyles.",
-      "url": "https://www.ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:31:28+00:00"
-    },
-    {
-      "id": "a8ff9f450fce930fb5473004",
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-01T00:21:48+00:00"
-    },
-    {
-      "id": "0afb260d86d1790684a85248",
-      "title": "LA Noire 2 Theories Heat Up After Fans Dig Into GTA 6 Credits",
-      "summary": "Theories about a potential sequel to LA Noire are continuing to heat up after fans identified an interesting distinction within GTA 6's credits.",
-      "url": "https://www.ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:14:36+00:00"
-    },
-    {
-      "id": "95afeddbd0260505f510ee1d",
-      "title": "James Gunn and Peter Safran's Last Day as the Bosses of DC Studios Is Today, So How Well Did They Do in the Job?",
-      "summary": "James Gunn and Peter Safran's last day as the bosses of DC is today, so how well did they do in the job?",
-      "url": "https://www.ign.com/articles/james-gunn-and-peter-safrans-last-day-as-the-bosses-of-dc-studios-is-today-so-how-well-did-they-do-in-the-job",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:12:45+00:00"
-    },
-    {
-      "id": "26b5eaa76309aa69221db28a",
-      "title": "The PS5-Compatible SanDisk Optimus 1TB SSD Drops to $160.50 for Cyber Monday",
-      "summary": "It's going out of stock quickly.",
-      "url": "https://www.ign.com/articles/sandisk-optimus-ps5-ssd-deal-cyber-monday-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:10:00+00:00"
-    },
-    {
-      "id": "2b50a28dd1f50332c1d7af9b",
-      "title": "Blizzard Announces Holly Longdale to Lead New Development Team, Teasing World of Warcraft Expanding Universe",
-      "summary": "Just a little under a month after WoW Forever launched, former executive producer and vice president of World of Warcraft Holly Longdale has started a new role, leading \"Franchise Development & Strategic Ventures\" at Blizzard. Ion Hazzikostas, formerly senior game director, is taking her place.",
-      "url": "https://www.ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:07:57+00:00"
-    },
-    {
-      "id": "17be5914250f1e7451f4bb54",
-      "title": "Walmart’s Best Cyber Monday Toy Deals Include a Giant Pokémon Plush, Talking Mario, and Remote-Controlled Star Wars Walker",
-      "summary": "Shop Walmart’s best Cyber Monday toy deals, including a giant Pokémon Charizard plush, talking Super Mario figure, and remote-controlled Star Wars AT-RT.",
-      "url": "https://www.ign.com/articles/best-toy-walmart-cyber-monday-sale-deals",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-01T00:07:21+00:00"
-    },
-    {
-      "id": "5ae7772266fae9caae1ec39a",
-      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-01T00:04:39+00:00"
-    },
-    {
-      "id": "c068b7e7976b9074521e9ef7",
-      "title": "Save $650 on This Powerful iBUYPOWER RTX 5070 Ti Gaming PC for Cyber Monday",
-      "summary": "Save $650 on iBUYPOWER's RTX 5070 Ti gaming PC with a Ryzen 7 9800X3D, 32GB DDR5 RAM, and a 2TB SSD this Cyber Monday using the code CYBERWEEK.",
-      "url": "https://www.ign.com/articles/ibuypower-rtx-5070-ti-gaming-pc-cyber-monday-deal",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-11-30T23:45:00+00:00"
-    },
-    {
-      "id": "ae2bc7be31d89777d4f187f5",
-      "title": "Best Buy Confirms It Will Sell 4K Movies Again Following The Odyssey's Home Video Success",
-      "summary": "Best Buy officially confirms plans to start selling 4K movies once again, just three years after removing physical DVDs from its inventory.",
-      "url": "https://www.ign.com/articles/best-buy-confirms-it-will-sell-4k-movies-again-following-the-odysseys-home-video-success",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-11-30T23:24:38+00:00"
-    },
-    {
-      "id": "e5138d832a02b942d5854473",
-      "title": "Avengers: Doomsday Director Says Opening Scene Delivers 'the Highest Stakes You Could Possibly Imagine'",
-      "summary": "Director Joe Russo has teased that Avengers: Doomsday opens with \"the highest stakes you could possibly imagine,\" and MCU fans are already fearing the worst for one of Marvel's most beloved characters.",
-      "url": "https://www.ign.com/articles/avengers-doomsday-director-says-opening-scene-delivers-the-highest-stakes-you-could-possibly-imagine",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-11-30T23:22:25+00:00"
-    },
-    {
-      "id": "b4f5b6f0cb42adc94ef86ebc",
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-11-30T22:03:24+00:00"
-    },
-    {
       "id": "44207895e4f8b73d1e0a852d",
       "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
       "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
@@ -396,28 +627,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-11-30T20:30:14+00:00"
-    },
-    {
-      "id": "7ac354a636cf94374b7c7743",
-      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-      "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
-      "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-11-30T20:25:07+00:00"
-    },
-    {
-      "id": "60b6720e62399a45e49e1073",
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-11-30T19:37:09+00:00"
     },
     {
       "id": "f3e6765e04b1cb249c3d97f6",
@@ -453,17 +662,6 @@
       "publishedAt": "2026-11-30T18:45:02+00:00"
     },
     {
-      "id": "20774bb513c67dac61b3d134",
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-11-30T18:41:40+00:00"
-    },
-    {
       "id": "7726865e8c8e0faa4fcf0704",
       "title": "DWP cyber attack likely carried out using AI, says Burnham",
       "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
@@ -475,15 +673,15 @@
       "publishedAt": "2026-11-30T18:23:03+00:00"
     },
     {
-      "id": "74271db7182146031ba54abb",
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
-      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+      "id": "924205eae70bda6319ef8fa6",
+      "title": "Pourquoi de prochains résultats de l’IA en cryptographie font craindre pour la sécurité des transactions bancaires ou en ligne",
+      "summary": "Plusieurs résultats mathématiques en théorie de la complexité font craindre pour la robustesse des logiciels assurant la confidentialité et la sûreté de nombreux échanges numériques.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/11/30/pourquoi-de-prochains-resultats-de-l-ia-en-cryptographie-font-craindre-pour-la-securite-des-transactions-bancaires-ou-en-ligne_6816668_1650684.html",
       "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-11-30T17:12:42+00:00"
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-11-30T17:09:37+00:00"
     },
     {
       "id": "1e0b3f03f7b6dbcd8350a9d7",
@@ -541,17 +739,6 @@
       "publishedAt": "2026-11-30T06:03:19+00:00"
     },
     {
-      "id": "1c9720cbafdf09d060d9edf1",
-      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-11-30T05:46:03+00:00"
-    },
-    {
       "id": "bf156c95ef60b6eef07f2fc3",
       "title": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
       "summary": "L’Institut Paris Région, l’agence d’urbanisme financée par le conseil régional, alerte sur les multiples défis liés aux centres de données pour l’intelligence artificielle, dont la puissance électrique pourrait être presque multipliée par six d’ici à 2035 sur le territoire francilien.",
@@ -561,17 +748,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-11-30T05:00:17+00:00"
-    },
-    {
-      "id": "a9946afd95251cda41351e0d",
-      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-11-29T23:19:35+00:00"
     },
     {
       "id": "97fe9684b748a6af716cb257",
@@ -618,17 +794,6 @@
       "publishedAt": "2026-11-28T16:01:09+00:00"
     },
     {
-      "id": "b6ff0779091703cfcd20b308",
-      "title": "Binance, géant mondial des cryptomonnaies, prépare sa sortie de l’Europe, faute de visa des régulateurs",
-      "summary": "La plateforme d’échange de cryptoactifs n’a pas obtenu l’agrément devenu indispensable pour opérer dans l’Union européenne. Avant de fermer ses serveurs le 31 décembre, elle facture désormais des commissions à ses clients européens, ainsi incités à clôturer leurs comptes.",
-      "url": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-11-28T13:00:05+00:00"
-    },
-    {
       "id": "d1e237005afc2e45ed3adef5",
       "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
       "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
@@ -638,39 +803,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-11-28T11:35:34+00:00"
-    },
-    {
-      "id": "7986e0b28214f444513d9ca4",
-      "title": "« “GTA VI” joue un rôle de déclencheur » : pourquoi la PlayStation 5 est en rupture de stock",
-      "summary": "Entre le succès du titre de Rockstar Games et la hausse des prix des composants informatiques, les consoles de jeux vidéo les plus récentes sont quasiment introuvables en magasin à l’approche des fêtes de fin d’année.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/11/28/gta-vi-joue-un-role-de-declencheur-pourquoi-la-playstation-5-est-en-rupture-de-stock_6816081_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-11-28T07:00:16+00:00"
-    },
-    {
-      "id": "92118cbf12c9175a31cb31af",
-      "title": "Le Pentagone assure que ses systèmes informatiques sont « sûrs et sécurisés », après une possible cyberattaque annoncée par des médias",
-      "summary": "L’agence Reuters puis NBC News ont avancé que le cloud de l’armée de l’air avait été piraté, exposant possiblement « des informations militaires sensibles ».",
-      "url": "https://www.lemonde.fr/international/article/2026/11/28/le-pentagone-assure-que-ses-systemes-informatiques-sont-surs-et-securises-apres-une-possible-cyberattaque-annoncee-par-des-medias_6816072_3210.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-11-28T05:30:17+00:00"
-    },
-    {
-      "id": "1bd3d70c72a6f3f3179cf9f9",
-      "title": "Plongée dans le monde des IA débridées, ces intelligences artificielles déchaînées pouvant servir des desseins illégaux",
-      "summary": "Accessibles en quelques clics sur Internet, les intelligences artificielles dites « ablitérées », auxquelles on a retiré les garde-fous, répondent à la plupart des questions dangereuses que leurs concurrentes commerciales repoussent. Qui les conçoit, et pour quelles raisons ?",
-      "url": "https://www.lemonde.fr/pixels/article/2026/11/28/plongee-dans-le-monde-des-ia-debridees-ces-intelligences-artificielles-dechainees-pouvant-servir-des-desseins-illegaux_6816059_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-11-28T04:00:17+00:00"
     },
     {
       "id": "1b0caa736ffb0d1d782472db",
@@ -695,72 +827,6 @@
       "publishedAt": "2026-11-28T01:00:00+00:00"
     },
     {
-      "id": "6a07583d640f7c2bbf9bb468",
-      "title": "OpenAI accuse Apple de vol de secrets et de pressions sur ses fournisseurs",
-      "summary": "Les deux partenaires se rapprochent de mois en mois d’une situation de rivaux, et se rendent désormais coup pour coup devant la justice.",
-      "url": "https://www.lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-11-27T21:49:34+00:00"
-    },
-    {
-      "id": "af7040b3193348c2164d45ee",
-      "title": "Charles Ferguson, investisseur et actionnaire de Nvidia : « Jensen Huang est déconnecté de la réalité et son ego est totalement hors de contrôle »",
-      "summary": "La réintégration du patron du leader mondial des puces électroniques, accusé d’avoir été manipulé par une Chinoise soupçonnée d’espionnage, est une « très mauvaise idée » pour la sécurité des Etats-Unis, explique, dans une tribune au « Monde », Charles Ferguson, investisseur et actionnaire de Nvidia.",
-      "url": "https://www.lemonde.fr/idees/article/2026/11/27/jensen-huang-le-pdg-de-nvidia-est-deconnecte-de-la-realite-et-son-ego-est-totalement-hors-de-controle_6815895_3232.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-11-27T16:00:01+00:00"
-    },
-    {
-      "id": "9cbb382ac1dcafee8dd8a344",
-      "title": "Pologne : l’armée annonce qu’elle utilisera l’IA de l’entreprise américaine Palantir",
-      "summary": "La firme américaine n’aura accès ni au système ni aux informations qu’il contiendra, a souligné le ministre de la défense polonais, parlant d’un « moment historique ».",
-      "url": "https://www.lemonde.fr/international/article/2026/11/27/en-pologne-l-armee-choisit-l-ia-de-palantir-pour-l-aide-a-la-decision_6815890_3210.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-11-27T15:43:40+00:00"
-    },
-    {
-      "id": "a697ce8081f6e75793dacfc6",
-      "title": "Royaume-Uni : le ministère du travail déclare un « cyberincident » et met plusieurs de ses services hors ligne",
-      "summary": "L’administration britannique, qui travaille sur des « systèmes informatiques très anciens », enquête pour « rétablir les services en ligne dès que possible », vendredi, et affirme que les versements des allocations et des retraites ne sont pas affectés.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/11/27/royaume-uni-le-ministere-du-travail-declare-un-cyberincident-et-met-plusieurs-de-ses-services-hors-ligne_6815850_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-11-27T11:05:46+00:00"
-    },
-    {
-      "id": "edfb82c3e5c6962026cd83a0",
-      "title": "Jeu vidéo : en crise, le secteur interpelle les candidats à l’élection présidentielle",
-      "summary": "Alors que le secteur est à la peine depuis plusieurs années, les professionnels du jeu vidéo réclament un soutien politique, notamment un renforcement du crédit d’impôt jeu vidéo.",
-      "url": "https://www.lemonde.fr/politique/article/2026/11/27/jeu-video-en-crise-le-secteur-interpelle-les-candidats-a-l-election-presidentielle_6815838_823448.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-11-27T10:15:38+00:00"
-    },
-    {
-      "id": "6d5dfc9afc8f8aa7c2776921",
-      "title": "« On est vraiment sur de l’achat compulsif » : Whatnot, la plateforme de téléachat 2.0 au rythme effréné",
-      "summary": "Des jeux de cartes à collectionner aux vêtements en passant par les robots aspirateurs, tout est mis aux enchères sur l’application de « live shopping ». En pleine frénésie du « Black Friday », les organisations de protection des consommateurs s’en inquiètent.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/11/27/on-est-vraiment-sur-de-l-achat-compulsif-whatnot-la-plateforme-de-teleachat-2-0-au-rythme-effrene_6815812_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-11-27T07:00:00+00:00"
-    },
-    {
       "id": "8eea63af58432849a71a1d54",
       "title": "Why is there a shortage of 'wizard' elevator mechanics?",
       "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
@@ -781,61 +847,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-11-26T23:08:12+00:00"
-    },
-    {
-      "id": "cb4b06e30dca8a074a44e4c0",
-      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-11-26T09:27:44+00:00"
-    },
-    {
-      "id": "e01eee8c242ff3852465f7c0",
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "summary": "The verdict follows a months-long trial in New York.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-11-25T10:52:09+00:00"
-    },
-    {
-      "id": "a9400999821b8863eb159e2a",
-      "title": "EA adds AI-generated John Motson to FC 27 video game",
-      "summary": "The AI-generated Motson will appear in the game on 26 November, with the consent of his son and wife.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-11-25T10:11:34+00:00"
-    },
-    {
-      "id": "236306dac77f5aee3a64d192",
-      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
-      "summary": "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire.",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-11-25T10:03:12+00:00"
-    },
-    {
-      "id": "2ce7797d46365f9c24d3c188",
-      "title": "US attorney general dodges questions about Nvidia investigation",
-      "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
-      "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-11-25T03:44:07+00:00"
     },
     {
       "id": "aa680b8983a805451e39921f",
@@ -891,17 +902,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-11-10T20:30:00+00:00"
-    },
-    {
-      "id": "fbb0b42ffeb048bf1de25e4c",
-      "title": "Tech Life",
-      "summary": "When copyright strikes silence reporters, rail safety & the Lord of the Rings live show.",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyt?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-11-03T20:30:00+00:00"
     },
     {
       "id": "0f84069d86717cf352cf2878",
