@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026-12-05T03:59:20.534396+00:00",
+  "updatedAt": "2026-12-05T13:01:35.015930+00:00",
   "items": [
+    {
+      "id": "fac0b16ca773f643ac19b6f7",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T12:28:39+00:00"
+    },
+    {
+      "id": "2c0feb3426fdec6f54d47054",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T12:07:15+00:00"
+    },
+    {
+      "id": "1ec6456ae7c4784c22157c2c",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T11:46:11+00:00"
+    },
+    {
+      "id": "6d53a451a0d9e6b3a0d45b4f",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-05T10:59:40+00:00"
+    },
+    {
+      "id": "7d55b08097e7ce5b33f9d06e",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T10:04:08+00:00"
+    },
+    {
+      "id": "50ee7db15c91494866517ecc",
+      "title": "En Finlande, les propos d’Alexander Stubb en défense des data centers font polémique",
+      "summary": "En plein scandale impliquant la filiale finlandaise de Google, les militants d’une organisation environnementale ont appelé à manifester dimanche 6 décembre, devant le palais présidentiel, où auront lieu les célébrations de l’indépendance.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/05/en-finlande-les-propos-d-alexander-stubb-en-defense-des-data-centers-font-polemique_6818544_3210.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-05T10:00:15+00:00"
+    },
+    {
+      "id": "1141eadfe62bd3327915463d",
+      "title": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
+      "summary": "L’emballement des investissements dans l’IA menace de déclencher une crise financière sur le marché action et sur les dettes publiques qui se nourriraient mutuellement, constate l’économiste dans sa chronique au « Monde ».",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-05T09:15:06+00:00"
+    },
+    {
+      "id": "912c184977fd638811c1c729",
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
+      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-05T09:14:54+00:00"
+    },
+    {
+      "id": "8f93780f060ca6a60a75d5fd",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T08:54:40+00:00"
+    },
+    {
+      "id": "32770292b9fc7f936191e175",
+      "title": "Meet the face behind a viral AI chatbot",
+      "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-05T07:48:33+00:00"
+    },
+    {
+      "id": "c370bbde1fb514e3353b1c09",
+      "title": "Meet the face behind a viral AI chatbot",
+      "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T06:56:25+00:00"
+    },
+    {
+      "id": "cf50e150f3b4a83dde76f99f",
+      "title": "IA : « Les plus belles heures des mathématiques sont peut-être devant nous, comme le télescope n’a pas tué l’astronome »",
+      "summary": "L’annonce de la probable résolution de l’hypothèse de Riemann par une intelligence artificielle générative marque un seuil, mais Andre Loesekrug-Pietri, le président de la Joint European Disruptive Initiative, estime dans une tribune au « Monde » que si la machine est capable de démontrer, il reste à penser.",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/05/ia-les-plus-belles-heures-des-mathematiques-sont-peut-etre-devant-nous-comme-le-telescope-n-a-pas-tue-l-astronome_6818524_3232.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-05T06:30:10+00:00"
+    },
+    {
+      "id": "04d2b2a4e2b9c11a55687ea3",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T06:05:38+00:00"
+    },
+    {
+      "id": "c8fc68d73144a2edf9ff0b37",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T06:02:51+00:00"
+    },
+    {
+      "id": "dc85004b7ca84cd42a0a5a5e",
+      "title": "Isabelle Gallagher, chercheuse : « Une partie de l’activité mathématique est captée par des entreprises privées, qui la transforment en profondeur »",
+      "summary": "La probable résolution par une IA générative de l’hypothèse de Riemann constitue un bouleversement à la fois pour la communauté mathématique, mais aussi pour la société dans son ensemble, avertit la présidente de la Société mathématique de France, dans une tribune au « Monde ».",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/05/isabelle-gallagher-chercheuse-une-partie-de-l-activite-mathematique-est-captee-par-des-entreprises-privees-qui-la-transforment-en-profondeur_6818517_3232.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-05T05:30:09+00:00"
+    },
+    {
+      "id": "2adf3ee6195c90198645d3fe",
+      "title": "Cédric Villani, médaillé Fields : face à l’IA, « il faut retaper le grand édifice mathématique de la cave au grenier »",
+      "summary": "Depuis six mois, l’intelligence artificielle a enchaîné les conquêtes dans le domaine des mathématiques en résolvant de multiples problèmes, entraînant « un irréversible changement d’ère de la discipline », estime le professeur dans une tribune au « Monde ».",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/05/cedric-villani-medaille-fields-face-a-l-ia-il-faut-retaper-le-grand-edifice-mathematique-de-la-cave-au-grenier_6818512_3232.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-05T05:00:32+00:00"
+    },
     {
       "id": "01dfdfbd95a3711f92292616",
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -11,6 +187,17 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-05T03:48:08+00:00"
+    },
+    {
+      "id": "5ff118e5c8d92dc60d8064a7",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T03:44:06+00:00"
     },
     {
       "id": "fa0e237b3a00b694e7753194",
@@ -35,15 +222,26 @@
       "publishedAt": "2026-12-05T02:08:26+00:00"
     },
     {
-      "id": "d160f7e71009325faf904f42",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "id": "b7dda3c8db1e0c2476bc47e6",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-05T02:00:24+00:00"
+      "publishedAt": "2026-12-05T01:42:21+00:00"
+    },
+    {
+      "id": "74d29ffe8efbee7b02251443",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T01:32:28+00:00"
     },
     {
       "id": "6285b54d0acd3180e33a7f64",
@@ -90,6 +288,17 @@
       "publishedAt": "2026-12-05T00:15:44+00:00"
     },
     {
+      "id": "731f0a97183d8627ea0b2365",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-05T00:11:33+00:00"
+    },
+    {
       "id": "c0fb4cd4d98cec6f531f1a28",
       "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
       "summary": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
@@ -99,6 +308,17 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-05T00:06:34+00:00"
+    },
+    {
+      "id": "da70d46d560b2c00009e1cc5",
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-04T23:00:13+00:00"
     },
     {
       "id": "3ad894123af2f59d7063bcc6",
@@ -143,17 +363,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-04T21:34:32+00:00"
-    },
-    {
-      "id": "218c3a4f45f8d0b588c6c0b5",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T21:32:30+00:00"
     },
     {
       "id": "3b46bf3abe24b5977a67aa5b",
@@ -420,15 +629,15 @@
       "publishedAt": "2026-12-04T17:45:00+00:00"
     },
     {
-      "id": "114d3b54944ad8700b9ddead",
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "id": "6fa66ba9655ce9fed8252971",
+      "title": "Chris Hemsworth charged at by man at Avengers event",
+      "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-04T16:52:39+00:00"
+      "publishedAt": "2026-12-04T17:17:58+00:00"
     },
     {
       "id": "c75b026c6ae7ff31e8c29bb4",
@@ -440,39 +649,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-04T16:00:32+00:00"
-    },
-    {
-      "id": "ed3b92d6186c07ba2a8fadbc",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "summary": "Economists had expected the economy to add 90,000 in the month.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T14:59:42+00:00"
-    },
-    {
-      "id": "9516ef2b15bd2e961d0aadbe",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T14:55:25+00:00"
-    },
-    {
-      "id": "6997db22300301160ee173e3",
-      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T14:52:51+00:00"
     },
     {
       "id": "8169097e4e70fb1f3492dc75",
@@ -495,28 +671,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-04T14:13:21+00:00"
-    },
-    {
-      "id": "17ffc2dcc8a4ac983925426c",
-      "title": "Remains of another 21 infants found at former mother-and-baby home",
-      "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T13:37:02+00:00"
-    },
-    {
-      "id": "cdad8f65619155b9b88b4989",
-      "title": "Wall Street to launch all-night share trading",
-      "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T13:26:00+00:00"
     },
     {
       "id": "c5bfa205959d782b0907f207",
@@ -629,17 +783,6 @@
       "publishedAt": "2026-12-04T10:09:32+00:00"
     },
     {
-      "id": "bd12e602bfda7dec25b8dc5e",
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
-      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T09:59:28+00:00"
-    },
-    {
       "id": "507a29a430c6388e01fae22b",
       "title": "Où se cachent les vieux serveurs des data centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
       "summary": "« Black-out : la face cachée des data centers » (4/5). Ils durent cinq à sept ans en moyenne, voire moins pour ceux consacrés à l’IA. « Le Monde » a suivi le parcours des serveurs lorsqu’ils quittent les centres de données, de l’Ile-de-France à la Normandie.",
@@ -649,17 +792,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-04T07:00:07+00:00"
-    },
-    {
-      "id": "7026d2de8df44a8a96c2c4e5",
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T05:10:30+00:00"
     },
     {
       "id": "f871c0b846d35b6573a0740f",
@@ -673,39 +805,6 @@
       "publishedAt": "2026-12-04T04:28:26+00:00"
     },
     {
-      "id": "208e226295960fcb142a1cc6",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T01:51:56+00:00"
-    },
-    {
-      "id": "919e7fa66db00a7b194b578a",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T01:41:18+00:00"
-    },
-    {
-      "id": "699885b5c24be632a0da6b69",
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T00:19:25+00:00"
-    },
-    {
       "id": "7744c57e2338a22d31e3cc76",
       "title": "Why people see totally different social media comments",
       "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
@@ -715,50 +814,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-04T00:14:54+00:00"
-    },
-    {
-      "id": "1d9dee856e7a3c3e85f7f0ce",
-      "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-      "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
-      "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-03T22:59:13+00:00"
-    },
-    {
-      "id": "d1462e5fbb3ecfcbb33c0db7",
-      "title": "What we learned from Jensen Huang's tense Senate hearing",
-      "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
-      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-03T22:57:43+00:00"
-    },
-    {
-      "id": "ec8ac3470ce977acc3ba3f92",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-03T22:21:29+00:00"
-    },
-    {
-      "id": "652994e2c5d4b839e34ed01c",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-03T19:10:57+00:00"
     },
     {
       "id": "2f26470d14d323238f8b96eb",
@@ -783,17 +838,6 @@
       "publishedAt": "2026-12-03T18:53:03+00:00"
     },
     {
-      "id": "5718ada883c1b597a65ce068",
-      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-      "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-03T18:48:17+00:00"
-    },
-    {
       "id": "e0a8215c6cbbcdbc40451dda",
       "title": "Publié il y a plus de vingt-cinq ans, « Ils nous forceront à être libres » annonçait déjà les « tech bros »",
       "summary": "Drôle et souvent prescient, l’essai de la journaliste américaine Paulina Borsook, longtemps oublié et récemment redécouvert, reste en bonne partie actuel, notamment lorsque l’autrice brosse le portrait du patron type de la Silicon Valley.",
@@ -803,17 +847,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-03T18:00:05+00:00"
-    },
-    {
-      "id": "8ccaa8ddc8163ed59b308f65",
-      "title": "Le bitcoin plonge, affaibli par les craintes autour de piratages alimentés par l’IA",
-      "summary": "La valeur du plus connu des cryptoactifs a chuté de plus de 14 % en début d’après-midi. En cause : des doutes sur la capacité de sa technologie à résister aux progrès de l’intelligence artificielle.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/03/le-bitcoin-plonge-affaibli-par-les-craintes-autour-de-piratages-alimentes-par-l-ia_6817932_3234.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-03T17:54:52+00:00"
     },
     {
       "id": "bcee60c8f8672a6f4bf829b3",
@@ -838,39 +871,6 @@
       "publishedAt": "2026-12-03T17:17:29+00:00"
     },
     {
-      "id": "5e401b2fd45b83c4adbdea79",
-      "title": "What we know about the Senegal migrant boat tragedy",
-      "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
-      "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-03T16:26:47+00:00"
-    },
-    {
-      "id": "71ac1966064832b62a85fc37",
-      "title": "Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l’objet de contrebande vers l’étranger",
-      "summary": "Le PDG de Nvidia est auditionné devant la commission bancaire du Sénat sur le scandale mêlant adultère, espionnage et contrebande qui remue l’entreprise américaine depuis plus d’un mois.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-03T16:18:48+00:00"
-    },
-    {
-      "id": "a1ebc02d93e094804d07a2a7",
-      "title": "« L’introduction en Bourse d’Anthropic accroît la pression sur son image »",
-      "summary": "Si la start-up s’est toujours dite attachée à respecter l’éthique, sa cotation et son nouveau statut de leader de l’intelligence artificielle accentuent les critiques de la part de ses rivaux, mais aussi d’organisations préoccupées par les risques de l’IA, observe Alexandre Piquard, dans sa chronique au « Monde ».",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/03/l-introduction-en-bourse-d-anthropic-accroit-la-pression-sur-son-image_6817909_3232.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-03T16:00:35+00:00"
-    },
-    {
       "id": "eb1bcfc02335c8657cf5b3e2",
       "title": "Tech companies issue urgent call for advanced security over AI threat",
       "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
@@ -880,94 +880,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-03T14:55:41+00:00"
-    },
-    {
-      "id": "6db91138c45b13f2a2c1d55a",
-      "title": "Rumeur « d’ingérences étrangères » favorables à David Lisnard : le poison du soupçon",
-      "summary": "Le candidat de Nouvelle Energie à l’élection présidentielle a saisi l’Arcom, après des propos d’un journaliste de France Inter relayant des accusations d’ingérences étrangères bénéficiant à sa campagne.",
-      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/rumeur-d-ingerences-etrangeres-favorables-a-david-lisnard-le-poison-du-soupcon_6817886_6205049.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-03T14:00:09+00:00"
-    },
-    {
-      "id": "2f6161cab90a9a9343dd646b",
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-03T13:51:18+00:00"
-    },
-    {
-      "id": "e7c66c8d89f39709f72b9240",
-      "title": "Cyberattaques : le Royaume-Uni interdit aux écoles et aux hôpitaux de payer des rançons",
-      "summary": "L’annonce du gouvernement britannique s’inscrit dans un plan plus large de lutte contre la cybercriminalité, qui sera dévoilé plus tard en décembre.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/03/cyberattaques-le-royaume-uni-interdit-aux-ecoles-et-aux-hopitaux-de-payer-des-rancons_6817883_3210.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-03T13:30:52+00:00"
-    },
-    {
-      "id": "63934272dd1bc4432fe0024c",
-      "title": "Afghans face deportation from US despite fears for their safety",
-      "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-03T03:32:31+00:00"
-    },
-    {
-      "id": "48b3a3733fc3c14af11945e2",
-      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-      "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
-      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-03T00:52:38+00:00"
-    },
-    {
-      "id": "a833fb6b8246ffe6c39ade23",
-      "title": "Malawi motorists spend days in queues as shortages drive up prices",
-      "summary": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-03T00:31:39+00:00"
-    },
-    {
-      "id": "7948b9fbd82bd78ae61754f9",
-      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-03T00:31:07+00:00"
-    },
-    {
-      "id": "4249edfc2d6121c1143e5ef2",
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-03T00:08:05+00:00"
     },
     {
       "id": "6b6fa99b1b6f4d5e709cf5d5",
