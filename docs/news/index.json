@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-06T02:53:18.714240+00:00",
+  "updatedAt": "2026-12-06T11:12:10.863947+00:00",
   "items": [
+    {
+      "id": "613eac7ff4c651b77bc13451",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-06T10:51:18+00:00"
+    },
     {
       "id": "d6fbb1c028e4ad901f7725d8",
       "title": "Hits, misses and hidden gems - the games that made 2026",
@@ -10,7 +21,73 @@
       "source": "BBC Technology",
       "country": "uk",
       "category": "technology",
-      "publishedAt": "2026-12-06T00:37:46+00:00"
+      "publishedAt": "2026-12-06T10:17:43+00:00"
+    },
+    {
+      "id": "002869ad94f75c29c9023f2f",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-06T09:08:08+00:00"
+    },
+    {
+      "id": "8218346df791e45ee93a4e83",
+      "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+      "summary": "Mortal Kombat co-creator Ed Boon has shut down rumors that the next installment in the brutal fighting game franchise will be yet another reboot.",
+      "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-06T06:06:25+00:00"
+    },
+    {
+      "id": "9b5f0254bb0355de316999c0",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-06T03:21:21+00:00"
+    },
+    {
+      "id": "e5d075db6a73ab7a5d482cf6",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-06T03:04:45+00:00"
+    },
+    {
+      "id": "819cd0f03543fe1f6716e691",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-06T02:39:16+00:00"
+    },
+    {
+      "id": "a1d7beb1a9b0309b0925d1f7",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-06T01:04:36+00:00"
     },
     {
       "id": "7d6082f27bc5f0005bfe4ca2",
@@ -24,15 +101,15 @@
       "publishedAt": "2026-12-06T00:31:59+00:00"
     },
     {
-      "id": "9b5f0254bb0355de316999c0",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "id": "2f8149686c5f469a5c61926d",
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-05T23:09:51+00:00"
+      "publishedAt": "2026-12-05T23:02:49+00:00"
     },
     {
       "id": "138c3f2ddbe9b76a179c312f",
@@ -145,8 +222,8 @@
       "publishedAt": "2026-12-05T19:04:15+00:00"
     },
     {
-      "id": "8bf074d112fb804874bd292d",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "id": "4a26f817d474bc049e79169f",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
@@ -332,17 +409,6 @@
       "publishedAt": "2026-12-05T06:05:38+00:00"
     },
     {
-      "id": "c8fc68d73144a2edf9ff0b37",
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T06:02:51+00:00"
-    },
-    {
       "id": "dc85004b7ca84cd42a0a5a5e",
       "title": "Isabelle Gallagher, chercheuse : « Une partie de l’activité mathématique est captée par des entreprises privées, qui la transforment en profondeur »",
       "summary": "La probable résolution par une IA générative de l’hypothèse de Riemann constitue un bouleversement à la fois pour la communauté mathématique, mais aussi pour la société dans son ensemble, avertit la présidente de la Société mathématique de France, dans une tribune au « Monde ».",
@@ -376,17 +442,6 @@
       "publishedAt": "2026-12-05T03:48:08+00:00"
     },
     {
-      "id": "5ff118e5c8d92dc60d8064a7",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T03:44:06+00:00"
-    },
-    {
       "id": "58bf74a6aaf54ec9e0756979",
       "title": "The biggest revelations of Jensen Huang's week in Washington",
       "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
@@ -396,28 +451,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-05T02:08:26+00:00"
-    },
-    {
-      "id": "b7dda3c8db1e0c2476bc47e6",
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T01:42:21+00:00"
-    },
-    {
-      "id": "74d29ffe8efbee7b02251443",
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T01:32:28+00:00"
     },
     {
       "id": "091c6793884900e2f01d5420",
@@ -594,28 +627,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-04T20:15:00+00:00"
-    },
-    {
-      "id": "1fc9911315cd1219b632c23b",
-      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-04T20:03:12+00:00"
-    },
-    {
-      "id": "086e1fcee583d46d3edd49f9",
-      "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
-      "summary": "Get two years for 70% off.",
-      "url": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-04T19:30:00+00:00"
     },
     {
       "id": "f20e7d69e2156f48712f2964",
