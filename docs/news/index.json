@@ -1,16 +1,181 @@
 {
-  "updatedAt": "2026-12-07T01:37:31.174581+00:00",
+  "updatedAt": "2026-12-07T10:46:53.470469+00:00",
   "items": [
     {
-      "id": "082ebc00e01a89f4bba11282",
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "id": "d93e0151e2e481a6ad2ab4c3",
+      "title": "Procès de Dylan Thiry : ce que dit l’enquête préliminaire visant l’influenceur, jugé pour « abus de confiance »",
+      "summary": "En 2023, des soupçons de détournement des cagnottes lancées par l’ex-candidat de téléréalité au profit de Madagascar avaient entraîné plusieurs dépôts de plainte et l’ouverture d’une enquête confiée à la brigade de répression de la délinquance astucieuse. Le Luxembourgeois comparaît, lundi, devant la 12ᵉ chambre du tribunal correctionnel de Paris.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/07/proces-de-dylan-thiry-ce-que-dit-l-enquete-preliminaire-visant-l-influenceur-juge-pour-abus-de-confiance_6819100_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-07T10:30:05+00:00"
+    },
+    {
+      "id": "be38eb50cd491aefee857af6",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-07T10:27:14+00:00"
+    },
+    {
+      "id": "e8fcc8269ee7583d2e35ed57",
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
       "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-07T01:32:32+00:00"
+      "publishedAt": "2026-12-07T09:34:52+00:00"
+    },
+    {
+      "id": "b3a07b61203a5b1bd5e49b7c",
+      "title": "« GTA VI » : « Comment le soleil à douze rayons de Taïwan a-t-il pu se retrouver sur le Centre auto d’Emilio ? »",
+      "summary": "Entre Rockstar Games et Netflix, régulièrement, le piège géopolitique se referme sur les géants du divertissement. Le drapeau taïwanais qui apparaît sur la devanture d’un garage dans le jeu vidéo phénomène a provoqué la réaction de chaînes d’Etat en Chine, constate Isabelle Chaperon, chroniqueuse au service Economie du « Monde ».",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/07/gta-vi-comment-le-soleil-a-douze-rayons-de-taiwan-a-t-il-pu-se-retrouver-sur-le-centre-auto-d-emilio_6819094_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-07T09:30:09+00:00"
+    },
+    {
+      "id": "8c329aa14503b74899221be9",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-07T09:27:38+00:00"
+    },
+    {
+      "id": "fff1c1e2f325b9dda7801078",
+      "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+      "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
+      "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-07T09:15:47+00:00"
+    },
+    {
+      "id": "a5eeaf3c99557d8224cd61e1",
+      "title": "Warning ticket prices will rise if more budget airlines collapse",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-07T09:09:20+00:00"
+    },
+    {
+      "id": "7944116542f298f11835f69d",
+      "title": "L’IA accélère la recherche dans les laboratoires pharmaceutiques, sans encore réaliser de miracles",
+      "summary": "Les industriels utilisent massivement l’intelligence artificielle à toutes les étapes de la recherche et développement, dans l’objectif de réduire les délais de mise au point de nouveaux traitements. Mais ils n’adhèrent pas aux prédictions exaltées des ténors de cette technologie.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/07/l-ia-accelere-la-recherche-dans-les-laboratoires-pharmaceutiques-sans-encore-realiser-de-miracles_6819089_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-07T09:00:10+00:00"
+    },
+    {
+      "id": "e82e804644690e06f65d2605",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-07T08:37:10+00:00"
+    },
+    {
+      "id": "39ff673aeffce07885f1eae2",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-07T07:41:57+00:00"
+    },
+    {
+      "id": "5bf325cfd64949116ffcc488",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-07T07:39:15+00:00"
+    },
+    {
+      "id": "355fd0293b5e87d38d263d83",
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-07T07:11:13+00:00"
+    },
+    {
+      "id": "53b0047ede6c18de326f833d",
+      "title": "Déterrer de vieux tweets de candidats à la présidentielle, une guerre des archives « un peu fouille-merde, un peu barbouze »",
+      "summary": "A l’image de David Lisnard, dont des tweets datant des années 2010 ont été exhumés, les candidats à l’Elysée s’attaquent par archives numériques interposées. Une pratique très répandue mais encore peu avouable.",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-07T05:30:07+00:00"
+    },
+    {
+      "id": "4983dbf5ab08bd1cd22f9f9b",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-07T04:25:00+00:00"
+    },
+    {
+      "id": "81b2602a2e131cc7104be56b",
+      "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+      "summary": "The next Halo game is being overseen by Xbox and Activision's Methodical Games, and franchise co-creator Marcus Lehto said he's willing to lend a hand if it wants the help.",
+      "url": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-07T03:51:13+00:00"
+    },
+    {
+      "id": "5de02442c45e11a1c06ee8f0",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-07T01:20:04+00:00"
     },
     {
       "id": "22903a9314bffffb239d9aa7",
@@ -24,8 +189,8 @@
       "publishedAt": "2026-12-07T00:45:21+00:00"
     },
     {
-      "id": "d1a138478cb99ddb5a6a3010",
-      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "id": "fafa616df3ce665336fd9378",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
       "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
       "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
@@ -33,17 +198,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-07T00:28:13+00:00"
-    },
-    {
-      "id": "35cb0aa7c836906a179ff7ad",
-      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-07T00:05:38+00:00"
     },
     {
       "id": "7be865f5ac9c382bdfd0919b",
@@ -189,17 +343,6 @@
       "publishedAt": "2026-12-06T16:45:42+00:00"
     },
     {
-      "id": "8c329aa14503b74899221be9",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-06T16:45:33+00:00"
-    },
-    {
       "id": "8a9a8ba5c7c4ca5a15865756",
       "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
       "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
@@ -231,39 +374,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-06T13:04:25+00:00"
-    },
-    {
-      "id": "e95ded73e12a06333a058dcd",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-06T12:17:02+00:00"
-    },
-    {
-      "id": "a9d5427301544192e83ce7ba",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-06T12:09:52+00:00"
-    },
-    {
-      "id": "350b82ab323f39e5d1037651",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "summary": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet.",
-      "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-06T12:09:25+00:00"
     },
     {
       "id": "613eac7ff4c651b77bc13451",
@@ -330,17 +440,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-06T02:39:16+00:00"
-    },
-    {
-      "id": "a1d7beb1a9b0309b0925d1f7",
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-06T01:04:36+00:00"
     },
     {
       "id": "7d6082f27bc5f0005bfe4ca2",
@@ -442,17 +541,6 @@
       "publishedAt": "2026-12-05T20:46:13+00:00"
     },
     {
-      "id": "92c99ed7e7ba29b509b281f8",
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T20:16:36+00:00"
-    },
-    {
       "id": "294cdd6d93f3cd3c6f8b78fa",
       "title": "Fortnite Infinite Everything Announced: Out of Time Reveals, New Map, Patch Notes, and More",
       "summary": "Epic Games has revealed Fortnite Infinite after the Out of Time event marked the beginning of a new era, and we've gathered everything you need to know right here.",
@@ -475,28 +563,6 @@
       "publishedAt": "2026-12-05T19:04:15+00:00"
     },
     {
-      "id": "4a26f817d474bc049e79169f",
-      "title": "Hezbollah says it is launching political campaign to defend its existence",
-      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T18:55:01+00:00"
-    },
-    {
-      "id": "10da3e21a5906754e76146ba",
-      "title": "Trump renames California forest after film star John Wayne",
-      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T16:59:38+00:00"
-    },
-    {
       "id": "bc24939ebdc3902524ecd755",
       "title": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
       "summary": "Epic Games has revealed Fortnite Infinite, a new era for its massively popular multiplayer game that will bring some of the biggest gameplay changes it's seen in years later today.",
@@ -506,17 +572,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-05T16:45:54+00:00"
-    },
-    {
-      "id": "3006eca0225c8188021307c2",
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T15:55:50+00:00"
     },
     {
       "id": "6ecf7aebfca8b01730ec5e7e",
@@ -607,17 +662,6 @@
       "publishedAt": "2026-12-05T09:14:54+00:00"
     },
     {
-      "id": "8f93780f060ca6a60a75d5fd",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T08:54:40+00:00"
-    },
-    {
       "id": "32770292b9fc7f936191e175",
       "title": "Meet the face behind a viral AI chatbot",
       "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
@@ -640,17 +684,6 @@
       "publishedAt": "2026-12-05T06:30:10+00:00"
     },
     {
-      "id": "04d2b2a4e2b9c11a55687ea3",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T06:05:38+00:00"
-    },
-    {
       "id": "dc85004b7ca84cd42a0a5a5e",
       "title": "Isabelle Gallagher, chercheuse : « Une partie de l’activité mathématique est captée par des entreprises privées, qui la transforment en profondeur »",
       "summary": "La probable résolution par une IA générative de l’hypothèse de Riemann constitue un bouleversement à la fois pour la communauté mathématique, mais aussi pour la société dans son ensemble, avertit la présidente de la Société mathématique de France, dans une tribune au « Monde ».",
@@ -671,17 +704,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-05T05:00:32+00:00"
-    },
-    {
-      "id": "01dfdfbd95a3711f92292616",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T03:48:08+00:00"
     },
     {
       "id": "58bf74a6aaf54ec9e0756979",
@@ -728,17 +750,6 @@
       "publishedAt": "2026-12-05T00:15:44+00:00"
     },
     {
-      "id": "731f0a97183d8627ea0b2365",
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-      "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-05T00:11:33+00:00"
-    },
-    {
       "id": "c0fb4cd4d98cec6f531f1a28",
       "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
       "summary": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
@@ -781,17 +792,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-04T21:34:32+00:00"
-    },
-    {
-      "id": "3b46bf3abe24b5977a67aa5b",
-      "title": "First Trailer for Spider-Man: Beyond the Spider-Verse Showing in Certain Spider-Man: Brand New Day Screenings",
-      "summary": "The first official trailer for Spider-Man: Beyond the Spider-Verse is set to show in select theaters and IMAX screenings of Spider-Man: Brand New Day’s theatrical re-release.",
-      "url": "https://www.ign.com/articles/first-trailer-for-spider-man-beyond-the-spider-verse-showing-in-certain-spider-man-brand-new-day-screenings",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-04T21:29:56+00:00"
     },
     {
       "id": "bc5317984768c671fe2fd48d",
@@ -873,7 +873,7 @@
     {
       "id": "9d2464579d0a6cef673a9097",
       "title": "Une attaque contre la cryptographie est possible… en théorie pour le moment",
-      "summary": "Fin novembre, la société Anthropic a présenté un algorithme pour résoudre un problème mathématique figurant au cœur des protocoles de sécurité. Or, cet outil est destiné à tourner sur des ordinateurs quantiques, qui doivent, à terme, réaliser des opérations jusque-là impossibles pour les supercalculateurs actuels.",
+      "summary": "Fin novembre, la société Anthropic a présenté un algorithme pour résoudre un problème mathématique figurant au cœur des protocoles de sécurité censés protéger contre les attaques d’un futur ordinateur quantique. Cet algorithme est inutilisable en pratique, mais l’hypothèse qu’il puisse être amélioré ravive des inquiétudes.",
       "url": "https://www.lemonde.fr/sciences/article/2026/12/04/une-attaque-contre-la-cryptographie-est-possible-en-theorie-pour-le-moment_6818239_1650684.html",
       "imageUrl": null,
       "source": "Le Monde Pixels",
@@ -937,17 +937,6 @@
       "publishedAt": "2026-12-04T10:31:29+00:00"
     },
     {
-      "id": "6f43a902d665350dc825a66e",
-      "title": "IA : l’indispensable débat sur l’implantation des data centers",
-      "summary": "Dans la course à l’intelligence artificielle, les géants de la tech sont peu loquaces sur les ressources nécessaires au fonctionnement des centres de données. Une opacité d’autant moins acceptable que les décisions d’implantation engagent pour des décennies les choix énergétiques des pays et modifient les équilibres économiques des territoires.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/04/ia-l-indispensable-debat-sur-l-implantation-des-data-centers_6818216_3232.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-04T10:30:07+00:00"
-    },
-    {
       "id": "9b87bc45b3c9f7bd1fb712ea",
       "title": "Bitcoin hits two-year low over AI encryption fears",
       "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
@@ -959,28 +948,6 @@
       "publishedAt": "2026-12-04T10:09:32+00:00"
     },
     {
-      "id": "507a29a430c6388e01fae22b",
-      "title": "Où se cachent les vieux serveurs des data centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
-      "summary": "« Black-out : la face cachée des data centers » (4/5). Ils durent cinq à sept ans en moyenne, voire moins pour ceux consacrés à l’IA. « Le Monde » a suivi le parcours des serveurs lorsqu’ils quittent les centres de données, de l’Ile-de-France à la Normandie.",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-04T07:00:07+00:00"
-    },
-    {
-      "id": "f871c0b846d35b6573a0740f",
-      "title": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
-      "summary": "Entendu par la commission bancaire du Sénat alors que le scandale d’adultère et d’espionnage qui secoue l’entreprise est en passe de devenir une affaire d’Etat et de sécurité nationale, le PDG a admis l’existence d’une contrebande, mais nié avoir été informé d’un quelconque risque.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-04T04:28:26+00:00"
-    },
-    {
       "id": "7744c57e2338a22d31e3cc76",
       "title": "Why people see totally different social media comments",
       "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
@@ -990,17 +957,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-04T00:14:54+00:00"
-    },
-    {
-      "id": "2f26470d14d323238f8b96eb",
-      "title": "Comment Montpellier s’est imposée comme le laboratoire incontournable du jeu vidéo français, de « Rayman » à « Clair Obscur : Expedition 33 »",
-      "summary": "« Clair Obscur : Expedition 33 », « Stray » ou « Cairn »… Ces récents succès confirment que Montpellier est un bastion créatif du jeu vidéo tricolore. Une histoire née il y a trente ans avec « Rayman » et qu’Ubisoft souhaite réactiver avec « Legends Retold », disponible le 3 décembre.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/03/comment-montpellier-s-est-imposee-comme-le-laboratoire-incontournable-du-jeu-video-francais-de-rayman-a-clair-obscur-expedition-33_6817941_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-03T19:00:09+00:00"
     },
     {
       "id": "6b6fa99b1b6f4d5e709cf5d5",
