@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-08T22:50:25.550671+00:00",
+  "updatedAt": "2026-12-09T07:22:33.560278+00:00",
   "items": [
+    {
+      "id": "6d2de578ab5985c61d19a02e",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-09T06:45:37+00:00"
+    },
+    {
+      "id": "cfeb33668d5a07ca006672e4",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-09T06:36:58+00:00"
+    },
+    {
+      "id": "199615e7ee0c1afa64a064a2",
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-09T06:25:30+00:00"
+    },
+    {
+      "id": "8dfd2adacad67f5e3e5b9a0e",
+      "title": "Mort de Frank Miller : « Daredevil », « Batman », « Sin City »… les 5 comics à lire pour comprendre l’œuvre du dessinateur",
+      "summary": "Figure majeure de la bande dessinée, l’auteur américain de comics est mort dimanche 6 décembre, à l’âge de 69 ans.",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/09/frank-miller-en-cinq-bd-de-daredevil-a-300_6819722_3246.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T04:00:18+00:00"
+    },
+    {
+      "id": "146cb6cbdf6876cbe9b6e263",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T02:54:35+00:00"
+    },
+    {
+      "id": "95ced8b026f16f2b58df6d1f",
+      "title": "OpenAI accusée d’avoir laissé ChatGPT aider la suspecte de la tuerie de Tumbler Ridge, au Canada, malgré des alertes",
+      "summary": "En dépit de refus initiaux, le chatbot d’IA générative a continué d’interagir avec Jesse Van Rootselaar, selon des échanges de messages cités dans une plainte contre l’entreprise californienne.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/09/openai-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-de-la-tuerie-de-tumbler-ridge-au-canada-malgre-des-alertes_6819654_3210.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T01:38:23+00:00"
+    },
+    {
+      "id": "41ca83e2f050edc8e2291af7",
+      "title": "A resurgence for the soap that grows on trees",
+      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-09T00:00:08+00:00"
+    },
+    {
+      "id": "b7d5cb5d05c62836f2184256",
+      "title": "Affaire Nvidia : l’inculpation aux Etats-Unis d’un Chinois lié à Megaspeed précise les contours du trafic de puces vers la Chine",
+      "summary": "Le ministère de la justice soupçonne un entrepreneur d’avoir participé à un système de contrebande utilisant la société singapourienne de la possible espionne chinoise et maîtresse de Jensen Huang, PDG du géant des microprocesseurs.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-08T23:44:30+00:00"
+    },
     {
       "id": "8a2edbae9663f6b837fc2c88",
       "title": "What we know about New York subway killing of chef Liang Jie Cai",
@@ -10,7 +98,7 @@
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-08T21:42:10+00:00"
+      "publishedAt": "2026-12-08T23:10:52+00:00"
     },
     {
       "id": "94e8aa187a14b2411f392578",
@@ -22,17 +110,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-08T21:00:00+00:00"
-    },
-    {
-      "id": "146cb6cbdf6876cbe9b6e263",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-08T19:31:06+00:00"
     },
     {
       "id": "d080b814b7ab8cd52f7c85e8",
@@ -508,17 +585,6 @@
       "publishedAt": "2026-12-07T19:41:02+00:00"
     },
     {
-      "id": "5f39231827a875c153312148",
-      "title": "« Blue Lock », un manga populaire dans le milieu du football où règne le chacun pour soi",
-      "summary": "Alors que sort en France le 36e tome d’une série parmi les plus lues du moment, le scénariste Muneyuki Kaneshiro et le dessinateur Yusuke Nomura reviennent sur le mélange des genres qui fait le succès de leur œuvre.",
-      "url": "https://www.lemonde.fr/culture/article/2026/12/07/blue-lock-un-manga-populaire-dans-le-milieu-du-football-ou-regne-le-chacun-pour-soi_6819168_3246.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-07T19:30:07+00:00"
-    },
-    {
       "id": "27b2d76af02bbb818b44ce88",
       "title": "Belgian murderer swaps clothes with daughter to escape prison",
       "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
@@ -530,17 +596,6 @@
       "publishedAt": "2026-12-07T17:08:23+00:00"
     },
     {
-      "id": "f31dba6d58e1c7a4807448fd",
-      "title": "Le « New York Times » rachète Letterboxd, le réseau social dédié au cinéma",
-      "summary": "Letterboxd revendique 35 millions d’utilisateurs à travers le monde. Le « New York Times » entend maintenir inchangé le modèle de la plateforme.",
-      "url": "https://www.lemonde.fr/cinema/article/2026/12/07/le-new-york-times-rachete-le-reseau-social-dedie-au-cinema-letterboxd_6819139_3476.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-07T16:22:36+00:00"
-    },
-    {
       "id": "ad05689a79712e0d880aeb8f",
       "title": "What do Australian teenagers think of the social media ban one year on?",
       "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
@@ -550,17 +605,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-07T11:51:28+00:00"
-    },
-    {
-      "id": "83bef8c5657dfdc9cf3d926f",
-      "title": "Trois hommes soupçonnés de gérer Brixhub, un moteur de recherche de données volées, mis en examen",
-      "summary": "Les services de ce type, baptisés « lookups », permettent à n’importe qui de chercher des données personnelles en ligne à partir de simples noms et prénoms.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/07/trois-hommes-soupconnes-de-gerer-brixhub-un-moteur-de-recherche-de-donnees-volees-mis-en-examen_6819110_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-07T11:47:10+00:00"
     },
     {
       "id": "8d58c9d9460aff33f88af482",
@@ -618,17 +662,6 @@
       "publishedAt": "2026-12-06T13:04:25+00:00"
     },
     {
-      "id": "d6fbb1c028e4ad901f7725d8",
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-06T10:17:43+00:00"
-    },
-    {
       "id": "819cd0f03543fe1f6716e691",
       "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
       "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
@@ -638,39 +671,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-06T02:39:16+00:00"
-    },
-    {
-      "id": "bf5d96095579d7d6ad4ee79a",
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-05T20:56:26+00:00"
-    },
-    {
-      "id": "6d53a451a0d9e6b3a0d45b4f",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-05T10:59:40+00:00"
-    },
-    {
-      "id": "912c184977fd638811c1c729",
-      "title": "Anthropic investor warns of 'human extinction' threat from AI",
-      "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
-      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-05T09:14:54+00:00"
     },
     {
       "id": "091c6793884900e2f01d5420",
