@@ -1,6 +1,435 @@
 {
-  "updatedAt": "2026-12-09T07:22:33.560278+00:00",
+  "updatedAt": "2026-12-09T22:57:01.098485+00:00",
   "items": [
+    {
+      "id": "5ca991389cc4cc18024cc4f3",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-09T22:55:04+00:00"
+    },
+    {
+      "id": "316ac27c8b39cf9d6138c5e3",
+      "title": "« Mediapart » accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook, son équipe évoque des « erreurs »",
+      "summary": "L’équipe du candidat de La France insoumise à la présidentielle évoque « des erreurs » et assure que des mesures ont été prises en interne pour plus de vigilance et de contrôle ».",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/09/mediapart-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook-son-equipe-evoque-des-erreurs_6819853_823448.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T22:42:32+00:00"
+    },
+    {
+      "id": "c721e1129d5093d3550d3991",
+      "title": "Butcher & Blackbird Movie Casts Gotham's David Mazouz as the Phantom Flayer",
+      "summary": "Gotham's David Mazouz, Kieron Moore and Michael Bradway join the Butcher & Blackbird movie at Prime Video. Here's who they play and what we know.",
+      "url": "https://www.ign.com/articles/butcher-blackbird-movie-casts-gothams-david-mazouz-as-the-phantom-flayer",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T22:04:53+00:00"
+    },
+    {
+      "id": "b5544c6f67fc3f81768353d4",
+      "title": "Every Easter Egg We Found in the Sonic 4 Movie Trailer",
+      "summary": "The first trailer for Sonic 4 has been revealed, and fans are understandably losing their minds over the oodles of Easter eggs they’ve spotted in it.",
+      "url": "https://www.ign.com/articles/every-easter-egg-we-found-in-the-sonic-4-movie-trailer",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T22:01:19+00:00"
+    },
+    {
+      "id": "e4393037a60d3c9580fb90c6",
+      "title": "Dune: Part 3 Review",
+      "summary": "Dune: Part 3 is a grand if flawed finale to Denis Villeneuve’s epic sci-fi trilogy which boasts excellently rendered science fiction mythology and production design, and a conspiracy plot that gets too unwieldy for its own good.",
+      "url": "https://www.ign.com/articles/dune-part-3-review",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T22:00:00+00:00"
+    },
+    {
+      "id": "99c503278adbd8835a5b7300",
+      "title": "The Baseus 25,000mAh 140W Laptop Power Bank With Dual USB-C Cables Drops to $44.29",
+      "summary": "Massive battery capacity and enough power output to fast charge the new MacBook Pro 16.",
+      "url": "https://www.ign.com/articles/baseus-25000mah-140w-power-bank-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T21:45:00+00:00"
+    },
+    {
+      "id": "5b46d1c3f20329b0710daf95",
+      "title": "Brandon Sanderson Explains the Best Way to Get Into the Wheel of Time Series",
+      "summary": "\"The problem with the Wheel of Time is the first book is among the weakest of the whole series. And so you just have to be ready for that.\"",
+      "url": "https://www.ign.com/articles/brandon-sanderson-explains-the-best-way-to-get-into-the-wheel-of-time-book-series",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T21:44:41+00:00"
+    },
+    {
+      "id": "945680d074722b016a002a9a",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T21:41:34+00:00"
+    },
+    {
+      "id": "d41d221662cdfd264f92393e",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T21:02:37+00:00"
+    },
+    {
+      "id": "88827bf22c708e3603fda60d",
+      "title": "Avengers: Doomsday Debuts New Battle Footage in a Real Housewives Crossover",
+      "summary": "Avengers: Doomsday has had an unexpected and somewhat bizarre crossover with the Real Housewives of Salt Lake City and New Jersey.",
+      "url": "https://www.ign.com/articles/avengers-doomsday-debuts-new-battle-footage-in-a-real-housewives-crossover",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T20:50:35+00:00"
+    },
+    {
+      "id": "a17a6501d0996f06787fefbd",
+      "title": "The Talix 20,000mAh Power Bank With 190W of Total Power Output Drops to $29.99",
+      "summary": "Can fast charge the 2026 Apple MacBook Pro 16\" M5, Xbox Ally X20, Lenovo Legion Go, and more.",
+      "url": "https://www.ign.com/articles/talix-20000mah-190w-power-bank-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T20:40:00+00:00"
+    },
+    {
+      "id": "9e121d5f8e61003d2ad94b5e",
+      "title": "GTA 6 Online Reportedly Won't Be Released Until Summer 2027 at the Earliest",
+      "summary": "A new report claims GTA 6 Online is still roughly six months away from release, but it could take even longer.",
+      "url": "https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T20:29:52+00:00"
+    },
+    {
+      "id": "82460d9abbe4677ab6538692",
+      "title": "The 2026 MacBook Air With New Apple M5 Chip Drops Below $1,000 for the Holidays",
+      "summary": "The best MacBook for most people.",
+      "url": "https://www.ign.com/articles/macbook-air-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T19:55:00+00:00"
+    },
+    {
+      "id": "4ec3d4394bab6f689d4b5d26",
+      "title": "Path of Exile 2 Gets Massive Class Nerfs Ahead of Launch and the Community Is Celebrating",
+      "summary": "Path of Exile 2 finally leaves early access in less than 48 hours, and while people are eagerly awaiting washing up on the beach in the completed game, Grinding Gear Games (GGG) has made some substantial balance changes ahead of the full launch.",
+      "url": "https://www.ign.com/articles/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T19:35:12+00:00"
+    },
+    {
+      "id": "def70661939ac91995cf37bb",
+      "title": "The Steelseries Arctis Nova Pro Omni Wireless Gaming Headset Drops Below $300 for the First Time",
+      "summary": "Wireless freedom with zero downtime thanks to swappable batteries.",
+      "url": "https://www.ign.com/articles/steelseries-arctis-nova-pro-omni-gaming-headset-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T19:30:00+00:00"
+    },
+    {
+      "id": "24a2c80f74f46265af15ea74",
+      "title": "Twin Peaks Game Officially Announced With First Look at Gameplay and How It Connects to the Original Series",
+      "summary": "The Twin Peaks game is real. Here's everything we know about the project so far, including how it connects to David Lynch's original series.",
+      "url": "https://www.ign.com/articles/twin-peaks-game-announcement",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T19:29:34+00:00"
+    },
+    {
+      "id": "50cbdb5b5192f73dc7da826d",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T19:29:10+00:00"
+    },
+    {
+      "id": "04cfbc13966db1e24c18b62c",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T19:25:51+00:00"
+    },
+    {
+      "id": "05edf5f854c4b4157aac0a93",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-09T19:19:54+00:00"
+    },
+    {
+      "id": "8a142a2c5670ccf616b00834",
+      "title": "Call of Juarez: Gunslinger Is Free to Keep on Steam",
+      "summary": "",
+      "url": "https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T19:05:09+00:00"
+    },
+    {
+      "id": "a2c14ca74ea43ca14ca697e5",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-09T19:05:08+00:00"
+    },
+    {
+      "id": "ccfdadded3f853a7974a17c9",
+      "title": "Somehow, Dark Helmet Has Returned in the First Trailer for Spaceballs: The New One",
+      "summary": "The first Spaceballs trailer for The New One brings back Rick Moranis as Dark Helmet. Here's the cast, premise and April 23, 2027 release date.",
+      "url": "https://www.ign.com/articles/somehow-dark-helmet-has-returned-in-the-first-trailer-for-spaceballs-the-new-one",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T19:04:40+00:00"
+    },
+    {
+      "id": "b0a6c3f5d0542547fd9208af",
+      "title": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
+      "summary": "Elaboré avec les services de renseignement, les forces de l’ordre et plus de 500 entreprises, le plan présenté, mercredi, réunit une quarantaine de mesures, pour certaines déjà connues.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T18:56:33+00:00"
+    },
+    {
+      "id": "d4f6068cde02186ce3c0e180",
+      "title": "« Tout ce qu’on pouvait craindre s’est matérialisé » : avis de tempête sur la cybersécurité, confrontée aux progrès de l’IA",
+      "summary": "Vulnérabilités, attaques automatisées, menaces sur le chiffrement : depuis plusieurs mois et les progrès exponentiels de l’intelligence artificielle en matière de cybersécurité, les signaux d’alerte se multiplient.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/tout-ce-qu-on-pouvait-craindre-s-est-materialise-avis-de-tempete-sur-la-cybersecurite-confrontee-aux-progres-de-l-ia_6819834_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T18:30:00+00:00"
+    },
+    {
+      "id": "db8aefce958d87babbd4ab9e",
+      "title": "Start Your Christmas Shopping Early and Save Big During the Sonos Recertified Sale",
+      "summary": "Certified refurbished in retail packaging and the same 1 year warranty as buying new.",
+      "url": "https://www.ign.com/articles/sonos-holiday-recertified-sale",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T18:15:00+00:00"
+    },
+    {
+      "id": "b6a2389b25264c5e7354ef50",
+      "title": "The Just-Discounted Apple AirPods 5 Noise Canceling Earbuds Is the Best Gift Under $100 for an iPhone User",
+      "summary": "The least expensive AirPods you can get with active noise cancelation.",
+      "url": "https://www.ign.com/articles/apple-airpods-5-noise-canceling-earbuds-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T18:15:00+00:00"
+    },
+    {
+      "id": "a603a196b9ca787351f94f6e",
+      "title": "Story of Seasons Celebrates 30 Years With New Art, Special Giveaway",
+      "summary": "Story of Seasons and IGN both turn 30. Check out character designer Igusa Matsuyama's anniversary poster, plus enter to win plushies, game keys and more.",
+      "url": "https://www.ign.com/articles/story-of-seasons-celebrates-30-years-with-new-art-special-giveaway",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T18:00:00+00:00"
+    },
+    {
+      "id": "6f6dbd162ad7bc2d9ba81ec9",
+      "title": "Ben Affleck and Matt Damon Are Producing a Dunkin' Series for Food Network",
+      "summary": "The Food Network is getting a documentary-style series about the world of Dunkin', and of course certified donut lovers Ben Affleck and Matt Damon have their hands in it.",
+      "url": "https://www.ign.com/articles/ben-affleck-and-matt-damon-are-producing-a-dunkin-series-for-food-network",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T17:56:40+00:00"
+    },
+    {
+      "id": "0858410084c8f1df70dbfc0f",
+      "title": "Taco Bell Makes Nacho Fries Permanent, and They're Celebrating with a Sweepstakes and Nationwide Statue Tour",
+      "summary": "",
+      "url": "https://www.ign.com/articles/taco-bell-makes-nacho-fries-permanent-and-theyre-celebrating-with-a-sweepstakes-and-nationwide-statue-tour",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T17:54:19+00:00"
+    },
+    {
+      "id": "284409892402f6e9e710d4ce",
+      "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+      "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
+      "url": "https://www.ign.com/articles/audible-holiday-sale-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-09T17:50:00+00:00"
+    },
+    {
+      "id": "4ad1c2281450362d50a1f200",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-09T17:45:48+00:00"
+    },
+    {
+      "id": "c6eb9aacb5a9d98083685eb2",
+      "title": "Face aux dangers de l’IA, la France renforce sa capacité d’évaluation des nouveaux modèles",
+      "summary": "L’Institut national pour l’évaluation et la sécurité de l’intelligence artificielle a publié, lundi 7 décembre, ses premiers travaux. Les autorités s’inquiètent en particulier des capacités des IA en matière de connaissances nucléaires, radiologiques, bactériologiques et chimiques.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/face-aux-dangers-de-l-ia-la-france-renforce-sa-capacite-d-evaluation-des-nouveaux-modeles_6819824_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T17:30:06+00:00"
+    },
+    {
+      "id": "8791e1d2371274da6f2b8a2a",
+      "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+      "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+      "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T16:55:04+00:00"
+    },
+    {
+      "id": "ce25bb98a1e23a42f515cbb9",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T16:15:16+00:00"
+    },
+    {
+      "id": "d5170084ed950570bb2aee15",
+      "title": "Publicités pour des produits « minceur » : la justice lituanienne ouvre une enquête sur l’entreprise Kilo",
+      "summary": "Un consortium de médias, dont « Le Monde », a analysé des dizaines de milliers de publicités douteuses pour des produits miracles qui renvoient vers l’écosystème de Kilo.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/publicites-pour-des-produits-minceur-la-justice-lituanienne-ouvre-une-enquete-sur-l-entreprise-kilo_6819813_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T16:15:08+00:00"
+    },
+    {
+      "id": "e01a22a1cc439eb8fb6a4643",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T15:45:58+00:00"
+    },
+    {
+      "id": "61de268f03655445127e036d",
+      "title": "Australie : TikTok condamné à une amende pour non-respect de la loi interdisant les réseaux sociaux aux moins de 16 ans",
+      "summary": "Cette sanction, la première prononcée en vertu de cette législation, a été saluée par le premier ministre, Anthony Albanese, comme un « message clair » adressé aux géants de la technologie.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/australie-tiktok-condamne-a-une-amende-pour-non-respect-de-la-loi-interdisant-les-reseaux-sociaux-aux-moins-de-16-ans_6819802_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T14:50:21+00:00"
+    },
+    {
+      "id": "1ea450b2e900c1fe0fec4f6e",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T14:14:29+00:00"
+    },
+    {
+      "id": "1d55bd81d0280b17beb89cbf",
+      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+      "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
+      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T13:41:24+00:00"
+    },
     {
       "id": "6d2de578ab5985c61d19a02e",
       "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
@@ -10,18 +439,117 @@
       "source": "BBC Technology",
       "country": "uk",
       "category": "technology",
-      "publishedAt": "2026-12-09T06:45:37+00:00"
+      "publishedAt": "2026-12-09T13:09:45+00:00"
     },
     {
-      "id": "cfeb33668d5a07ca006672e4",
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "id": "066304200c43b4332c7bea72",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
       "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC Technology",
       "country": "uk",
       "category": "technology",
-      "publishedAt": "2026-12-09T06:36:58+00:00"
+      "publishedAt": "2026-12-09T13:08:04+00:00"
+    },
+    {
+      "id": "0a0522211395a67a3702f718",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T12:49:43+00:00"
+    },
+    {
+      "id": "9b226d56709400dac8ba48f9",
+      "title": "Lecteurs du « Monde » : romans, films, jeux vidéo… votez pour vos œuvres préférées de 2026",
+      "summary": "Alors que la fin de l’année approche, l’heure est à la fête, mais aussi aux bilans. Nous vous proposons de réaliser un classement des œuvres parues cette année qui vous ont le plus marqué.",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/lecteurs-du-monde-romans-films-jeux-video-votez-pour-vos-uvres-preferees-de-2026_6819785_4355770.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T12:38:42+00:00"
+    },
+    {
+      "id": "ed61e6d23acce0d219b48286",
+      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+      "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
+      "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T12:16:54+00:00"
+    },
+    {
+      "id": "4c0d3c7b2b37bab84c4f52f7",
+      "title": "Escroquerie aux cryptomonnaies : à Nancy, quatre hommes condamnés à des peines de trois à dix ans de prison",
+      "summary": "Ils ont été condamnés pour escroquerie aux faux placements en cryptomonnaies ou en diamants. Le préjudice total atteint 4 millions d’euros.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/escroquerie-aux-cryptomonnaies-a-nancy-quatre-hommes-condamnes-a-des-peines-de-trois-a-dix-ans-de-prison_6819782_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T12:01:52+00:00"
+    },
+    {
+      "id": "34c11aea83c683da9bb90b5b",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-09T11:01:36+00:00"
+    },
+    {
+      "id": "8f982a5ab86c61844c4aedc6",
+      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
+      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+      "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-09T10:44:41+00:00"
+    },
+    {
+      "id": "317ce330e89d711c004a0699",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T10:33:42+00:00"
+    },
+    {
+      "id": "faa24bff9486a096f6ecfbbf",
+      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+      "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-09T09:31:05+00:00"
+    },
+    {
+      "id": "fbf3f3119118ed0866e2783e",
+      "title": "Après le « boom » de l’IA vient la « bulle » : retour sur une métaphore financière qui annonce le pire",
+      "summary": "Si le monde économique s’inquiète d’une crise imminente liée à l’intelligence artificielle, l’image de la sphère gonflée d’air pour qualifier des actifs fragiles suscitant l’emballement est apparue à Londres au début du XVIIIᵉ siècle.",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/09/apres-le-boom-de-l-ia-vient-la-bulle-retour-sur-une-metaphore-financiere-qui-annonce-le-pire_6819759_3232.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-09T09:00:11+00:00"
     },
     {
       "id": "199615e7ee0c1afa64a064a2",
@@ -99,6 +627,28 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-08T23:10:52+00:00"
+    },
+    {
+      "id": "2911d68e9a493a4d94e8bc4d",
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
+      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-08T22:09:55+00:00"
+    },
+    {
+      "id": "cf1e6bffb227f54cba2115c0",
+      "title": "What AOC's Senate run could mean for her political future",
+      "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
+      "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-08T21:24:03+00:00"
     },
     {
       "id": "94e8aa187a14b2411f392578",
@@ -189,17 +739,6 @@
       "publishedAt": "2026-12-08T17:06:54+00:00"
     },
     {
-      "id": "baf3a8b309dd89f2a173d928",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-08T16:56:50+00:00"
-    },
-    {
       "id": "6a7292b121927cb636064556",
       "title": "Le gouvernement britannique prévoit d’interdire de réseaux sociaux les moins de 16 ans pour « rendre leur enfance aux enfants »",
       "summary": "L’interdiction, qui entrera en vigueur en mai 2027, pourrait concerner quelque 200 plateformes, dont YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest ou Threads, ainsi que d’autres services qui permettraient de la contourner.",
@@ -230,18 +769,18 @@
       "source": "Le Monde Pixels",
       "country": "fr",
       "category": "technology",
-      "publishedAt": "2026-12-08T16:30:33+00:00"
+      "publishedAt": "2026-12-08T16:30:32+00:00"
     },
     {
-      "id": "bc993287ad7a666bc45be407",
-      "title": "« L’IA empêchera de prédire les métiers de demain, et c’est une bonne nouvelle »",
+      "id": "086bf09bfc22881a54442135",
+      "title": "Avec l’IA, « un diplôme qui n’apprend qu’à exécuter est un diplôme qui insère de moins en moins »",
       "summary": "A l’heure de l’intelligence artificielle, financer les universités sur la base de l’insertion professionnelle à court terme n’a plus de sens, estime l’universitaire Hugo Gaillard, dans une tribune au « Monde », qui appelle à se défaire de cette logique propre au macronisme.",
       "url": "https://www.lemonde.fr/idees/article/2026/12/08/l-ia-empechera-de-predire-les-metiers-de-demain-et-c-est-une-bonne-nouvelle_6819516_3232.html",
       "imageUrl": null,
       "source": "Le Monde Pixels",
       "country": "fr",
       "category": "technology",
-      "publishedAt": "2026-12-08T16:00:31+00:00"
+      "publishedAt": "2026-12-08T16:00:16+00:00"
     },
     {
       "id": "f4d6a4a7184ca429670a6c3d",
@@ -288,17 +827,6 @@
       "publishedAt": "2026-12-08T12:55:09+00:00"
     },
     {
-      "id": "af963007bd6997d53fd0e122",
-      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-08T12:34:08+00:00"
-    },
-    {
       "id": "a3e2872151c23bdd78bb72cd",
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
       "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
@@ -319,72 +847,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-08T11:35:44+00:00"
-    },
-    {
-      "id": "f7676f314b58cfc67177b6ec",
-      "title": "Quatorze personnes arrêtées en France soupçonnées d’avoir commandité des viols et tortures d’enfants retransmis en direct depuis les Philippines",
-      "summary": "Cette pratique pédocriminelle consiste à « payer des intermédiaires locaux pour diriger et regarder en temps réel des viols, agressions sexuelles, actes de torture et de barbarie sur des victimes mineures », selon la procureure, qui promet que des opérations concernant d’autres pays suivront à l’avenir.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/08/quatorze-personnes-arretees-en-france-soupconnees-d-avoir-commandite-des-viols-et-tortures-d-enfants-retransmis-en-direct-depuis-les-philippines_6819463_3224.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-08T11:18:04+00:00"
-    },
-    {
-      "id": "99c619ecb05d78345d9f3f38",
-      "title": "Arnaques financières : une « aggravation inédite » en 2026, alerte l’Autorité des marchés financiers",
-      "summary": "Dans son baromètre annuel de l’épargne et de l’investissement, l’AMF témoigne d’une hausse de plus de 31 % de ces arnaques en un an, renforcée notamment par les nouveaux outils technologiques comme l’intelligence artificielle.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/08/arnaques-financieres-une-aggravation-inedite-en-2026-alerte-l-autorite-des-marches-financiers_6819458_3234.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-08T10:28:23+00:00"
-    },
-    {
-      "id": "e77631b7563cd4cdb988a519",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-08T10:17:17+00:00"
-    },
-    {
-      "id": "b886f2a9ffa6cf7b1c76f02a",
-      "title": "Services de cloud : l’Union européenne impose des obligations renforcées à Amazon et Microsoft pour éviter des abus",
-      "summary": "L’informatique en ligne est aujourd’hui un pilier des services du quotidien. Pour la Commission européenne, il existe « une forte dépendance à l’égard [des] écosystèmes » de ces deux géants américains du Net, alors que plusieurs pannes majeures ont eu lieu ces derniers mois.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/services-de-cloud-l-union-europeenne-impose-des-obligations-renforcees-a-amazon-et-microsoft-pour-eviter-des-abus_6819453_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-08T10:02:44+00:00"
-    },
-    {
-      "id": "958db33defef2a1e62adf84e",
-      "title": "Le nombre de contenus pédocriminels générés par IA explose, estime la Fondation pour l’enfance",
-      "summary": "Dans un rapport publié mardi 8 décembre, la Fondation alerte sur la progression rapide du nombre de contenus pédocriminels générés par intelligence artificielle et émet une série de recommandations.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/le-nombre-de-contenus-pedocriminels-generes-par-ia-explose-estime-la-fondation-pour-l-enfance_6819451_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-08T10:02:01+00:00"
-    },
-    {
-      "id": "7561e8fc77befdc62eb5fbd6",
-      "title": "Seven key questions about the UK's social media ban for under-16s",
-      "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-08T09:59:39+00:00"
     },
     {
       "id": "aa27869d37081406baf7fe99",
@@ -420,17 +882,6 @@
       "publishedAt": "2026-12-08T08:09:19+00:00"
     },
     {
-      "id": "da3b81c0f9ed0b005730e8dc",
-      "title": "« Une coupure temporaire d’Internet pourrait devoir être envisagée si trop de systèmes essentiels étaient déclarés vulnérables »",
-      "summary": "Des membres de l’équipe cybersécurité et cryptographie de Télécom Paris alertent, dans une tribune au « Monde », sur les dangers que fait peser l’intelligence artificielle sur la sécurité de la cryptologie, clé de voûte des échanges numériques.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/08/une-coupure-temporaire-d-internet-pourrait-devoir-etre-envisagee-si-trop-de-systemes-essentiels-etaient-declares-vulnerables_6819431_3232.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-08T06:00:03+00:00"
-    },
-    {
       "id": "ed896aca033065d44be11a9d",
       "title": "Two years after Assad, optimism gives way to realism in Syria",
       "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
@@ -440,28 +891,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-08T05:53:15+00:00"
-    },
-    {
-      "id": "5965426384852fd9dfbd0e84",
-      "title": "L’influenceur Dylan Thiry, soupçonné d’avoir détourné des cagnottes au profit de Madagascar, jugé pour « abus de confiance » à Paris",
-      "summary": "En 2022, l’ancien candidat de télé-réalité avait collecté par le biais de cagnottes en ligne 255 021 euros, qu’il est accusé d’avoir détournés. La décision du tribunal a été mise en délibéré au 18 janvier 2027.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/l-influenceur-dylan-thiry-juge-pour-abus-de-confiance-a-paris_6819429_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-08T05:37:19+00:00"
-    },
-    {
-      "id": "859b6d3e10ef6b4cf674cce0",
-      "title": "« On a le devoir de réfléchir aux risques de l’IA » : les jeunes ingénieurs en intelligence artificielle confrontés aux enjeux éthiques",
-      "summary": "Effets sur l’emploi, l’écologie, l’apprentissage, la sécurité… Les étudiants et jeunes ingénieurs spécialisés dans l’intelligence artificielle sont aux premières loges des questionnements posés par la course au développement de ces technologies. Les établissements cherchent également comment se positionner.",
-      "url": "https://www.lemonde.fr/campus/article/2026/12/08/on-a-le-devoir-de-reflechir-aux-risques-de-l-ia-les-jeunes-ingenieurs-en-intelligence-artificielle-confrontes-aux-enjeux-ethiques_6819423_4401467.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-08T05:30:18+00:00"
     },
     {
       "id": "ab2491314946567492b784c3",
@@ -497,39 +926,6 @@
       "publishedAt": "2026-12-08T02:28:45+00:00"
     },
     {
-      "id": "717227f97eea31792b286464",
-      "title": "Intelligence artificielle : des élus californiens proposent des lois pour freiner l’autoamélioration de la technologie",
-      "summary": "Le texte du sénateur démocrate Josh Becker prévoit notamment de plafonner la puissance de calcul consacrée aux IA qui conçoivent elles-mêmes leurs successeurs. La démarche se heurte de front à la Maison Blanche, qui refuse toute régulation fédérale.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/intelligence-artificielle-des-elus-californiens-proposent-des-lois-pour-freiner-l-auto-amelioration-de-la-technologie_6819256_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-08T00:59:07+00:00"
-    },
-    {
-      "id": "6070c8cd75b65ad9aa04b288",
-      "title": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra effet en mai 2027",
-      "summary": "La mesure avait été annoncée en juin par Keir Starmer, le prédécesseur d’Andy Burnham à la tête du gouvernement britannique, à l’issue d’une consultation nationale. Près de neuf parents à avoir répondu sur dix s’étaient alors déclarés favorables à cette interdiction, selon Downing Street.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-08T00:10:24+00:00"
-    },
-    {
-      "id": "86fca75af37c3a0d35131d74",
-      "title": "Social media to be banned for under-16s from May",
-      "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-07T22:30:03+00:00"
-    },
-    {
       "id": "96aec879125832c8c1b14d43",
       "title": "Nasa publishes first images of the Universe from new space telescope",
       "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
@@ -539,39 +935,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-07T21:42:06+00:00"
-    },
-    {
-      "id": "b9d5a5e1f63368ae88b8cbfa",
-      "title": "Snubs and surprises from this year's Golden Globe nominations",
-      "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
-      "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-07T21:19:41+00:00"
-    },
-    {
-      "id": "4c31827ab43e1d085a972667",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-07T21:16:30+00:00"
-    },
-    {
-      "id": "edd4c1e3c9da14753321fb7f",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-07T20:59:09+00:00"
     },
     {
       "id": "fb785bf0764c15b5ba9006cf",
@@ -594,83 +957,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-07T17:08:23+00:00"
-    },
-    {
-      "id": "ad05689a79712e0d880aeb8f",
-      "title": "What do Australian teenagers think of the social media ban one year on?",
-      "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
-      "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-07T11:51:28+00:00"
-    },
-    {
-      "id": "8d58c9d9460aff33f88af482",
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-07T10:47:52+00:00"
-    },
-    {
-      "id": "fafa616df3ce665336fd9378",
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-07T00:28:13+00:00"
-    },
-    {
-      "id": "7be865f5ac9c382bdfd0919b",
-      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
-      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-06T22:51:59+00:00"
-    },
-    {
-      "id": "45e2fde8447694de08ea1951",
-      "title": "Watch: Destruction as tornadoes hit southern US states",
-      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-06T21:27:27+00:00"
-    },
-    {
-      "id": "bcef20fe449ec71c6a9703c9",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
-      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-06T13:04:25+00:00"
-    },
-    {
-      "id": "819cd0f03543fe1f6716e691",
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
-      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-06T02:39:16+00:00"
     },
     {
       "id": "091c6793884900e2f01d5420",
