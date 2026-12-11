@@ -198,4 +198,19 @@
     <string name="about_changelog_v140706">Versione 1.407.06
 - Aggiunto supporto ai Google Play Services
 - Ottimizzazioni e bug risolti</string>
+    <string name="about_changelog_v1121108">Version 1.1211.08
+- Auryx Turbo: faster browsing with optimised caching and rendering
+- Check for updates from GitHub Releases, right from Settings
+- Auryx Shield: blocks well-known trackers and counts how many
+- Data saver: blocks network images when enabled
+- What\'s New at first launch: every version\'s news, shown once
+- Release workflow: v* tags build the signed APK and publish a GitHub Release</string>
+
+    <!-- Auryx 1.1211.08 -->
+    <string name="auryx_whats_new_title">What\'s new in AuryxBrowser 1.1211.08</string>
+    <string name="auryx_whats_new">What\'s new in this version</string>
+    <string name="auryx_great">Awesome</string>
+    <string name="auryx_data_saver">Data Saver (Auryx Turbo)</string>
+    <string name="auryx_blocked_trackers">Trackers blocked by Auryx Shield: %1$d</string>
+    <string name="auryx_update_check_failed">Could not check for updates: %1$s</string>
 </resources>
