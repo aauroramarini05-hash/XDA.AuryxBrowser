@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AuryxBrowser</string>
+    <string name="app_name">DreamerBrowser</string>
     
     <!-- Navigation -->
     <string name="nav_home">Startseite</string>
@@ -59,7 +59,7 @@
     <string name="settings_up_to_date">Aktuell</string>
     <string name="settings_up_to_date_msg">Sie haben die neueste Version (%s)</string>
     <string name="settings_update_available">Update verfügbar</string>
-    <string name="settings_update_available_msg">Eine neue Version von AuryxBrowser ist verfügbar.\n\nAktuell: %1$s\nNeueste: %2$s</string>
+    <string name="settings_update_available_msg">Eine neue Version von DreamerBrowser ist verfügbar.\n\nAktuell: %1$s\nNeueste: %2$s</string>
     <string name="settings_download_update">Update herunterladen</string>
     
     <!-- Bookmarks -->
@@ -91,7 +91,7 @@
     <string name="tab_opened_new">In neuem Tab geöffnet</string>
     
     <!-- Tools -->
-    <string name="tools_title">AuryxTools</string>
+    <string name="tools_title">Dreamer Tools</string>
     <string name="tools_subtitle">Integrierte Dienstprogramme für Power-User</string>
     <string name="tool_network_monitor">Netzwerk-Monitor</string>
     <string name="tool_network_monitor_desc">IP, Verbindungstyp, Latenz</string>
