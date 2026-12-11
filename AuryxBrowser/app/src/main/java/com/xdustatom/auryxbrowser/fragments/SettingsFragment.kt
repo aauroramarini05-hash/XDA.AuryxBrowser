@@ -1,16 +1,20 @@
 package com.xdustatom.auryxbrowser.fragments
 
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.view.View
 import android.widget.ArrayAdapter
 import android.widget.AutoCompleteTextView
 import android.widget.TextView
 import android.widget.Toast
+import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.content.ContextCompat
 import androidx.core.os.LocaleListCompat
 import androidx.fragment.app.Fragment
+import androidx.lifecycle.lifecycleScope
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.card.MaterialCardView
 import com.google.android.material.switchmaterial.SwitchMaterial
@@ -19,7 +23,11 @@ import com.xdustatom.auryxbrowser.BuildConfig
 import com.xdustatom.auryxbrowser.R
 import com.xdustatom.auryxbrowser.activities.BrowserStore
 import com.xdustatom.auryxbrowser.activities.MainActivity
+import com.xdustatom.auryxbrowser.utils.AuryxWhatsNew
 import com.xdustatom.auryxbrowser.utils.LocaleHelper
+import com.xdustatom.auryxbrowser.utils.TrackingBlocklist
+import com.xdustatom.auryxbrowser.utils.UpdateChecker
+import kotlinx.coroutines.launch
 
 class SettingsFragment : Fragment(R.layout.fragment_settings) {
 
@@ -48,6 +56,7 @@ class SettingsFragment : Fragment(R.layout.fragment_settings) {
         val swDesktop = view.findViewById<SwitchMaterial>(R.id.swDesktopMode)
         val swJavascript = view.findViewById<SwitchMaterial>(R.id.swJavascript)
         val swLoadImages = view.findViewById<SwitchMaterial>(R.id.swLoadImages)
+        val swDataSaver = view.findViewById<SwitchMaterial>(R.id.swDataSaver)
         val etHome = view.findViewById<TextInputEditText>(R.id.etHomeUrl)
         val dropSearchEngine = view.findViewById<AutoCompleteTextView>(R.id.dropSearchEngine)
         val dropLanguage = view.findViewById<AutoCompleteTextView>(R.id.dropLanguage)
@@ -58,7 +67,10 @@ class SettingsFragment : Fragment(R.layout.fragment_settings) {
         val btnSave = view.findViewById<MaterialButton>(R.id.btnSaveSettings)
         val btnClearHistory = view.findViewById<MaterialButton>(R.id.btnClearHistorySettings)
         val btnClearBookmarks = view.findViewById<MaterialButton>(R.id.btnClearBookmarksSettings)
+        val btnCheckUpdates = view.findViewById<MaterialButton>(R.id.btnCheckUpdates)
+        val btnWhatsNew = view.findViewById<MaterialButton>(R.id.btnWhatsNew)
         val tvVersion = view.findViewById<TextView>(R.id.tvVersion)
+        val tvBlockedTrackers = view.findViewById<TextView>(R.id.tvBlockedTrackers)
 
         val searchEngines = listOf("DuckDuckGo", "Google", "Bing")
         val languageOptions = listOf(
@@ -93,6 +105,7 @@ class SettingsFragment : Fragment(R.layout.fragment_settings) {
         swDesktop.isChecked = prefs.getBoolean(MainActivity.KEY_DESKTOP_MODE, false)
         swJavascript.isChecked = prefs.getBoolean(MainActivity.KEY_JAVASCRIPT_ENABLED, true)
         swLoadImages.isChecked = prefs.getBoolean(MainActivity.KEY_LOAD_IMAGES, true)
+        swDataSaver.isChecked = prefs.getBoolean(MainActivity.KEY_DATA_SAVER, false)
 
         etHome.setText(
             prefs.getString(MainActivity.KEY_HOME, MainActivity.DEFAULT_HOME)
@@ -135,6 +148,64 @@ class SettingsFragment : Fragment(R.layout.fragment_settings) {
         }
 
         tvVersion.text = "Version ${BuildConfig.VERSION_NAME}"
+        tvBlockedTrackers.text = getString(
+            R.string.auryx_blocked_trackers,
+            TrackingBlocklist.blockedCount(requireContext())
+        )
+
+        btnCheckUpdates.setOnClickListener {
+            Toast.makeText(
+                requireContext(),
+                getString(R.string.settings_checking_updates),
+                Toast.LENGTH_SHORT
+            ).show()
+            viewLifecycleOwner.lifecycleScope.launch {
+                val result = runCatching { UpdateChecker.checkForUpdates() }.getOrNull()
+                if (!isAdded) return@launch
+                if (result == null || (result.error != null && result.latestVersion == null)) {
+                    Toast.makeText(
+                        requireContext(),
+                        getString(
+                            R.string.auryx_update_check_failed,
+                            result?.error ?: "unknown error"
+                        ),
+                        Toast.LENGTH_LONG
+                    ).show()
+                    return@launch
+                }
+                if (result.hasUpdate) {
+                    AlertDialog.Builder(requireContext(), R.style.AlertDialogTheme)
+                        .setTitle(R.string.settings_update_available)
+                        .setMessage(
+                            getString(
+                                R.string.settings_update_available_msg,
+                                UpdateChecker.getCurrentVersion(),
+                                result.latestVersion ?: ""
+                            )
+                        )
+                        .setPositiveButton(R.string.settings_download_update) { _, _ ->
+                            startActivity(
+                                Intent(Intent.ACTION_VIEW, Uri.parse(result.downloadUrl))
+                            )
+                        }
+                        .setNegativeButton(android.R.string.cancel, null)
+                        .show()
+                } else {
+                    Toast.makeText(
+                        requireContext(),
+                        getString(
+                            R.string.settings_up_to_date_msg,
+                            UpdateChecker.getCurrentVersion()
+                        ),
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
+            }
+        }
+
+        btnWhatsNew.setOnClickListener {
+            AuryxWhatsNew.show(requireActivity())
+        }
 
         btnSave.setOnClickListener {
             val home = etHome.text?.toString()?.trim().orEmpty()
@@ -154,6 +225,7 @@ class SettingsFragment : Fragment(R.layout.fragment_settings) {
                 .putBoolean(MainActivity.KEY_DESKTOP_MODE, swDesktop.isChecked)
                 .putBoolean(MainActivity.KEY_JAVASCRIPT_ENABLED, swJavascript.isChecked)
                 .putBoolean(MainActivity.KEY_LOAD_IMAGES, swLoadImages.isChecked)
+                .putBoolean(MainActivity.KEY_DATA_SAVER, swDataSaver.isChecked)
                 .putString(MainActivity.KEY_HOME, normalizedHome)
                 .putString(MainActivity.KEY_SEARCH_ENGINE, safeSearchEngine)
                 .putString(MainActivity.KEY_APP_LANGUAGE, safeLanguage.languageTag)
