@@ -1,7 +1,7 @@
 #!/bin/bash
 
 echo "=== AuryxBrowser Build Script ==="
-echo "Building AuryxBrowser v1.305.01"
+echo "Building AuryxBrowser v1.1211.08"
 echo ""
 
 # Check if running in CI or local
