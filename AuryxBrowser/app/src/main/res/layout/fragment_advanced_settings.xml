@@ -18,28 +18,28 @@
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Blocco annunci" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Blocca gli annunci indesiderati" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swAdBlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swAdBlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
         </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="72dp" android:background="?attr/dreamerBorder"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
             <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_tracking" app:tint="?attr/colorPrimary" android:contentDescription="@null" android:layout_marginEnd="16dp"/>
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Protezione anti-tracciamento" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Blocca i tracker dei siti" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swAntiTracking" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swAntiTracking" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
         </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="72dp" android:background="?attr/dreamerBorder"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
             <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_download" app:tint="?attr/colorPrimary" android:contentDescription="@null" android:layout_marginEnd="16dp"/>
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Modalità risparmio dati" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Riduci il consumo di dati" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swDataSaverAdvanced" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swDataSaverAdvanced" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
         </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="72dp" android:background="?attr/dreamerBorder"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
             <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_dns" app:tint="?attr/colorPrimary" android:contentDescription="@null" android:layout_marginEnd="16dp"/>
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="DNS sicuro" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Usa DNS sicuro (DoH)" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swSecureDns" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swSecureDns" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
         </LinearLayout>
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>

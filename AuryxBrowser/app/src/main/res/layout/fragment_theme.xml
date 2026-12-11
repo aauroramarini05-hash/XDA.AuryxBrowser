@@ -46,7 +46,7 @@
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tema natalizio" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Attiva l'atmosfera natalizia di DreamerBrowser" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swChristmasTheme" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swChristmasTheme" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
         </LinearLayout>
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>

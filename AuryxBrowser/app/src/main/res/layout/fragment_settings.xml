@@ -78,28 +78,28 @@
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Modalità desktop" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mostra i siti in versione desktop" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swDesktopMode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swDesktopMode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
         </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="16dp" android:background="?attr/dreamerBorder"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
             
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="JavaScript" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consenti ai siti di eseguire JavaScript" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swJavascript" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swJavascript" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
         </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="16dp" android:background="?attr/dreamerBorder"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
             
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Carica immagini" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Carica automaticamente le immagini" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swLoadImages" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swLoadImages" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
         </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="16dp" android:background="?attr/dreamerBorder"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
             
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Risparmio dati" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Riduci il consumo di dati" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swDataSaver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swDataSaver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
         </LinearLayout>
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
@@ -149,7 +149,7 @@
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tema natalizio" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Attiva l'atmosfera natalizia di DreamerBrowser" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
             </LinearLayout>
-            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swChristmasTheme" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swChristmasTheme" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
         </LinearLayout>
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
