@@ -1,30 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="16dp"
-    android:background="@color/surface_dark">
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Tabs"
-        android:textColor="@color/text_primary"
-        android:textSize="22sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="12dp" />
-
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/btnNewTab"
-        style="@style/Widget.Material3.Button"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="New Tab" />
-
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/tabsRecycler"
-        android:layout_width="match_parent"
-        android:layout_height="360dp"
-        android:layout_marginTop="12dp" />
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_dreamer" android:orientation="vertical" android:padding="20dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:src="@drawable/ic_tabs" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Schede" android:textColor="?attr/dreamerTextPrimary" android:textSize="26sp" android:textStyle="bold" android:layout_marginStart="12dp" android:layout_weight="1"/>
+        
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/tabsRecycler" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_marginTop="16dp" android:layout_weight="1" android:clipToPadding="false"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnCloseAllTabs" android:layout_width="0dp" android:layout_height="54dp" android:text="Chiudi tutto" android:textAllCaps="false" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:textStyle="bold" app:backgroundTint="?attr/dreamerSurface" app:cornerRadius="27dp" app:strokeColor="?attr/dreamerBorder" app:strokeWidth="1dp" app:icon="@drawable/ic_trash" app:iconTint="?attr/dreamerTextPrimary" android:layout_weight="1"/>
+        <View android:layout_width="12dp" android:layout_height="1dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnNewTab" android:layout_width="0dp" android:layout_height="54dp" android:text="+ Nuova scheda" android:textAllCaps="false" android:textColor="#000000" android:textSize="16sp" android:textStyle="bold" app:backgroundTint="?attr/colorPrimary" app:cornerRadius="27dp" android:layout_weight="1"/>
+    </LinearLayout>
 </LinearLayout>

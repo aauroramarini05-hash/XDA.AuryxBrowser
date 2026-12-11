@@ -1,61 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@color/background_dark">
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical">
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:padding="16dp">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Tabs"
-                android:textColor="@color/text_primary"
-                android:textSize="24sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:id="@+id/tvTabCount"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="0 tabs"
-                android:textColor="@color/text_secondary"
-                android:textSize="14sp" />
-
-        </LinearLayout>
-
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/recyclerView"
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1"
-            android:padding="8dp"
-            android:clipToPadding="false"
-            android:paddingBottom="80dp" />
-
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_dreamer" android:orientation="vertical" android:padding="20dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:src="@drawable/ic_tabs" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Schede" android:textColor="?attr/dreamerTextPrimary" android:textSize="26sp" android:textStyle="bold" android:layout_marginStart="12dp" android:layout_weight="1"/>
+        <ImageButton android:id="@+id/btnAddTabTop" android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/bg_dreamer_button_dark" android:contentDescription="Nuova scheda" android:padding="10dp" android:src="@drawable/ic_plus" app:tint="?attr/colorPrimary" /><ImageButton android:id="@+id/btnTabsMore" android:layout_width="44dp" android:layout_height="44dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Altre opzioni" android:padding="10dp" android:src="@drawable/ic_more_vertical" app:tint="?attr/dreamerTextPrimary" />
     </LinearLayout>
-
-    <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/fabNewTab"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="bottom|end"
-        android:layout_margin="16dp"
-        android:layout_marginBottom="80dp"
-        android:src="@drawable/ic_add"
-        app:backgroundTint="@color/neon_green"
-        app:tint="@color/background_dark" />
-
-</androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <TextView android:id="@+id/tvTabCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 schede" android:textColor="?attr/dreamerTextSecondary" android:textSize="14sp" android:layout_marginTop="6dp"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recyclerView" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_marginTop="16dp" android:layout_weight="1"
+        android:clipToPadding="false" android:paddingBottom="12dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnCloseAllTabs" android:layout_width="0dp" android:layout_height="54dp" android:text="Chiudi tutto" android:textAllCaps="false" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:textStyle="bold" app:backgroundTint="?attr/dreamerSurface" app:cornerRadius="27dp" app:strokeColor="?attr/dreamerBorder" app:strokeWidth="1dp" app:icon="@drawable/ic_trash" app:iconTint="?attr/dreamerTextPrimary" android:layout_weight="1"/>
+        <View android:layout_width="12dp" android:layout_height="1dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnNewTab" android:layout_width="0dp" android:layout_height="54dp" android:text="+ Nuova scheda" android:textAllCaps="false" android:textColor="#000000" android:textSize="16sp" android:textStyle="bold" app:backgroundTint="?attr/colorPrimary" app:cornerRadius="27dp" android:layout_weight="1"/>
+    </LinearLayout>
+</LinearLayout>

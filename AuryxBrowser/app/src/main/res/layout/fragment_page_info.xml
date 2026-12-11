@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_dark">
+    android:background="@drawable/bg_dreamer">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -15,7 +15,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Page Info"
-            android:textColor="@color/text_primary"
+            android:textColor="?attr/dreamerTextPrimary"
             android:textSize="24sp"
             android:textStyle="bold"
             android:padding="16dp" />
@@ -26,10 +26,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -42,7 +42,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="URL"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="?attr/dreamerTextSecondary"
                     android:textSize="12sp" />
 
                 <TextView
@@ -51,7 +51,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
                     android:text="-"
-                    android:textColor="@color/neon_green"
+                    android:textColor="?attr/colorPrimary"
                     android:textSize="14sp"
                     android:textIsSelectable="true" />
 
@@ -65,10 +65,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -82,7 +82,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="Page Title"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="?attr/dreamerTextSecondary"
                     android:textSize="14sp" />
 
                 <TextView
@@ -90,7 +90,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="-"
-                    android:textColor="@color/text_primary"
+                    android:textColor="?attr/dreamerTextPrimary"
                     android:textSize="14sp" />
 
             </LinearLayout>
@@ -103,10 +103,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -120,7 +120,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="Security"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="?attr/dreamerTextSecondary"
                     android:textSize="14sp" />
 
                 <TextView
@@ -128,7 +128,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="-"
-                    android:textColor="@color/neon_green"
+                    android:textColor="?attr/colorPrimary"
                     android:textSize="14sp"
                     android:textStyle="bold" />
 
@@ -142,10 +142,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -159,7 +159,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="Load Time"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="?attr/dreamerTextSecondary"
                     android:textSize="14sp" />
 
                 <TextView
@@ -167,7 +167,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="-"
-                    android:textColor="@color/text_primary"
+                    android:textColor="?attr/dreamerTextPrimary"
                     android:textSize="14sp" />
 
             </LinearLayout>
@@ -180,10 +180,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -196,7 +196,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="User Agent"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="?attr/dreamerTextSecondary"
                     android:textSize="12sp" />
 
                 <TextView
@@ -205,7 +205,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
                     android:text="-"
-                    android:textColor="@color/text_primary"
+                    android:textColor="?attr/dreamerTextPrimary"
                     android:textSize="12sp"
                     android:textIsSelectable="true" />
 

@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_dark"
+    android:background="@drawable/bg_dreamer"
     android:clipToPadding="false"
     android:fillViewport="true">
 
@@ -18,7 +18,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Google Maps Hub"
-            android:textColor="@color/text_primary"
+            android:textColor="?attr/dreamerTextPrimary"
             android:textSize="24sp"
             android:textStyle="bold" />
 
@@ -26,8 +26,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:text="Ricerca in zona con Maps + assistente AuryxAI ottimizzato per mappe"
-            android:textColor="@color/text_secondary"
+            android:text="Ricerca in zona con Maps + assistente DreamerAI ottimizzato per mappe"
+            android:textColor="?attr/dreamerTextSecondary"
             android:textSize="14sp" />
 
         <WebView
@@ -35,7 +35,7 @@
             android:layout_width="match_parent"
             android:layout_height="320dp"
             android:layout_marginTop="12dp"
-            android:background="@color/surface_elevated" />
+            android:background="?attr/dreamerCard" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnToggleMapSize"
@@ -44,8 +44,8 @@
             android:layout_marginTop="8dp"
             android:text="Espandi mappa"
             android:textAllCaps="false"
-            android:textColor="@color/text_primary"
-            app:backgroundTint="@color/surface_elevated" />
+            android:textColor="?attr/dreamerTextPrimary"
+            app:backgroundTint="?attr/dreamerCard" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnDetectLocation"
@@ -54,8 +54,8 @@
             android:layout_marginTop="14dp"
             android:text="Rileva posizione GPS"
             android:textAllCaps="false"
-            android:textColor="@color/background_dark"
-            app:backgroundTint="@color/neon_green" />
+            android:textColor="?attr/dreamerBackground"
+            app:backgroundTint="?attr/colorPrimary" />
 
         <TextView
             android:id="@+id/tvLocationStatus"
@@ -63,7 +63,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
             android:text="Nessuna posizione acquisita"
-            android:textColor="@color/text_primary"
+            android:textColor="?attr/dreamerTextPrimary"
             android:textSize="14sp" />
 
         <TextView
@@ -72,7 +72,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
             android:text="Statistiche posizione in attesa"
-            android:textColor="@color/text_secondary"
+            android:textColor="?attr/dreamerTextSecondary"
             android:textSize="13sp" />
 
         <TextView
@@ -80,7 +80,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="14dp"
             android:text="Ricerche rapide su Google Maps"
-            android:textColor="@color/text_primary"
+            android:textColor="?attr/dreamerTextPrimary"
             android:textSize="16sp"
             android:textStyle="bold" />
 
@@ -91,8 +91,8 @@
             android:layout_marginTop="8dp"
             android:text="Trova ristoranti in zona"
             android:textAllCaps="false"
-            android:textColor="@color/text_primary"
-            app:backgroundTint="@color/surface_elevated" />
+            android:textColor="?attr/dreamerTextPrimary"
+            app:backgroundTint="?attr/dreamerCard" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSearchFuel"
@@ -101,8 +101,8 @@
             android:layout_marginTop="8dp"
             android:text="Trova distributori vicini"
             android:textAllCaps="false"
-            android:textColor="@color/text_primary"
-            app:backgroundTint="@color/surface_elevated" />
+            android:textColor="?attr/dreamerTextPrimary"
+            app:backgroundTint="?attr/dreamerCard" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSearchHotels"
@@ -111,8 +111,8 @@
             android:layout_marginTop="8dp"
             android:text="Trova hotel in zona"
             android:textAllCaps="false"
-            android:textColor="@color/text_primary"
-            app:backgroundTint="@color/surface_elevated" />
+            android:textColor="?attr/dreamerTextPrimary"
+            app:backgroundTint="?attr/dreamerCard" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSearchPharmacies"
@@ -121,8 +121,8 @@
             android:layout_marginTop="8dp"
             android:text="Trova farmacie vicine"
             android:textAllCaps="false"
-            android:textColor="@color/text_primary"
-            app:backgroundTint="@color/surface_elevated" />
+            android:textColor="?attr/dreamerTextPrimary"
+            app:backgroundTint="?attr/dreamerCard" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -135,14 +135,14 @@
                 android:layout_width="26dp"
                 android:layout_height="26dp"
                 android:src="@drawable/ic_auryx_ai"
-                android:contentDescription="AuryxAI" />
+                android:contentDescription="DreamerAI" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
-                android:text="AuryxAI (Gemini)"
-                android:textColor="@color/text_primary"
+                android:text="DreamerAI (Gemini)"
+                android:textColor="?attr/dreamerTextPrimary"
                 android:textSize="18sp"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -152,31 +152,31 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:background="@drawable/bg_surface"
+            android:background="@drawable/bg_dreamer_card"
             android:hint="Es: suggeriscimi un hotel tranquillo vicino alla mia posizione"
             android:inputType="textMultiLine"
             android:minHeight="88dp"
             android:padding="12dp"
-            android:textColor="@color/text_primary"
-            android:textColorHint="@color/text_secondary" />
+            android:textColor="?attr/dreamerTextPrimary"
+            android:textColorHint="?attr/dreamerTextSecondary" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnAskAuryxAi"
             android:layout_width="match_parent"
             android:layout_height="52dp"
             android:layout_marginTop="10dp"
-            android:text="Chiedi ad AuryxAI"
+            android:text="Chiedi ad DreamerAI"
             android:textAllCaps="false"
-            android:textColor="@color/background_dark"
-            app:backgroundTint="@color/neon_green" />
+            android:textColor="?attr/dreamerBackground"
+            app:backgroundTint="?attr/colorPrimary" />
 
         <TextView
             android:id="@+id/tvAuryxAiOutput"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="Le risposte di AuryxAI appariranno qui"
-            android:textColor="@color/text_secondary"
+            android:text="Le risposte di DreamerAI appariranno qui"
+            android:textColor="?attr/dreamerTextSecondary"
             android:textSize="14sp" />
 
     </LinearLayout>

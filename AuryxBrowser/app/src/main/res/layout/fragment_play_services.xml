@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_dark"
+    android:background="@drawable/bg_dreamer"
     android:fillViewport="true"
     android:clipToPadding="false">
 
@@ -18,7 +18,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Google Services Hub"
-            android:textColor="@color/text_primary"
+            android:textColor="?attr/dreamerTextPrimary"
             android:textSize="24sp"
             android:textStyle="bold" />
 
@@ -26,9 +26,9 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -42,14 +42,14 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="Play Services"
-                    android:textColor="@color/text_secondary" />
+                    android:textColor="?attr/dreamerTextSecondary" />
 
                 <TextView
                     android:id="@+id/tvPlayStatus"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Checking..."
-                    android:textColor="@color/neon_green"
+                    android:textColor="?attr/colorPrimary"
                     android:textStyle="bold" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
@@ -61,8 +61,8 @@
             android:layout_marginTop="12dp"
             android:text="Check updates via Play"
             android:textAllCaps="false"
-            android:textColor="@color/background_dark"
-            app:backgroundTint="@color/neon_green" />
+            android:textColor="?attr/dreamerBackground"
+            app:backgroundTint="?attr/colorPrimary" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnRateApp"
@@ -71,8 +71,8 @@
             android:layout_marginTop="10dp"
             android:text="Rate app in Play"
             android:textAllCaps="false"
-            android:textColor="@color/text_primary"
-            app:backgroundTint="@color/surface_elevated" />
+            android:textColor="?attr/dreamerTextPrimary"
+            app:backgroundTint="?attr/dreamerCard" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnRepairPlay"
@@ -81,7 +81,7 @@
             android:layout_marginTop="10dp"
             android:text="Repair Play Services"
             android:textAllCaps="false"
-            android:textColor="@color/text_primary"
-            app:backgroundTint="@color/surface_elevated" />
+            android:textColor="?attr/dreamerTextPrimary"
+            app:backgroundTint="?attr/dreamerCard" />
     </LinearLayout>
 </ScrollView>

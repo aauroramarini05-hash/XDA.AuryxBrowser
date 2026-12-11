@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_dreamer" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_horizontal" android:orientation="vertical" android:padding="20dp" android:paddingTop="34dp">
+        <ImageView android:layout_width="76dp" android:layout_height="76dp" android:contentDescription="@null" android:src="@drawable/ic_dreamer_logo"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dreamer Browser" android:textColor="?attr/dreamerTextPrimary" android:textSize="24sp" android:textStyle="bold" android:gravity="center" android:layout_marginTop="12dp"/>
+        <TextView android:id="@+id/tvMenuVersion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Versione 1.1211.08" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:gravity="center" android:layout_marginTop="4dp"/>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="?attr/dreamerCard" app:cardCornerRadius="20dp" app:cardElevation="0dp" app:strokeColor="?attr/dreamerBorder" app:strokeWidth="1dp" android:layout_marginTop="26dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:id="@+id/menuNewTab" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_plus" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Nuova scheda" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuIncognito" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_incognito" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Nuova scheda in incognito" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuManageTabs" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_tabs" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Gestisci schede" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuBookmarks" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_star_filled" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Segnalibri" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuDownloads" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_download" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Download" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuHistory" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_history" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Cronologia" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuShareApp" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_share" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Condividi app" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuFind" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_search" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Trova nella pagina" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuTranslate" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_translate" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Traduci" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuTools" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_tools" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Strumenti" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuSettings" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_settings" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Impostazioni" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/menuHelp" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_help" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Aiuto e feedback" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnCloseMenu" android:layout_width="match_parent" android:layout_height="54dp" android:text="Chiudi" android:textAllCaps="false" android:textColor="?attr/colorPrimary" android:textSize="16sp" android:textStyle="bold" app:backgroundTint="@android:color/transparent" app:cornerRadius="27dp" app:strokeColor="?attr/colorPrimary" app:strokeWidth="1dp" android:layout_marginTop="18dp"/>
+    </LinearLayout>
+</ScrollView>

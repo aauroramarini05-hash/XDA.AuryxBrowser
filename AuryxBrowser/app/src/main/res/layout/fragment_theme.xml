@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_dreamer" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp" android:paddingBottom="30dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageButton android:id="@+id/btnBackTheme" android:layout_width="44dp" android:layout_height="44dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Indietro" android:padding="10dp" android:src="@drawable/ic_arrow_back" app:tint="?attr/dreamerTextPrimary" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Tema" android:textColor="?attr/dreamerTextPrimary" android:textSize="24sp" android:textStyle="bold" android:layout_marginStart="4dp" android:layout_weight="1"/>
+        
+    </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"
+            android:background="@drawable/bg_dreamer_card" android:gravity="center_horizontal"
+            android:orientation="vertical" android:padding="24dp">
+            <ImageView android:layout_width="88dp" android:layout_height="88dp" android:contentDescription="@null" android:src="@drawable/ic_dreamer_logo"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dreamer Browser" android:textColor="?attr/dreamerTextPrimary" android:textSize="22sp" android:textStyle="bold" android:gravity="center" android:layout_marginTop="12dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Naviga senza limiti" android:textColor="?attr/dreamerTextSecondary" android:textSize="14sp" android:gravity="center" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="?attr/dreamerCard" app:cardCornerRadius="20dp" app:cardElevation="0dp" app:strokeColor="?attr/dreamerBorder" app:strokeWidth="1dp" android:layout_marginTop="20dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingVertical="6dp"><RadioButton android:id="@+id/radioNeon" android:layout_width="match_parent" android:layout_height="56dp"
+    android:buttonTint="?attr/colorPrimary" android:paddingStart="16dp" android:text="Scuro (Neon Green)" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp"/><RadioButton android:id="@+id/radioBlue" android:layout_width="match_parent" android:layout_height="56dp"
+    android:buttonTint="?attr/colorPrimary" android:paddingStart="16dp" android:text="Scuro Blu" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp"/><RadioButton android:id="@+id/radioViolet" android:layout_width="match_parent" android:layout_height="56dp"
+    android:buttonTint="?attr/colorPrimary" android:paddingStart="16dp" android:text="Scuro Viola" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp"/><RadioButton android:id="@+id/radioLight" android:layout_width="match_parent" android:layout_height="56dp"
+    android:buttonTint="?attr/colorPrimary" android:paddingStart="16dp" android:text="Chiaro" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp"/></RadioGroup>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="?attr/dreamerCard" app:cardCornerRadius="20dp" app:cardElevation="0dp" app:strokeColor="?attr/dreamerBorder" app:strokeWidth="1dp" android:layout_marginTop="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:id="@+id/rowPersonalizeColors" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_theme" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Personalizza colori" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Colore di accento" android:textColor="?attr/dreamerTextPrimary" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="20dp" android:layout_marginBottom="10dp"/>
+        <LinearLayout android:id="@+id/colorSwatchContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"><ImageView android:id="@+id/swatchNeonGreen" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginEnd="10dp" android:background="@drawable/bg_swatch" android:contentDescription="Verde neon"/><ImageView android:id="@+id/swatchOceanBlue" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginEnd="10dp" android:background="@drawable/bg_swatch" android:contentDescription="Blu oceano"/><ImageView android:id="@+id/swatchSunsetOrange" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginEnd="10dp" android:background="@drawable/bg_swatch" android:contentDescription="Arancione tramonto"/><ImageView android:id="@+id/swatchPurple" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginEnd="10dp" android:background="@drawable/bg_swatch" android:contentDescription="Viola"/><ImageView android:id="@+id/swatchPink" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginEnd="10dp" android:background="@drawable/bg_swatch" android:contentDescription="Rosa"/><ImageView android:id="@+id/swatchCyan" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginEnd="10dp" android:background="@drawable/bg_swatch" android:contentDescription="Ciano"/></LinearLayout>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="?attr/dreamerCard" app:cardCornerRadius="20dp" app:cardElevation="0dp" app:strokeColor="?attr/dreamerBorder" app:strokeWidth="1dp" android:layout_marginTop="18dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
+            
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tema natalizio" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Attiva l'atmosfera natalizia di DreamerBrowser" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swChristmasTheme" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+        </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnApplyTheme" android:layout_width="match_parent" android:layout_height="54dp" android:text="Applica" android:textAllCaps="false" android:textColor="#000000" android:textSize="16sp" android:textStyle="bold" app:backgroundTint="?attr/colorPrimary" app:cornerRadius="27dp" android:layout_marginTop="24dp"/>
+    </LinearLayout>
+</ScrollView>

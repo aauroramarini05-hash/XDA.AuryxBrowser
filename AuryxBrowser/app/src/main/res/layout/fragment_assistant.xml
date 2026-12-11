@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/background_dark"
+    android:background="@drawable/bg_dreamer"
     android:paddingStart="16dp"
     android:paddingTop="16dp"
     android:paddingEnd="16dp"
@@ -19,8 +19,8 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Auryx Assistant"
-            android:textColor="@color/text_primary"
+            android:text="Assistente Dreamer"
+            android:textColor="?attr/dreamerTextPrimary"
             android:textSize="28sp"
             android:textStyle="bold" />
 
@@ -33,10 +33,10 @@
             android:paddingEnd="10dp"
             android:paddingBottom="4dp"
             android:text="Beta"
-            android:textColor="@color/background_dark"
+            android:textColor="?attr/dreamerBackground"
             android:textSize="12sp"
             android:textStyle="bold"
-            android:background="@drawable/bg_send_button" />
+            android:background="@drawable/bg_dreamer_button" />
     </LinearLayout>
 
     <TextView
@@ -44,7 +44,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="6dp"
         android:text="Local browser helper for quick actions"
-        android:textColor="@color/text_secondary"
+        android:textColor="?attr/dreamerTextSecondary"
         android:textSize="15sp" />
 
     <HorizontalScrollView
@@ -65,12 +65,11 @@
                 android:layout_marginEnd="10dp"
                 android:text="Open Site"
                 android:textAllCaps="false"
-                android:textColor="@color/text_primary"
+                android:textColor="?attr/dreamerTextPrimary"
                 android:textStyle="bold"
-                app:backgroundTint="@color/surface_elevated"
+                app:backgroundTint="?attr/dreamerCard"
                 app:cornerRadius="16dp"
-                app:rippleColor="@color/neon_green_dim"
-                app:strokeColor="@color/neon_green_dim"
+                app:strokeColor="?attr/dreamerBorder"
                 app:strokeWidth="1dp" />
 
             <com.google.android.material.button.MaterialButton
@@ -80,12 +79,11 @@
                 android:layout_marginEnd="10dp"
                 android:text="Search"
                 android:textAllCaps="false"
-                android:textColor="@color/text_primary"
+                android:textColor="?attr/dreamerTextPrimary"
                 android:textStyle="bold"
-                app:backgroundTint="@color/surface_elevated"
+                app:backgroundTint="?attr/dreamerCard"
                 app:cornerRadius="16dp"
-                app:rippleColor="@color/neon_green_dim"
-                app:strokeColor="@color/neon_green_dim"
+                app:strokeColor="?attr/dreamerBorder"
                 app:strokeWidth="1dp" />
 
             <com.google.android.material.button.MaterialButton
@@ -95,12 +93,11 @@
                 android:layout_marginEnd="10dp"
                 android:text="Settings"
                 android:textAllCaps="false"
-                android:textColor="@color/text_primary"
+                android:textColor="?attr/dreamerTextPrimary"
                 android:textStyle="bold"
-                app:backgroundTint="@color/surface_elevated"
+                app:backgroundTint="?attr/dreamerCard"
                 app:cornerRadius="16dp"
-                app:rippleColor="@color/neon_green_dim"
-                app:strokeColor="@color/neon_green_dim"
+                app:strokeColor="?attr/dreamerBorder"
                 app:strokeWidth="1dp" />
 
             <com.google.android.material.button.MaterialButton
@@ -109,12 +106,11 @@
                 android:layout_height="44dp"
                 android:text="Help"
                 android:textAllCaps="false"
-                android:textColor="@color/text_primary"
+                android:textColor="?attr/dreamerTextPrimary"
                 android:textStyle="bold"
-                app:backgroundTint="@color/surface_elevated"
+                app:backgroundTint="?attr/dreamerCard"
                 app:cornerRadius="16dp"
-                app:rippleColor="@color/neon_green_dim"
-                app:strokeColor="@color/neon_green_dim"
+                app:strokeColor="?attr/dreamerBorder"
                 app:strokeWidth="1dp" />
         </LinearLayout>
     </HorizontalScrollView>
@@ -125,10 +121,10 @@
         android:layout_weight="1"
         android:layout_marginTop="16dp"
         android:layout_marginBottom="10dp"
-        app:cardBackgroundColor="@color/surface_elevated"
-        app:cardCornerRadius="22dp"
-        app:cardElevation="3dp"
-        app:strokeColor="@color/neon_green_dim"
+        app:cardBackgroundColor="?attr/dreamerCard"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        app:strokeColor="?attr/dreamerBorder"
         app:strokeWidth="1dp">
 
         <ScrollView
@@ -143,7 +139,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:padding="18dp"
-                android:textColor="@color/text_primary"
+                android:textColor="?attr/dreamerTextPrimary"
                 android:textSize="16sp"
                 android:lineSpacingExtra="6dp" />
         </ScrollView>
@@ -153,10 +149,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="72dp"
-        app:cardBackgroundColor="@color/surface_dark"
-        app:cardCornerRadius="24dp"
-        app:cardElevation="4dp"
-        app:strokeColor="@color/neon_green"
+        app:cardBackgroundColor="?attr/dreamerSurface"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        app:strokeColor="?attr/colorPrimary"
         app:strokeWidth="1dp">
 
         <LinearLayout
@@ -180,8 +176,8 @@
                 android:inputType="text"
                 android:maxLines="1"
                 android:singleLine="true"
-                android:textColor="@color/text_primary"
-                android:textColorHint="@color/text_hint"
+                android:textColor="?attr/dreamerTextPrimary"
+                android:textColorHint="?attr/dreamerTextSecondary"
                 android:textSize="15sp"
                 android:focusable="true"
                 android:focusableInTouchMode="true"
@@ -192,10 +188,10 @@
                 android:id="@+id/btnSend"
                 android:layout_width="44dp"
                 android:layout_height="44dp"
-                android:background="@drawable/bg_send_button"
+                android:background="@drawable/bg_dreamer_button"
                 android:padding="11dp"
                 android:src="@drawable/ic_send"
-                app:tint="@color/background_dark" />
+                app:tint="?attr/dreamerBackground" />
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
 

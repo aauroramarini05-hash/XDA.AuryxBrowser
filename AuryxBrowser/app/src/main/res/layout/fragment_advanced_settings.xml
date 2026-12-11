@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_dreamer" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp" android:paddingBottom="30dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageButton android:id="@+id/btnBackAdvanced" android:layout_width="44dp" android:layout_height="44dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Indietro" android:padding="10dp" android:src="@drawable/ic_arrow_back" app:tint="?attr/dreamerTextPrimary" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Impostazioni Avanzate" android:textColor="?attr/dreamerTextPrimary" android:textSize="24sp" android:textStyle="bold" android:layout_marginStart="4dp" android:layout_weight="1"/>
+        
+    </LinearLayout>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="?attr/dreamerCard" app:cardCornerRadius="20dp" app:cardElevation="0dp" app:strokeColor="?attr/dreamerBorder" app:strokeWidth="1dp" android:layout_marginTop="20dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_adblock" app:tint="?attr/colorPrimary" android:contentDescription="@null" android:layout_marginEnd="16dp"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Blocco annunci" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Blocca gli annunci indesiderati" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swAdBlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="72dp" android:background="?attr/dreamerBorder"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_tracking" app:tint="?attr/colorPrimary" android:contentDescription="@null" android:layout_marginEnd="16dp"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Protezione anti-tracciamento" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Blocca i tracker dei siti" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swAntiTracking" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="72dp" android:background="?attr/dreamerBorder"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_download" app:tint="?attr/colorPrimary" android:contentDescription="@null" android:layout_marginEnd="16dp"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Modalità risparmio dati" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Riduci il consumo di dati" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swDataSaverAdvanced" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="72dp" android:background="?attr/dreamerBorder"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp" android:paddingVertical="13dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_dns" app:tint="?attr/colorPrimary" android:contentDescription="@null" android:layout_marginEnd="16dp"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="DNS sicuro" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Usa DNS sicuro (DoH)" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            <com.google.android.material.materialswitch.SwitchMaterial android:id="@+id/swSecureDns" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" app:thumbTint="?attr/colorPrimary" app:trackTint="?attr/dreamerBorder"/>
+        </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="?attr/dreamerCard" app:cardCornerRadius="20dp" app:cardElevation="0dp" app:strokeColor="?attr/dreamerBorder" app:strokeWidth="1dp" android:layout_marginTop="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:id="@+id/rowDownloadSettings" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_download" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Download" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/rowGestures" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_gesture" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Gesti e scorciatoie" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout><View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="56dp" android:background="?attr/dreamerBorder"/><LinearLayout android:id="@+id/rowDebug" android:layout_width="match_parent" android:layout_height="58dp" android:background="?attr/selectableItemBackground" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="16dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_debug" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Debug" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:layout_marginStart="16dp" android:layout_weight="1"/>
+            
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron" app:tint="?attr/dreamerTextSecondary" android:contentDescription="@null" />
+        </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnResetSettings" android:layout_width="match_parent" android:layout_height="54dp" android:text="Ripristina impostazioni predefinite" android:textAllCaps="false" android:textColor="?attr/colorPrimary" android:textSize="16sp" android:textStyle="bold" app:backgroundTint="@android:color/transparent" app:cornerRadius="27dp" app:strokeColor="?attr/colorPrimary" app:strokeWidth="1dp" android:layout_marginTop="24dp"/>
+    </LinearLayout>
+</ScrollView>

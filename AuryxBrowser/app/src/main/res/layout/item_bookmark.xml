@@ -1,60 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="horizontal"
-    android:gravity="center_vertical"
-    android:paddingHorizontal="16dp"
-    android:paddingVertical="12dp"
-    android:background="?attr/selectableItemBackground">
-
-    <TextView
-        android:id="@+id/tvIcon"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:background="@drawable/bg_icon_circle"
-        android:gravity="center"
-        android:text="B"
-        android:textColor="@color/neon_green"
-        android:textSize="16sp"
-        android:textStyle="bold" />
-
-    <LinearLayout
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:layout_marginHorizontal="12dp"
-        android:orientation="vertical">
-
-        <TextView
-            android:id="@+id/tvTitle"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:ellipsize="end"
-            android:maxLines="1"
-            android:text="Bookmark Title"
-            android:textColor="@color/text_primary"
-            android:textSize="15sp" />
-
-        <TextView
-            android:id="@+id/tvUrl"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:ellipsize="end"
-            android:maxLines="1"
-            android:text="https://example.com"
-            android:textColor="@color/text_secondary"
-            android:textSize="13sp" />
-
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@drawable/bg_dreamer_card" android:gravity="center_vertical"
+    android:orientation="horizontal" android:padding="14dp">
+    <ImageView android:id="@+id/tvIcon" android:layout_width="48dp" android:layout_height="48dp"
+        android:background="@drawable/bg_shortcut_tile" android:contentDescription="@null"
+        android:padding="11dp" android:src="@drawable/ic_star_filled" app:tint="?attr/colorPrimary"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp"
+        android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Segnalibro" android:textColor="?attr/dreamerTextPrimary" android:textSize="16sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:id="@+id/tvUrl" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textColor="?attr/dreamerTextSecondary" android:textSize="13sp" android:layout_marginTop="2dp" android:maxLines="1" android:ellipsize="end"/>
     </LinearLayout>
-
-    <ImageButton
-        android:id="@+id/btnDelete"
-        android:layout_width="36dp"
-        android:layout_height="36dp"
-        android:background="?attr/selectableItemBackgroundBorderless"
-        android:src="@drawable/ic_delete"
-        app:tint="@color/text_hint" />
-
+    <ImageButton android:id="@+id/btnDelete" android:layout_width="42dp" android:layout_height="42dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Opzioni segnalibro" android:padding="10dp" android:src="@drawable/ic_more_vertical" app:tint="?attr/dreamerTextSecondary" />
 </LinearLayout>

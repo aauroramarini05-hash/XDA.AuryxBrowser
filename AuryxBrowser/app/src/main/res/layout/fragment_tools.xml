@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true"
-    android:background="@color/background_dark"
+    android:background="@drawable/bg_dreamer"
     android:clipToPadding="false">
 
     <LinearLayout
@@ -17,8 +17,8 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="AuryxTools"
-            android:textColor="@color/text_primary"
+            android:text="Strumenti Dreamer"
+            android:textColor="?attr/dreamerTextPrimary"
             android:textSize="28sp"
             android:textStyle="bold" />
 
@@ -27,7 +27,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
             android:text="Built-in utilities for power users"
-            android:textColor="@color/text_secondary"
+            android:textColor="?attr/dreamerTextSecondary"
             android:textSize="16sp" />
 
         <!-- Network -->
@@ -38,10 +38,10 @@
             android:layout_marginTop="18dp"
             android:clickable="true"
             android:focusable="true"
-            app:cardBackgroundColor="@color/surface_elevated"
-            app:cardCornerRadius="18dp"
-            app:cardElevation="2dp"
-            app:strokeColor="@color/neon_green_dim"
+            app:cardBackgroundColor="?attr/dreamerCard"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="?attr/dreamerBorder"
             app:strokeWidth="1dp">
 
             <RelativeLayout
@@ -55,7 +55,7 @@
                     android:layout_alignParentStart="true"
                     android:layout_centerVertical="true"
                     app:cardCornerRadius="26dp"
-                    app:cardBackgroundColor="@color/background_dark"
+                    app:cardBackgroundColor="?attr/dreamerBackground"
                     app:cardElevation="0dp">
 
                     <ImageView
@@ -76,7 +76,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:text="Network Monitor"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -85,7 +85,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="IP, connection type, latency"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="14sp" />
                 </LinearLayout>
 
@@ -108,10 +108,10 @@
             android:layout_marginTop="14dp"
             android:clickable="true"
             android:focusable="true"
-            app:cardBackgroundColor="@color/surface_elevated"
-            app:cardCornerRadius="18dp"
-            app:cardElevation="2dp"
-            app:strokeColor="@color/neon_green_dim"
+            app:cardBackgroundColor="?attr/dreamerCard"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="?attr/dreamerBorder"
             app:strokeWidth="1dp">
 
             <RelativeLayout
@@ -125,7 +125,7 @@
                     android:layout_alignParentStart="true"
                     android:layout_centerVertical="true"
                     app:cardCornerRadius="26dp"
-                    app:cardBackgroundColor="@color/background_dark"
+                    app:cardBackgroundColor="?attr/dreamerBackground"
                     app:cardElevation="0dp">
 
                     <ImageView
@@ -146,7 +146,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:text="Device Information"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -155,7 +155,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="Model, CPU, RAM, Android"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="14sp" />
                 </LinearLayout>
 
@@ -178,10 +178,10 @@
             android:layout_marginTop="14dp"
             android:clickable="true"
             android:focusable="true"
-            app:cardBackgroundColor="@color/surface_elevated"
-            app:cardCornerRadius="18dp"
-            app:cardElevation="2dp"
-            app:strokeColor="@color/neon_green_dim"
+            app:cardBackgroundColor="?attr/dreamerCard"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="?attr/dreamerBorder"
             app:strokeWidth="1dp">
 
             <RelativeLayout
@@ -195,7 +195,7 @@
                     android:layout_alignParentStart="true"
                     android:layout_centerVertical="true"
                     app:cardCornerRadius="26dp"
-                    app:cardBackgroundColor="@color/background_dark"
+                    app:cardBackgroundColor="?attr/dreamerBackground"
                     app:cardElevation="0dp">
 
                     <ImageView
@@ -216,7 +216,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:text="Performance Monitor"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -225,7 +225,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="Real-time CPU &amp; RAM usage"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="14sp" />
                 </LinearLayout>
 
@@ -248,10 +248,10 @@
             android:layout_marginTop="14dp"
             android:clickable="true"
             android:focusable="true"
-            app:cardBackgroundColor="@color/surface_elevated"
-            app:cardCornerRadius="18dp"
-            app:cardElevation="2dp"
-            app:strokeColor="@color/neon_green_dim"
+            app:cardBackgroundColor="?attr/dreamerCard"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="?attr/dreamerBorder"
             app:strokeWidth="1dp">
 
             <RelativeLayout
@@ -265,7 +265,7 @@
                     android:layout_alignParentStart="true"
                     android:layout_centerVertical="true"
                     app:cardCornerRadius="26dp"
-                    app:cardBackgroundColor="@color/background_dark"
+                    app:cardBackgroundColor="?attr/dreamerBackground"
                     app:cardElevation="0dp">
 
                     <ImageView
@@ -286,7 +286,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:text="Page Info"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -295,7 +295,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="URL, HTTPS, load time, user agent"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="14sp" />
                 </LinearLayout>
 
@@ -310,7 +310,7 @@
             </RelativeLayout>
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- Google Maps + AuryxAI -->
+        <!-- Google Maps + DreamerAI -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/btnLocalPulse"
             android:layout_width="match_parent"
@@ -318,10 +318,10 @@
             android:layout_marginTop="14dp"
             android:clickable="true"
             android:focusable="true"
-            app:cardBackgroundColor="@color/surface_elevated"
-            app:cardCornerRadius="18dp"
-            app:cardElevation="2dp"
-            app:strokeColor="@color/neon_green_dim"
+            app:cardBackgroundColor="?attr/dreamerCard"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="?attr/dreamerBorder"
             app:strokeWidth="1dp">
 
             <RelativeLayout
@@ -335,7 +335,7 @@
                     android:layout_alignParentStart="true"
                     android:layout_centerVertical="true"
                     app:cardCornerRadius="26dp"
-                    app:cardBackgroundColor="@color/background_dark"
+                    app:cardBackgroundColor="?attr/dreamerBackground"
                     app:cardElevation="0dp">
 
                     <ImageView
@@ -355,8 +355,8 @@
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:text="Google Maps + AuryxAI"
-                        android:textColor="@color/text_primary"
+                        android:text="Google Maps + DreamerAI"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -365,7 +365,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="Mappe complete, ricerche in zona e assistente AI"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="14sp" />
                 </LinearLayout>
 
@@ -388,10 +388,10 @@
             android:layout_marginTop="16dp"
             android:clickable="true"
             android:focusable="true"
-            app:cardBackgroundColor="@color/surface_elevated"
-            app:cardCornerRadius="18dp"
-            app:cardElevation="2dp"
-            app:strokeColor="@color/neon_green_dim"
+            app:cardBackgroundColor="?attr/dreamerCard"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="?attr/dreamerBorder"
             app:strokeWidth="1dp">
 
             <RelativeLayout
@@ -405,7 +405,7 @@
                     android:layout_alignParentStart="true"
                     android:layout_centerVertical="true"
                     app:cardCornerRadius="26dp"
-                    app:cardBackgroundColor="@color/background_dark"
+                    app:cardBackgroundColor="?attr/dreamerBackground"
                     app:cardElevation="0dp">
 
                     <ImageView
@@ -426,7 +426,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:text="Download Manager"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -435,7 +435,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="Track files, progress and open downloads"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="14sp" />
                 </LinearLayout>
 
@@ -459,10 +459,10 @@
             android:layout_marginTop="14dp"
             android:clickable="true"
             android:focusable="true"
-            app:cardBackgroundColor="@color/surface_elevated"
-            app:cardCornerRadius="18dp"
-            app:cardElevation="2dp"
-            app:strokeColor="@color/neon_green"
+            app:cardBackgroundColor="?attr/dreamerCard"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="?attr/colorPrimary"
             app:strokeWidth="1dp">
 
             <RelativeLayout
@@ -476,7 +476,7 @@
                     android:layout_alignParentStart="true"
                     android:layout_centerVertical="true"
                     app:cardCornerRadius="26dp"
-                    app:cardBackgroundColor="@color/background_dark"
+                    app:cardBackgroundColor="?attr/dreamerBackground"
                     app:cardElevation="0dp">
 
                     <ImageView
@@ -496,8 +496,8 @@
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:text="Auryx Assistant"
-                        android:textColor="@color/neon_green"
+                        android:text="Assistente Dreamer"
+                        android:textColor="?attr/colorPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -506,7 +506,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="Local browser helper &amp; commands"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="14sp" />
                 </LinearLayout>
 

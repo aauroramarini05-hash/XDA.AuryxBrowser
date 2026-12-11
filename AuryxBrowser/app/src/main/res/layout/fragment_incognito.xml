@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_dreamer" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_horizontal" android:orientation="vertical" android:padding="24dp" android:paddingTop="56dp">
+        <ImageView android:layout_width="118dp" android:layout_height="118dp" android:contentDescription="@null"
+            android:src="@drawable/ic_incognito" app:tint="?attr/colorPrimary"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Navigazione in incognito" android:textColor="?attr/dreamerTextPrimary" android:textSize="26sp" android:textStyle="bold" android:gravity="center" android:layout_marginTop="24dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Le tue attività non verranno salvate nella cronologia, nei cookie o nei dati dei siti." android:textColor="?attr/dreamerTextSecondary" android:textSize="15sp" android:gravity="center" android:layout_marginTop="12dp" android:lineSpacingMultiplier="1.25"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26dp"
+            android:background="@drawable/bg_dreamer_card" android:orientation="vertical" android:padding="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingVertical="7dp">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_check_circle" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Cronologia disattivata" android:textColor="?attr/dreamerTextPrimary" android:textSize="14sp" android:layout_marginStart="12dp" android:layout_weight="1"/>
+    </LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingVertical="7dp">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_check_circle" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Cookie bloccati" android:textColor="?attr/dreamerTextPrimary" android:textSize="14sp" android:layout_marginStart="12dp" android:layout_weight="1"/>
+    </LinearLayout><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingVertical="7dp">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_check_circle" app:tint="?attr/colorPrimary" android:contentDescription="@null" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Nessuna traccia" android:textColor="?attr/dreamerTextPrimary" android:textSize="14sp" android:layout_marginStart="12dp" android:layout_weight="1"/>
+    </LinearLayout>
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnContinueIncognito" android:layout_width="match_parent" android:layout_height="54dp" android:text="Continua" android:textAllCaps="false" android:textColor="#000000" android:textSize="16sp" android:textStyle="bold" app:backgroundTint="?attr/colorPrimary" app:cornerRadius="27dp" android:layout_marginTop="30dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnCloseIncognito" android:layout_width="match_parent" android:layout_height="54dp" android:text="Chiudi" android:textAllCaps="false" android:textColor="?attr/colorPrimary" android:textSize="16sp" android:textStyle="bold" app:backgroundTint="@android:color/transparent" app:cornerRadius="27dp" app:strokeColor="?attr/colorPrimary" app:strokeWidth="1dp" android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</ScrollView>

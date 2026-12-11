@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_dark">
+    android:background="@drawable/bg_dreamer">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -15,7 +15,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Performance Monitor"
-            android:textColor="@color/text_primary"
+            android:textColor="?attr/dreamerTextPrimary"
             android:textSize="24sp"
             android:textStyle="bold"
             android:padding="16dp" />
@@ -24,7 +24,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Real-time system statistics"
-            android:textColor="@color/text_secondary"
+            android:textColor="?attr/dreamerTextSecondary"
             android:textSize="14sp"
             android:paddingHorizontal="16dp"
             android:paddingBottom="16dp" />
@@ -35,10 +35,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="16dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -57,7 +57,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:text="RAM Usage"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
@@ -66,7 +66,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="0%"
-                        android:textColor="@color/neon_green"
+                        android:textColor="?attr/colorPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -94,7 +94,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:text="0 MB used"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="13sp" />
 
                     <TextView
@@ -102,7 +102,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="0 MB available"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="13sp" />
 
                 </LinearLayout>
@@ -117,10 +117,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="16dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -139,7 +139,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:text="CPU Usage"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
@@ -148,7 +148,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="0%"
-                        android:textColor="@color/neon_green"
+                        android:textColor="?attr/colorPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 

@@ -5,9 +5,9 @@
     android:layout_height="wrap_content"
     android:layout_marginBottom="12dp"
     app:cardCornerRadius="16dp"
-    app:cardElevation="2dp"
-    app:cardBackgroundColor="@color/surface_elevated"
-    app:strokeColor="@color/neon_green_dim"
+    app:cardElevation="0dp"
+    app:cardBackgroundColor="?attr/dreamerCard"
+    app:strokeColor="?attr/dreamerBorder"
     app:strokeWidth="1dp">
 
     <LinearLayout
@@ -20,7 +20,7 @@
             android:id="@+id/newsTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textColor="@color/text_primary"
+            android:textColor="?attr/dreamerTextPrimary"
             android:textSize="17sp"
             android:textStyle="bold"
             android:maxLines="3"
@@ -31,7 +31,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:textColor="@color/neon_green"
+            android:textColor="?attr/colorPrimary"
             android:textSize="12sp"
             android:maxLines="1"
             android:ellipsize="end" />
@@ -41,7 +41,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:textColor="@color/text_secondary"
+            android:textColor="?attr/dreamerTextSecondary"
             android:textSize="14sp"
             android:maxLines="4"
             android:ellipsize="end" />

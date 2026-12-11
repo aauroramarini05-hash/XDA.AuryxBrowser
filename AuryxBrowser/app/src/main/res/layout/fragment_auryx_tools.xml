@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_dark">
+    android:background="@drawable/bg_dreamer">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -14,8 +14,8 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="AuryxTools"
-            android:textColor="@color/text_primary"
+            android:text="Strumenti Dreamer"
+            android:textColor="?attr/dreamerTextPrimary"
             android:textSize="24sp"
             android:textStyle="bold"
             android:padding="16dp" />
@@ -24,7 +24,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Built-in utilities for power users"
-            android:textColor="@color/text_secondary"
+            android:textColor="?attr/dreamerTextSecondary"
             android:textSize="14sp"
             android:paddingHorizontal="16dp"
             android:paddingBottom="16dp" />
@@ -36,10 +36,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -54,8 +54,8 @@
                     android:layout_height="48dp"
                     android:src="@drawable/ic_network"
                     android:padding="8dp"
-                    android:background="@drawable/bg_icon_circle"
-                    app:tint="@color/neon_green" />
+                    android:background="@drawable/bg_shortcut_tile"
+                    app:tint="?attr/colorPrimary" />
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -68,7 +68,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Network Monitor"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
@@ -76,7 +76,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="IP, connection type, latency"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="13sp" />
 
                 </LinearLayout>
@@ -85,7 +85,7 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@drawable/ic_arrow_right"
-                    app:tint="@color/text_hint" />
+                    app:tint="?attr/dreamerTextSecondary" />
 
             </LinearLayout>
 
@@ -98,10 +98,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -116,8 +116,8 @@
                     android:layout_height="48dp"
                     android:src="@drawable/ic_device"
                     android:padding="8dp"
-                    android:background="@drawable/bg_icon_circle"
-                    app:tint="@color/neon_green" />
+                    android:background="@drawable/bg_shortcut_tile"
+                    app:tint="?attr/colorPrimary" />
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -130,7 +130,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Device Information"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
@@ -138,7 +138,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Model, CPU, RAM, Android"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="13sp" />
 
                 </LinearLayout>
@@ -147,7 +147,7 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@drawable/ic_arrow_right"
-                    app:tint="@color/text_hint" />
+                    app:tint="?attr/dreamerTextSecondary" />
 
             </LinearLayout>
 
@@ -160,10 +160,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -178,8 +178,8 @@
                     android:layout_height="48dp"
                     android:src="@drawable/ic_performance"
                     android:padding="8dp"
-                    android:background="@drawable/bg_icon_circle"
-                    app:tint="@color/neon_green" />
+                    android:background="@drawable/bg_shortcut_tile"
+                    app:tint="?attr/colorPrimary" />
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -192,7 +192,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Performance Monitor"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
@@ -200,7 +200,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Real-time CPU &amp; RAM usage"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="13sp" />
 
                 </LinearLayout>
@@ -209,7 +209,7 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@drawable/ic_arrow_right"
-                    app:tint="@color/text_hint" />
+                    app:tint="?attr/dreamerTextSecondary" />
 
             </LinearLayout>
 
@@ -222,10 +222,10 @@
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/surface_elevated"
+            app:strokeColor="?attr/dreamerCard"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -240,8 +240,8 @@
                     android:layout_height="48dp"
                     android:src="@drawable/ic_page_info"
                     android:padding="8dp"
-                    android:background="@drawable/bg_icon_circle"
-                    app:tint="@color/neon_green" />
+                    android:background="@drawable/bg_shortcut_tile"
+                    app:tint="?attr/colorPrimary" />
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -254,7 +254,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Page Info"
-                        android:textColor="@color/text_primary"
+                        android:textColor="?attr/dreamerTextPrimary"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
@@ -262,7 +262,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="URL, HTTPS, load time, user agent"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="13sp" />
 
                 </LinearLayout>
@@ -271,23 +271,23 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@drawable/ic_arrow_right"
-                    app:tint="@color/text_hint" />
+                    app:tint="?attr/dreamerTextSecondary" />
 
             </LinearLayout>
 
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- Auryx Assistant Card -->
+        <!-- Assistente Dreamer Card -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardAssistant"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/surface_dark"
+            app:cardBackgroundColor="?attr/dreamerSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="0dp"
-            app:strokeColor="@color/neon_green_dim"
+            app:strokeColor="?attr/dreamerBorder"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -302,8 +302,8 @@
                     android:layout_height="48dp"
                     android:src="@drawable/ic_assistant"
                     android:padding="8dp"
-                    android:background="@drawable/bg_icon_circle"
-                    app:tint="@color/neon_green" />
+                    android:background="@drawable/bg_shortcut_tile"
+                    app:tint="?attr/colorPrimary" />
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -315,8 +315,8 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Auryx Assistant"
-                        android:textColor="@color/neon_green"
+                        android:text="Assistente Dreamer"
+                        android:textColor="?attr/colorPrimary"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
@@ -324,7 +324,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Local browser helper &amp; commands"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="?attr/dreamerTextSecondary"
                         android:textSize="13sp" />
 
                 </LinearLayout>
@@ -333,7 +333,7 @@
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:src="@drawable/ic_arrow_right"
-                    app:tint="@color/text_hint" />
+                    app:tint="?attr/dreamerTextSecondary" />
 
             </LinearLayout>
 
