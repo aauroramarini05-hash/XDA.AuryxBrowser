@@ -3,7 +3,7 @@ package com.xdustatom.auryxbrowser.utils
 import android.webkit.WebSettings
 
 /**
- * Auryx Turbo — exclusive WebView performance tuning.
+ * Dreamer Turbo — exclusive WebView performance tuning.
  *
  * Applies only well-known [WebSettings] flags, after
  * MainActivity.applyPerformanceProfile(), so the user's performance profile

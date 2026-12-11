@@ -36,14 +36,14 @@ class AuryxAssistant(
                     "• search on youtube geolier\n" +
                     "• open youtube and search mrbeast\n" +
                     "• open wikipedia and search metaverse\n" +
-                    "• open github and search auryxbrowser\n" +
+                    "• open github and search dreamerbrowser\n" +
                     "• open settings\n" +
                     "• open bookmarks\n" +
                     "• open history"
             )
         }
 
-        if (q in listOf("hi", "hello", "hey", "hi auryx", "hello auryx")) {
+        if (q in listOf("hi", "hello", "hey", "hi dreamer", "hello dreamer")) {
             return AssistantResponse(
                 "Hello! Try a command like \"open youtube and search music\" or \"search on wikipedia android\"."
             )
@@ -132,7 +132,7 @@ class AuryxAssistant(
                 AssistantResponse("You can say: \"search on wikipedia android\" or \"open wikipedia and search metaverse\".")
 
             q.contains("github") ->
-                AssistantResponse("You can say: \"search on github browser\" or \"open github and search auryxbrowser\".")
+                AssistantResponse("You can say: \"search on github browser\" or \"open github and search dreamerbrowser\".")
 
             else -> null
         }

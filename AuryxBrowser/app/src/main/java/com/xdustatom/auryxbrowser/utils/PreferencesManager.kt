@@ -42,12 +42,13 @@ class PreferencesManager(context: Context) {
         set(value) = prefs.edit().putString(KEY_SEARCH_ENGINE, value).apply()
     
     fun getSearchUrl(query: String): String {
+        val q = java.net.URLEncoder.encode(query, "UTF-8")
         return when (searchEngine) {
-            "Google" -> "https://www.google.com/search?q=$query"
-            "Bing" -> "https://www.bing.com/search?q=$query"
-            "DuckDuckGo" -> "https://duckduckgo.com/?q=$query"
-            "Yahoo" -> "https://search.yahoo.com/search?p=$query"
-            else -> "https://duckduckgo.com/?q=$query"
+            "Google" -> "https://www.google.com/search?q=$q"
+            "Bing" -> "https://www.bing.com/search?q=$q"
+            "DuckDuckGo" -> "https://duckduckgo.com/?q=$q"
+            "Yahoo" -> "https://search.yahoo.com/search?p=$q"
+            else -> "https://duckduckgo.com/?q=$q"
         }
     }
     
@@ -55,7 +56,7 @@ class PreferencesManager(context: Context) {
     fun getBookmarks(): MutableList<Bookmark> {
         val json = prefs.getString(KEY_BOOKMARKS, null) ?: return mutableListOf()
         val type = object : TypeToken<MutableList<Bookmark>>() {}.type
-        return gson.fromJson(json, type) ?: mutableListOf()
+        return runCatching { gson.fromJson<MutableList<Bookmark>>(json, type) }.getOrNull() ?: mutableListOf()
     }
     
     fun saveBookmarks(bookmarks: List<Bookmark>) {
@@ -70,6 +71,16 @@ class PreferencesManager(context: Context) {
         }
     }
     
+    fun removeBookmarkByUrl(url: String) {
+        val bookmarks = getBookmarks()
+        bookmarks.removeAll { it.url == url }
+        saveBookmarks(bookmarks)
+    }
+
+    fun clearBookmarks() {
+        prefs.edit().remove(KEY_BOOKMARKS).apply()
+    }
+
     fun removeBookmark(bookmarkId: String) {
         val bookmarks = getBookmarks()
         bookmarks.removeAll { it.id == bookmarkId }
@@ -84,7 +95,7 @@ class PreferencesManager(context: Context) {
     fun getHistory(): MutableList<HistoryItem> {
         val json = prefs.getString(KEY_HISTORY, null) ?: return mutableListOf()
         val type = object : TypeToken<MutableList<HistoryItem>>() {}.type
-        return gson.fromJson(json, type) ?: mutableListOf()
+        return runCatching { gson.fromJson<MutableList<HistoryItem>>(json, type) }.getOrNull() ?: mutableListOf()
     }
     
     fun saveHistory(history: List<HistoryItem>) {
@@ -104,12 +115,18 @@ class PreferencesManager(context: Context) {
     fun clearHistory() {
         prefs.edit().remove(KEY_HISTORY).apply()
     }
+
+    fun removeHistoryByUrl(url: String) {
+        val history = getHistory()
+        history.removeAll { it.url == url }
+        saveHistory(history)
+    }
     
     // Downloads
     fun getDownloads(): MutableList<DownloadItem> {
         val json = prefs.getString(KEY_DOWNLOADS, null) ?: return mutableListOf()
         val type = object : TypeToken<MutableList<DownloadItem>>() {}.type
-        return gson.fromJson(json, type) ?: mutableListOf()
+        return runCatching { gson.fromJson<MutableList<DownloadItem>>(json, type) }.getOrNull() ?: mutableListOf()
     }
     
     fun saveDownloads(downloads: List<DownloadItem>) {
@@ -131,6 +148,16 @@ class PreferencesManager(context: Context) {
         }
     }
     
+    fun removeDownload(downloadId: String) {
+        val downloads = getDownloads()
+        downloads.removeAll { it.id == downloadId }
+        saveDownloads(downloads)
+    }
+
+    fun clearDownloads() {
+        prefs.edit().remove(KEY_DOWNLOADS).apply()
+    }
+
     // Quick Access Sites
     fun getQuickAccessSites(): List<Bookmark> {
         val json = prefs.getString(KEY_QUICK_ACCESS, null)
@@ -138,7 +165,7 @@ class PreferencesManager(context: Context) {
             return getDefaultQuickAccess()
         }
         val type = object : TypeToken<List<Bookmark>>() {}.type
-        return gson.fromJson(json, type) ?: getDefaultQuickAccess()
+        return runCatching { gson.fromJson<List<Bookmark>>(json, type) }.getOrNull() ?: getDefaultQuickAccess()
     }
     
     private fun getDefaultQuickAccess(): List<Bookmark> {
