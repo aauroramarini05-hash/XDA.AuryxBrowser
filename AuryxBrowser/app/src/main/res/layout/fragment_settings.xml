@@ -79,6 +79,14 @@
                     android:text="Load Images Automatically"
                     android:textColor="@color/text_primary" />
 
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/swDataSaver"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/auryx_data_saver"
+                    android:textColor="@color/text_primary" />
+
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -520,7 +528,16 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="6dp"
-                    android:text="Version 1.305.02"
+                    android:text="Version 1.1211.08"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvBlockedTrackers"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Trackers blocked by Auryx Shield: 0"
                     android:textColor="@color/text_secondary"
                     android:textSize="14sp" />
 
@@ -538,9 +555,31 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:text="@string/about_changelog_v140706"
+                    android:text="@string/about_changelog_v1121108"
                     android:textColor="@color/text_secondary"
                     android:textSize="13sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCheckUpdates"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="14dp"
+                    android:text="@string/settings_check_updates"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    app:backgroundTint="@color/surface_elevated"
+                    app:rippleColor="@color/neon_green_dim" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnWhatsNew"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/auryx_whats_new"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    app:backgroundTint="@color/surface_elevated"
+                    app:rippleColor="@color/neon_green_dim" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
