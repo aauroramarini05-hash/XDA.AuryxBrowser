@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AuryxBrowser</string>
+    <string name="app_name">DreamerBrowser</string>
     
     <!-- Navigation -->
     <string name="nav_home">Home</string>
@@ -59,7 +59,7 @@
     <string name="settings_up_to_date">Aggiornato</string>
     <string name="settings_up_to_date_msg">Hai la versione più recente (%s)</string>
     <string name="settings_update_available">Aggiornamento disponibile</string>
-    <string name="settings_update_available_msg">È disponibile una nuova versione di AuryxBrowser.\n\nAttuale: %1$s\nUltima: %2$s</string>
+    <string name="settings_update_available_msg">È disponibile una nuova versione di DreamerBrowser.\n\nAttuale: %1$s\nUltima: %2$s</string>
     <string name="settings_download_update">Scarica aggiornamento</string>
     
     <!-- Bookmarks -->
@@ -91,7 +91,7 @@
     <string name="tab_opened_new">Aperto in nuova scheda</string>
     
     <!-- Tools -->
-    <string name="tools_title">AuryxTools</string>
+    <string name="tools_title">Dreamer Tools</string>
     <string name="tools_subtitle">Utilità integrate per utenti avanzati</string>
     <string name="tool_network_monitor">Monitor di rete</string>
     <string name="tool_network_monitor_desc">IP, tipo di connessione, latenza</string>
@@ -101,7 +101,7 @@
     <string name="tool_performance_desc">Uso CPU e RAM in tempo reale</string>
     <string name="tool_page_info">Info pagina</string>
     <string name="tool_page_info_desc">URL, HTTPS, tempo di caricamento</string>
-    <string name="tool_assistant">Assistente Auryx</string>
+    <string name="tool_assistant">Assistente Dreamer</string>
     <string name="tool_assistant_desc">Assistente browser locale</string>
     
     <!-- Network Monitor -->
@@ -146,7 +146,7 @@
     <string name="page_info_no_page">Nessuna pagina caricata</string>
     
     <!-- Assistant -->
-    <string name="assistant_title">Assistente Auryx</string>
+    <string name="assistant_title">Assistente Dreamer</string>
     <string name="assistant_subtitle">Il tuo assistente browser locale</string>
     <string name="assistant_hint">Chiedimi qualcosa…</string>
     <string name="assistant_open_site">Apri sito</string>
@@ -199,18 +199,28 @@
 - Aggiunto supporto ai Google Play Services
 - Ottimizzazioni e bug risolti</string>
     <string name="about_changelog_v1121108">Versione 1.1211.08
-- Auryx Turbo: navigazione più veloce con cache e rendering ottimizzati
-- Controllo aggiornamenti da GitHub Releases, direttamente dalle Impostazioni
-- Auryx Shield: blocca i tracker più noti e conta quanti ne ha bloccati
-- Risparmio dati: blocca le immagini di rete quando attivo
-- Changelog al primo avvio: le novità di ogni versione, una sola volta
-- Workflow di release: i tag v* compilano l\'APK firmato e pubblicano una GitHub Release</string>
+- Nuovo nome e nuovo logo: DreamerBrowser
+- Look nero e verde neon in Home, Schede, Segnalibri, Download, Menu e Impostazioni
+- Navigazione in incognito vera, senza salvare la cronologia
+- Temi a scelta e Tema Natale temporaneo
+- Navigazione più veloce, blocco dei tracker e Risparmio dati
+- Controllo aggiornamenti, direttamente dalle Impostazioni</string>
 
-    <!-- Auryx 1.1211.08 -->
-    <string name="auryx_whats_new_title">Novità di AuryxBrowser 1.1211.08</string>
+    <!-- DreamerBrowser 1.1211.08 -->
+    <string name="auryx_whats_new_title">Novità di DreamerBrowser 1.1211.08</string>
     <string name="auryx_whats_new">Novità di questa versione</string>
     <string name="auryx_great">Fantastico</string>
-    <string name="auryx_data_saver">Risparmio dati (Auryx Turbo)</string>
-    <string name="auryx_blocked_trackers">Tracker bloccati da Auryx Shield: %1$d</string>
+    <string name="auryx_data_saver">Risparmio dati (Dreamer Turbo)</string>
+    <string name="auryx_blocked_trackers">Tracker bloccati da Dreamer Shield: %1$d</string>
     <string name="auryx_update_check_failed">Impossibile controllare gli aggiornamenti: %1$s</string>
+    <string name="auryx_accent_color">Colore accento</string>
+    <string name="auryx_accent_desc">Scegli il colore di pulsanti, evidenze e barra</string>
+    <string name="auryx_christmas_theme">Tema Natale</string>
+    <string name="auryx_christmas_desc">Rosso caldo e oro, solo per le feste</string>
+    <string name="christmas_greeting">Buon Natale</string>
+    <string name="dreamer_tagline">Naviga senza limiti</string>
+    <string name="dreamer_suggested">Suggeriti per te</string>
+    <string name="dreamer_see_all">Vedi tutto</string>
+    <string name="dreamer_incognito">Navigazione in incognito</string>
+    <string name="dreamer_version">Versione 1.1211.08</string>
 </resources>
