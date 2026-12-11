@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AuryxBrowser</string>
+    <string name="app_name">DreamerBrowser</string>
     
     <!-- Navigation -->
     <string name="nav_home">Home</string>
@@ -59,7 +59,7 @@
     <string name="settings_up_to_date">Up to Date</string>
     <string name="settings_up_to_date_msg">You have the latest version (%s)</string>
     <string name="settings_update_available">Update Available</string>
-    <string name="settings_update_available_msg">A new version of AuryxBrowser is available.\n\nCurrent: %1$s\nLatest: %2$s</string>
+    <string name="settings_update_available_msg">A new version of DreamerBrowser is available.\n\nCurrent: %1$s\nLatest: %2$s</string>
     <string name="settings_download_update">Download Update</string>
     
     <!-- Bookmarks -->
@@ -91,7 +91,7 @@
     <string name="tab_opened_new">Opened in new tab</string>
     
     <!-- Tools -->
-    <string name="tools_title">AuryxTools</string>
+    <string name="tools_title">Dreamer Tools</string>
     <string name="tools_subtitle">Built-in utilities for power users</string>
     <string name="tool_network_monitor">Network Monitor</string>
     <string name="tool_network_monitor_desc">IP, connection type, latency</string>
@@ -101,7 +101,7 @@
     <string name="tool_performance_desc">Real-time CPU &amp; RAM usage</string>
     <string name="tool_page_info">Page Info</string>
     <string name="tool_page_info_desc">URL, HTTPS, load time, user agent</string>
-    <string name="tool_assistant">Auryx Assistant</string>
+    <string name="tool_assistant">Dreamer Assistant</string>
     <string name="tool_assistant_desc">Local browser helper &amp; commands</string>
     
     <!-- Network Monitor -->
@@ -146,7 +146,7 @@
     <string name="page_info_no_page">No page loaded</string>
     
     <!-- Assistant -->
-    <string name="assistant_title">Auryx Assistant</string>
+    <string name="assistant_title">Dreamer Assistant</string>
     <string name="assistant_subtitle">Your local browser helper</string>
     <string name="assistant_hint">Ask me anything…</string>
     <string name="assistant_open_site">Open Site</string>
@@ -199,18 +199,28 @@
 - Aggiunto supporto ai Google Play Services
 - Ottimizzazioni e bug risolti</string>
     <string name="about_changelog_v1121108">Version 1.1211.08
-- Auryx Turbo: faster browsing with optimised caching and rendering
-- Check for updates from GitHub Releases, right from Settings
-- Auryx Shield: blocks well-known trackers and counts how many
-- Data saver: blocks network images when enabled
-- What\'s New at first launch: every version\'s news, shown once
-- Release workflow: v* tags build the signed APK and publish a GitHub Release</string>
+- A new name and logo: DreamerBrowser
+- A black and neon-green look across Home, Tabs, Bookmarks, Downloads, Menu and Settings
+- Real incognito browsing, with no history saved
+- Themes to choose from, plus a temporary Christmas theme
+- Faster browsing, tracker blocking and Data Saver
+- Check for updates, right from Settings</string>
 
-    <!-- Auryx 1.1211.08 -->
-    <string name="auryx_whats_new_title">What\'s new in AuryxBrowser 1.1211.08</string>
+    <!-- DreamerBrowser 1.1211.08 -->
+    <string name="auryx_whats_new_title">What\'s new in DreamerBrowser 1.1211.08</string>
     <string name="auryx_whats_new">What\'s new in this version</string>
     <string name="auryx_great">Awesome</string>
-    <string name="auryx_data_saver">Data Saver (Auryx Turbo)</string>
-    <string name="auryx_blocked_trackers">Trackers blocked by Auryx Shield: %1$d</string>
+    <string name="auryx_data_saver">Data Saver (Dreamer Turbo)</string>
+    <string name="auryx_blocked_trackers">Trackers blocked by Dreamer Shield: %1$d</string>
     <string name="auryx_update_check_failed">Could not check for updates: %1$s</string>
+    <string name="auryx_accent_color">Accent colour</string>
+    <string name="auryx_accent_desc">Pick a colour for buttons, highlights and the toolbar</string>
+    <string name="auryx_christmas_theme">Christmas theme</string>
+    <string name="auryx_christmas_desc">Warm red and gold, just for the holidays</string>
+    <string name="christmas_greeting">Merry Christmas</string>
+    <string name="dreamer_tagline">Browse without limits</string>
+    <string name="dreamer_suggested">Suggested for you</string>
+    <string name="dreamer_see_all">See all</string>
+    <string name="dreamer_incognito">Incognito browsing</string>
+    <string name="dreamer_version">Version 1.1211.08</string>
 </resources>

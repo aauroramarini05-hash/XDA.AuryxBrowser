@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DreamerBrowser semantic colours. Every theme/overlay in
+         themes.xml (base, accent overlays, Christmas,
+         ThemeOverlay.Light) provides values for these, so layouts
+         and shape drawables can reference ?attr/dreamerCard etc.
+         and follow the active theme instead of hard-coding colours. -->
+    <attr name="dreamerBackground" format="color" />
+    <attr name="dreamerSurface" format="color" />
+    <attr name="dreamerCard" format="color" />
+    <attr name="dreamerTextPrimary" format="color" />
+    <attr name="dreamerTextSecondary" format="color" />
+    <attr name="dreamerBorder" format="color" />
+</resources>

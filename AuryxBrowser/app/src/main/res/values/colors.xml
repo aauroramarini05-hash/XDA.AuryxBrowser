@@ -1,27 +1,63 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Primary Colors -->
-    <color name="background_dark">#0D0D0D</color>
-    <color name="surface_dark">#1A1A1A</color>
-    <color name="surface_elevated">#2A2A2A</color>
-    
-    <!-- Accent Colors -->
-    <color name="neon_green">#39FF14</color>
-    <color name="neon_green_dim">#1A39FF14</color>
-    <color name="neon_green_dark">#2ECC0F</color>
-    
-    <!-- Text Colors -->
+    <!-- DreamerBrowser design system: pure black background with thin
+         neon-green glow waves at the edges, near-black cards
+         (#0A0F0A), thin green-tinted borders, white/grey text.
+         Accent is #00E65C by default. Layouts should use
+         ?attr/colorPrimary for the accent and the ?attr/dreamer*
+         attributes (see attrs.xml) for surfaces/text/borders so the
+         accent choice, the Christmas overlay and ThemeOverlay.Light
+         all apply everywhere; the @color values below are the static
+         dark defaults used by drawables and code fallbacks.
+         Existing colour names are kept for compatibility. -->
+
+    <!-- Backgrounds &amp; surfaces -->
+    <color name="background_dark">#000000</color>
+    <color name="surface_dark">#0A0F0A</color>
+    <color name="surface_elevated">#111711</color>
+    <color name="border">#1E2E20</color>
+
+    <!-- Dreamer palette -->
+    <color name="dreamer_black">#000000</color>
+    <color name="dreamer_surface">#050805</color>
+    <color name="dreamer_card">#0A0F0A</color>
+    <color name="dreamer_card_elevated">#111711</color>
+    <color name="dreamer_border">#1E2E20</color>
+    <color name="dreamer_green">#00E65C</color>
+    <color name="dreamer_green_dark">#00B84A</color>
+    <color name="dreamer_green_deep">#007A33</color>
+    <!-- Bright core used for glow strokes/highlights -->
+    <color name="dreamer_glow">#4DFF8F</color>
+    <color name="dreamer_glow_soft">#3300E65C</color>
+    <color name="dreamer_text_secondary">#A8B3A8</color>
+    <color name="folder_yellow">#FFC531</color>
+    <color name="folder_yellow_dark">#E0A81C</color>
+    <color name="discord_blurple">#5865F2</color>
+    <color name="twitch_purple">#9146FF</color>
+
+    <!-- Accent (default: Dreamer neon green) -->
+    <color name="accent">#00E65C</color>
+    <color name="accent_dim">#2600E65C</color>
+    <color name="accent_dark">#00B84A</color>
+    <!-- Kept for code that still references them (PageInfo, Settings) -->
+    <color name="neon_green">#00E65C</color>
+    <color name="neon_green_dim">#2600E65C</color>
+    <color name="neon_green_dark">#00B84A</color>
+
+    <!-- Text -->
     <color name="text_primary">#FFFFFF</color>
-    <color name="text_secondary">#B3B3B3</color>
-    <color name="text_hint">#666666</color>
-    
-    <!-- Status Colors -->
+    <color name="text_secondary">#A8B3A8</color>
+    <color name="text_hint">#7A857A</color>
+
+    <!-- Status &amp; navigation bars -->
     <color name="status_bar">#000000</color>
-    <color name="nav_bar">#0D0D0D</color>
-    
-    <!-- Switch Colors -->
-    <color name="switch_thumb_on">#39FF14</color>
-    <color name="switch_thumb_off">#666666</color>
-    <color name="switch_track_on">#1A39FF14</color>
-    <color name="switch_track_off">#333333</color>
+    <color name="nav_bar">#000000</color>
+
+    <!-- Switch colours: solid green track with white thumb when on
+         (the runtime accent is applied in code by AuryxAccent; the
+         selectors in res/color use ?attr/colorPrimary) -->
+    <color name="switch_thumb_on">#FFFFFF</color>
+    <color name="switch_thumb_off">#9AA39A</color>
+    <color name="switch_track_on">#00E65C</color>
+    <color name="switch_track_off">#2A332A</color>
 </resources>

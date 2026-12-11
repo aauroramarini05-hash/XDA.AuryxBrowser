@@ -1,33 +1,192 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    
+
+    <!-- DreamerBrowser: pure black, near-black cards (#0A0F0A),
+         thin green-tinted borders, neon green accent #00E65C.
+         Screens use @drawable/bg_dreamer for the black + glow-waves
+         background and ?attr/dreamer* for surfaces/text/borders. -->
     <style name="Theme.AuryxBrowser" parent="Theme.Material3.Dark.NoActionBar">
-        <item name="colorPrimary">@color/neon_green</item>
-        <item name="colorPrimaryVariant">@color/neon_green_dark</item>
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorPrimaryVariant">@color/accent_dark</item>
         <item name="colorOnPrimary">@color/background_dark</item>
-        <item name="colorSecondary">@color/neon_green</item>
-        <item name="colorSecondaryVariant">@color/neon_green_dark</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent_dark</item>
         <item name="colorOnSecondary">@color/background_dark</item>
         <item name="android:colorBackground">@color/background_dark</item>
+        <item name="android:windowBackground">@color/background_dark</item>
         <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorSurfaceVariant">@color/surface_elevated</item>
         <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/border</item>
+        <item name="colorOutlineVariant">@color/border</item>
         <item name="android:statusBarColor">@color/status_bar</item>
         <item name="android:navigationBarColor">@color/nav_bar</item>
         <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
         <item name="bottomNavigationStyle">@style/BottomNavStyle</item>
+        <item name="materialAlertDialogTheme">@style/AlertDialogTheme</item>
+        <item name="materialSwitchStyle">@style/DreamerSwitchStyle</item>
+        <!-- Dreamer semantic colours -->
+        <item name="dreamerBackground">@color/background_dark</item>
+        <item name="dreamerSurface">@color/dreamer_surface</item>
+        <item name="dreamerCard">@color/dreamer_card</item>
+        <item name="dreamerTextPrimary">@color/text_primary</item>
+        <item name="dreamerTextSecondary">@color/text_secondary</item>
+        <item name="dreamerBorder">@color/border</item>
     </style>
-    
+
+    <!-- Accent overlays: AuryxAccent.applyTheme() applies one of these
+         before the activity is created, so ?attr/colorPrimary follows
+         the colour chosen in Settings everywhere in the app. The
+         dreamer* surfaces stay black/near-black for every accent. -->
+    <style name="ThemeOverlay.Accent.NeonGreen" parent="">
+        <item name="colorPrimary">#00E65C</item>
+        <item name="colorPrimaryVariant">#00B84A</item>
+        <item name="colorSecondary">#00E65C</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="dreamerBackground">#000000</item>
+        <item name="dreamerSurface">#050805</item>
+        <item name="dreamerCard">#0A0F0A</item>
+        <item name="dreamerTextPrimary">#FFFFFF</item>
+        <item name="dreamerTextSecondary">#A8B3A8</item>
+        <item name="dreamerBorder">#1E2E20</item>
+    </style>
+    <style name="ThemeOverlay.Accent.OceanBlue" parent="">
+        <item name="colorPrimary">#33B5FF</item>
+        <item name="colorPrimaryVariant">#1E8FD6</item>
+        <item name="colorSecondary">#33B5FF</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="dreamerBackground">#000000</item>
+        <item name="dreamerSurface">#050708</item>
+        <item name="dreamerCard">#0A0E10</item>
+        <item name="dreamerTextPrimary">#FFFFFF</item>
+        <item name="dreamerTextSecondary">#A8B3A8</item>
+        <item name="dreamerBorder">#1E2A30</item>
+    </style>
+    <style name="ThemeOverlay.Accent.SunsetOrange" parent="">
+        <item name="colorPrimary">#FF7A1A</item>
+        <item name="colorPrimaryVariant">#D95F00</item>
+        <item name="colorSecondary">#FF7A1A</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="dreamerBackground">#000000</item>
+        <item name="dreamerSurface">#080605</item>
+        <item name="dreamerCard">#100C0A</item>
+        <item name="dreamerTextPrimary">#FFFFFF</item>
+        <item name="dreamerTextSecondary">#B3ACA8</item>
+        <item name="dreamerBorder">#30241E</item>
+    </style>
+    <style name="ThemeOverlay.Accent.Purple" parent="">
+        <item name="colorPrimary">#A855F7</item>
+        <item name="colorPrimaryVariant">#7E22CE</item>
+        <item name="colorSecondary">#A855F7</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="dreamerBackground">#000000</item>
+        <item name="dreamerSurface">#070508</item>
+        <item name="dreamerCard">#0D0A10</item>
+        <item name="dreamerTextPrimary">#FFFFFF</item>
+        <item name="dreamerTextSecondary">#AEA8B3</item>
+        <item name="dreamerBorder">#281E30</item>
+    </style>
+    <style name="ThemeOverlay.Accent.Pink" parent="">
+        <item name="colorPrimary">#FF4D8D</item>
+        <item name="colorPrimaryVariant">#DB2777</item>
+        <item name="colorSecondary">#FF4D8D</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="dreamerBackground">#000000</item>
+        <item name="dreamerSurface">#080506</item>
+        <item name="dreamerCard">#100A0D</item>
+        <item name="dreamerTextPrimary">#FFFFFF</item>
+        <item name="dreamerTextSecondary">#B3A8AC</item>
+        <item name="dreamerBorder">#301E26</item>
+    </style>
+    <style name="ThemeOverlay.Accent.Cyan" parent="">
+        <item name="colorPrimary">#22D3EE</item>
+        <item name="colorPrimaryVariant">#0891B2</item>
+        <item name="colorSecondary">#22D3EE</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="dreamerBackground">#000000</item>
+        <item name="dreamerSurface">#050708</item>
+        <item name="dreamerCard">#0A0F10</item>
+        <item name="dreamerTextPrimary">#FFFFFF</item>
+        <item name="dreamerTextSecondary">#A8B1B3</item>
+        <item name="dreamerBorder">#1E2C30</item>
+    </style>
+
+    <!-- TEMPORARY — Christmas theme (see utils/AuryxChristmas.kt).
+         Warm red accent with gold details on the deep-green dark
+         background. Remove after the holidays. -->
+    <style name="ThemeOverlay.Christmas" parent="">
+        <item name="colorPrimary">#E5484D</item>
+        <item name="colorPrimaryVariant">#B3261E</item>
+        <item name="colorSecondary">#D4AF37</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="dreamerBackground">#000000</item>
+        <item name="dreamerSurface">#050A05</item>
+        <item name="dreamerCard">#0A120A</item>
+        <item name="dreamerTextPrimary">#FFFFFF</item>
+        <item name="dreamerTextSecondary">#B0B8A8</item>
+        <item name="dreamerBorder">#2A3B2A</item>
+    </style>
+
+    <!-- Light overlay: apply on top of Theme.AuryxBrowser for screens
+         built with ?attr/dreamer* (and ?attr/colorPrimary). Gives
+         light surfaces, dark text and a deeper green accent with
+         enough contrast on white. -->
+    <style name="ThemeOverlay.Light" parent="">
+        <!-- colorPrimary/colorSecondary intentionally inherited from the
+             accent overlay applied before this one. -->
+        <item name="android:colorBackground">#F4F7F4</item>
+        <item name="android:windowBackground">#F4F7F4</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorSurfaceVariant">#E8EFE8</item>
+        <item name="colorOnSurface">#0A0F0A</item>
+        <item name="colorOnSurfaceVariant">#4A554A</item>
+        <item name="colorOutline">#C9D6C9</item>
+        <item name="colorOutlineVariant">#D5DED5</item>
+        <item name="android:statusBarColor">#F4F7F4</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">true</item>
+        <item name="dreamerBackground">#F4F7F4</item>
+        <item name="dreamerSurface">#FFFFFF</item>
+        <item name="dreamerCard">#FFFFFF</item>
+        <item name="dreamerTextPrimary">#0A0F0A</item>
+        <item name="dreamerTextSecondary">#4A554A</item>
+        <item name="dreamerBorder">#D5DED5</item>
+    </style>
+
+    <!-- Bottom navigation: black bar, thin top border (in
+         bg_bottom_nav), selected icon/text in accent green with a
+         translucent green glow pill indicator behind the icon.
+         itemActiveIndicatorStyle needs Material Components 1.7+. -->
     <style name="BottomNavStyle" parent="Widget.Material3.BottomNavigationView">
-        <item name="android:background">@color/surface_dark</item>
+        <item name="android:background">@drawable/bg_bottom_nav</item>
         <item name="itemIconTint">@color/bottom_nav_color</item>
         <item name="itemTextColor">@color/bottom_nav_color</item>
+        <item name="itemRippleColor">@color/bottom_nav_ripple</item>
+        <item name="itemActiveIndicatorStyle">@style/BottomNavActiveIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="android:elevation">0dp</item>
     </style>
-    
+
+    <style name="BottomNavActiveIndicator" parent="Widget.Material3.NavigationBar.ActiveIndicator">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.Full</item>
+        <item name="android:color">#4000E65C</item>
+    </style>
+
+    <!-- Green switches: solid accent track, white thumb when on. -->
+    <style name="DreamerSwitchStyle" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="thumbTint">@color/switch_thumb_color</item>
+        <item name="trackTint">@color/switch_track_color</item>
+        <item name="trackDecorationTint">@color/switch_thumb_color</item>
+    </style>
+
     <style name="AlertDialogTheme" parent="ThemeOverlay.Material3.MaterialAlertDialog">
-        <item name="android:background">@color/surface_dark</item>
-        <item name="colorSurface">@color/surface_dark</item>
-        <item name="colorOnSurface">@color/text_primary</item>
-        <item name="colorPrimary">@color/neon_green</item>
+        <item name="android:windowBackground">@drawable/bg_dreamer_card</item>
+        <item name="colorSurface">?attr/dreamerCard</item>
+        <item name="colorSurfaceVariant">?attr/dreamerSurface</item>
+        <item name="colorOnSurface">?attr/dreamerTextPrimary</item>
+        <item name="colorOnSurfaceVariant">?attr/dreamerTextSecondary</item>
+        <item name="colorOutline">?attr/dreamerBorder</item>
     </style>
-    
+
 </resources>
