@@ -68,7 +68,7 @@ class AssistantFragment(
 
     private fun showWelcome() {
         binding.tvConversation.text =
-            "Auryx: ${assistant.getWelcomeMessage()}\n\n" +
+            "Dreamer: ${assistant.getWelcomeMessage()}\n\n" +
                 "Examples:\n" +
                 "• open youtube.com\n" +
                 "• search weather milan\n" +
@@ -85,7 +85,7 @@ class AssistantFragment(
         binding.etMessage.setText("")
 
         val response = assistant.processQuery(message)
-        appendMessage("Auryx", response.message)
+        appendMessage("Dreamer", response.message)
 
         response.action?.let { action ->
             when (action) {

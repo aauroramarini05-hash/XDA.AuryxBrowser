@@ -108,7 +108,7 @@ class LocalPulseFragment : Fragment(R.layout.fragment_local_pulse) {
         view.findViewById<MaterialButton>(R.id.btnAskAuryxAi).setOnClickListener {
             val prompt = view.findViewById<EditText>(R.id.etAuryxAiPrompt).text.toString().trim()
             if (prompt.isBlank()) {
-                Toast.makeText(requireContext(), "Scrivi una domanda per AuryxAI", Toast.LENGTH_SHORT).show()
+                Toast.makeText(requireContext(), "Scrivi una domanda per Dreamer AI", Toast.LENGTH_SHORT).show()
             } else {
                 askAuryxAi(prompt)
             }
@@ -166,7 +166,7 @@ class LocalPulseFragment : Fragment(R.layout.fragment_local_pulse) {
 
     private fun askAuryxAi(userPrompt: String) {
         val outputView = view?.findViewById<TextView>(R.id.tvAuryxAiOutput) ?: return
-        outputView.text = "AuryxAI sta analizzando la richiesta..."
+        outputView.text = "Dreamer AI sta analizzando la richiesta..."
 
         val apiKey = BuildConfig.GEMINI_API_KEY.ifBlank {
             SecureGeminiKeyStore.loadApiKey(requireContext())
@@ -181,7 +181,7 @@ class LocalPulseFragment : Fragment(R.layout.fragment_local_pulse) {
         } ?: "Posizione attuale non disponibile."
 
         val systemPrompt = """
-            Sei AuryxAI, assistente avanzato per Google Maps.
+            Sei Dreamer AI, assistente avanzato per Google Maps.
             Fornisci consigli concreti per spostamenti, ricerca luoghi, ristoranti, hotel, distributori e punti utili.
             Se presenti coordinate, usale per suggerimenti in zona con priorità pratica.
             $locationContext
@@ -191,8 +191,8 @@ class LocalPulseFragment : Fragment(R.layout.fragment_local_pulse) {
         lifecycleScope.launch {
             val response = withContext(Dispatchers.IO) {
                 val gemini = runCatching { requestGeminiAnswer(systemPrompt, apiKey) }
-                    .getOrElse { "Errore AuryxAI: ${it.message ?: "sconosciuto"}" }
-                if (gemini.startsWith("AuryxAI non disponibile (429)")) {
+                    .getOrElse { "Errore Dreamer AI: ${it.message ?: "sconosciuto"}" }
+                if (gemini.startsWith("Dreamer AI non disponibile (429)")) {
                     requestOpenStreetMapAdvice(userPrompt)
                 } else {
                     gemini
@@ -222,7 +222,7 @@ class LocalPulseFragment : Fragment(R.layout.fragment_local_pulse) {
                 val parsedMessage = runCatching {
                     JSONObject(payload).optJSONObject("error")?.optString("message")
                 }.getOrNull().orEmpty().ifBlank { "servizio momentaneamente non disponibile" }
-                return "AuryxAI non disponibile (${response.code}): $parsedMessage"
+                return "Dreamer AI non disponibile (${response.code}): $parsedMessage"
             }
 
             val root = JSONObject(payload)
@@ -231,7 +231,7 @@ class LocalPulseFragment : Fragment(R.layout.fragment_local_pulse) {
                 ?.optJSONObject(0)
                 ?.optJSONObject("content")
                 ?.optJSONArray("parts")
-                ?: return "AuryxAI non ha restituito testo utile."
+                ?: return "Dreamer AI non ha restituito testo utile."
 
             val text = buildString {
                 for (i in 0 until parts.length()) {
@@ -239,7 +239,7 @@ class LocalPulseFragment : Fragment(R.layout.fragment_local_pulse) {
                 }
             }.trim()
 
-            return if (text.isBlank()) "AuryxAI non ha restituito testo utile." else text
+            return if (text.isBlank()) "Dreamer AI non ha restituito testo utile." else text
         }
     }
 
@@ -250,13 +250,13 @@ class LocalPulseFragment : Fragment(R.layout.fragment_local_pulse) {
         val url = "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&q=$query$bias"
         val request = Request.Builder()
             .url(url)
-            .header("User-Agent", "AuryxBrowser/1.0 (AuryxAI-FreeFallback)")
+            .header("User-Agent", "DreamerBrowser/1.0")
             .build()
 
         return runCatching {
             httpClient.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) {
-                    return@use "AuryxAI Free fallback non disponibile (${response.code})."
+                    return@use "Dreamer AI Free fallback non disponibile (${response.code})."
                 }
                 val payload = response.body?.string().orEmpty()
                 val results = JSONArray(payload)
@@ -264,7 +264,7 @@ class LocalPulseFragment : Fragment(R.layout.fragment_local_pulse) {
                     return@use "Nessun risultato in zona trovato con il fallback gratuito."
                 }
                 buildString {
-                    append("AuryxAI Free (OSM) - risultati utili:\n")
+                    append("Dreamer AI Free (OSM) - risultati utili:\n")
                     for (i in 0 until minOf(5, results.length())) {
                         val item = results.optJSONObject(i) ?: continue
                         val name = item.optString("name").ifBlank { "Luogo" }
