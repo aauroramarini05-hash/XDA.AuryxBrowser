@@ -65,6 +65,7 @@ import com.xdustatom.auryxbrowser.ui.crossfadeVisible
 import com.xdustatom.auryxbrowser.utils.AuryxTurbo
 import com.xdustatom.auryxbrowser.utils.AuryxWhatsNew
 import com.xdustatom.auryxbrowser.utils.LocaleHelper
+import com.xdustatom.auryxbrowser.utils.NetworkUtils
 import com.xdustatom.auryxbrowser.utils.TrackingBlocklist
 import com.xdustatom.auryxbrowser.utils.UpdateChecker
 import kotlinx.coroutines.launch
@@ -1080,6 +1081,12 @@ class MainActivity : AppCompatActivity() {
         val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
         val value = prefs.getString(KEY_HOME, DEFAULT_HOME) ?: DEFAULT_HOME
         return if (value.isBlank()) DEFAULT_HOME else value
+    }
+
+    // Restored: checkForUpdates() calls this, but the helper was lost when
+    // the old Uptodown update code was removed. Delegates to NetworkUtils.
+    private fun isNetworkAvailable(): Boolean {
+        return runCatching { NetworkUtils.isNetworkAvailable(this) }.getOrDefault(false)
     }
 
     private fun checkForUpdates() {
