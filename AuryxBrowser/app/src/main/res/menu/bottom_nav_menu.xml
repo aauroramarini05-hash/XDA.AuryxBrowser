@@ -12,9 +12,9 @@
         android:title="Schede" />
 
     <item
-        android:id="@+id/nav_bookmarks"
-        android:icon="@drawable/ic_bookmark"
-        android:title="Preferiti" />
+        android:id="@+id/nav_downloads"
+        android:icon="@drawable/ic_download"
+        android:title="Download" />
 
     <item
         android:id="@+id/nav_menu"
