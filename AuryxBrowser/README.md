@@ -1,7 +1,9 @@
 # AuryxBrowser
 
-**Version:** 1.305.02  
+**Version:** 1.1211.08 (versionCode 2211008)  
 **Author:** xDustAtom
+
+Download: [GitHub Releases](https://github.com/aauroramarini05-hash/XDA.AuryxBrowser/releases) — the release APK is built and signed by GitHub Actions (`.github/workflows/build.yml` / `release.yml`); a `v*` tag publishes it automatically.
 
 A fast, lightweight, and feature-rich Android web browser with a modern dark theme and neon green accents.
 
@@ -73,7 +75,17 @@ A fast, lightweight, and feature-rich Android web browser with a modern dark the
 - 🖱️ Desktop mode
 - 🔍 Search engine selection (DuckDuckGo, Google, Bing, Yahoo)
 - 🗑️ Cache & history clearing
-- 🔄 **Check for Updates** (NEW in v1.305.02)
+- 🔄 **Check for Updates** from GitHub Releases (NEW in v1.1211.08)
+- 🚀 **Auryx Turbo** — faster WebView caching/rendering, with Data Saver (NEW in v1.1211.08)
+- 🛡️ **Auryx Shield** — blocks well-known trackers and counts them (NEW in v1.1211.08)
+
+## What's New in v1.1211.08
+
+1. **Auryx Turbo** — optimised WebView caching, rendering and media playback, plus a Data Saver switch in Settings
+2. **Update Checker (GitHub Releases)** — checks the GitHub Releases API first (with the old GitHub Pages check as fallback); manual check in Settings, "Open release" opens the release page
+3. **What's New at first launch** — the 1.1211.08 changelog is shown once per version, and can be re-opened from Settings
+4. **Auryx Shield** — blocks requests to well-known tracker domains and shows the blocked count in Settings
+5. **Release workflow** — pushing a `v*` tag builds the signed release APK and publishes a GitHub Release automatically
 
 ## What's New in v1.305.02
 
@@ -150,6 +162,7 @@ AuryxBrowser/
 
 ## Version History
 
+- **v1.1211.08** - Auryx Turbo, GitHub Releases update checker, What's New at first launch, Auryx Shield, signed release workflow (versionCode 2211008)
 - **v1.305.02** - Find in Page, Update Checker, Page Info, Auryx Assistant
 - **v1.305.01** - Initial release with core browser features
 
