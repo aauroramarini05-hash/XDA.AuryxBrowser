@@ -28,6 +28,7 @@ import android.webkit.RenderProcessGoneDetail
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceError
 import android.webkit.WebResourceRequest
+import android.webkit.WebResourceResponse
 import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
@@ -61,14 +62,14 @@ import com.xdustatom.auryxbrowser.tabs.TabsRepository
 import com.xdustatom.auryxbrowser.ui.animateEntrance
 import com.xdustatom.auryxbrowser.ui.applyPressAnimation
 import com.xdustatom.auryxbrowser.ui.crossfadeVisible
+import com.xdustatom.auryxbrowser.utils.AuryxTurbo
+import com.xdustatom.auryxbrowser.utils.AuryxWhatsNew
 import com.xdustatom.auryxbrowser.utils.LocaleHelper
+import com.xdustatom.auryxbrowser.utils.TrackingBlocklist
+import com.xdustatom.auryxbrowser.utils.UpdateChecker
 import kotlinx.coroutines.launch
-import java.io.BufferedReader
-import java.io.InputStreamReader
-import java.net.HttpURLConnection
-import java.net.URL
+import java.io.ByteArrayInputStream
 import java.net.URLEncoder
-import kotlin.concurrent.thread
 
 class MainActivity : AppCompatActivity() {
     private data class HomeLink(
@@ -83,6 +84,8 @@ class MainActivity : AppCompatActivity() {
     )
 
     companion object {
+        // Legacy mirror; update checks now use GitHub Releases
+        // (see utils/UpdateChecker) and no longer scrape Uptodown.
         const val UPDATE_SITE = "https://auryxbrowser.it.uptodown.com/android"
         const val DEFAULT_HOME = "https://duckduckgo.com/"
 
@@ -95,6 +98,7 @@ class MainActivity : AppCompatActivity() {
         const val KEY_LOAD_IMAGES = "load_images"
         const val KEY_THEME_ACCENT = "theme_accent"
         const val KEY_PERFORMANCE_MODE = "performance_mode"
+        const val KEY_DATA_SAVER = "data_saver"
 
         private const val KEY_WEBVIEW_STATE = "webview_state"
     }
@@ -167,6 +171,16 @@ class MainActivity : AppCompatActivity() {
         setupHomeSurface()
         optimizeForTv()
         attachMicroAnimations()
+
+        // "What's New" changelog, once per version. Guarded so it can
+        // never break startup; only on a fresh launch, not on rotation.
+        if (savedInstanceState == null) {
+            try {
+                AuryxWhatsNew.showIfNeeded(this)
+            } catch (_: Exception) {
+                // Ignore: the changelog must never break startup.
+            }
+        }
 
         lifecycleScope.launch {
             runCatching { remoteConfigRepository.refresh() }
@@ -611,6 +625,18 @@ class MainActivity : AppCompatActivity() {
         s.setSupportMultipleWindows(false)
         applyPerformanceProfile(s)
 
+        // Auryx Turbo: exclusive WebView performance tuning, applied after
+        // the performance profile so the data-saver choice wins over it.
+        try {
+            AuryxTurbo.applyTurboSettings(
+                s,
+                prefs.getBoolean(KEY_DATA_SAVER, false),
+                prefs.getString(KEY_PERFORMANCE_MODE, "Balanced") ?: "Balanced"
+            )
+        } catch (_: Exception) {
+            // Turbo must never break WebView setup.
+        }
+
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             WebView.setWebContentsDebuggingEnabled(false)
         }
@@ -643,6 +669,31 @@ class MainActivity : AppCompatActivity() {
                     return true
                 }
                 return false
+            }
+
+            // Auryx Shield: block well-known tracker sub-resources and
+            // count them. The main frame is never blocked, so a page the
+            // user opens directly is never blanked by this list.
+            override fun shouldInterceptRequest(
+                view: WebView,
+                request: WebResourceRequest
+            ): WebResourceResponse? {
+                return try {
+                    if (!request.isForMainFrame &&
+                        TrackingBlocklist.isTracker(request.url.host)
+                    ) {
+                        TrackingBlocklist.incrementBlocked(this@MainActivity)
+                        WebResourceResponse(
+                            "text/plain",
+                            "UTF-8",
+                            ByteArrayInputStream(ByteArray(0))
+                        )
+                    } else {
+                        super.shouldInterceptRequest(view, request)
+                    }
+                } catch (_: Exception) {
+                    super.shouldInterceptRequest(view, request)
+                }
             }
 
             override fun onPageStarted(view: WebView, url: String, favicon: Bitmap?) {
@@ -1034,6 +1085,7 @@ class MainActivity : AppCompatActivity() {
     private fun checkForUpdates() {
         val currentVersion = BuildConfig.VERSION_NAME
 
+        // Play in-app update stays the first attempt, as before.
         val googleServices = GoogleServices.get()
         val usedInAppUpdate = googleServices?.startImmediateUpdateIfAvailable(this) == true
         if (usedInAppUpdate) {
@@ -1048,102 +1100,40 @@ class MainActivity : AppCompatActivity() {
 
         Toast.makeText(this, "Checking for updates…", Toast.LENGTH_SHORT).show()
 
-        thread {
-            try {
-                val html = httpGetText(UPDATE_SITE)
-                val latest = extractLatestVersionFromUptodownHtml(html)
-
-                runOnUiThread {
-                    if (latest.isBlank()) {
-                        Toast.makeText(this, "Can't detect latest version", Toast.LENGTH_LONG).show()
-                        return@runOnUiThread
+        lifecycleScope.launch {
+            val result = runCatching { UpdateChecker.checkForUpdates() }.getOrNull()
+            if (result == null) {
+                Toast.makeText(this@MainActivity, "Update check failed", Toast.LENGTH_LONG).show()
+                return@launch
+            }
+            if (result.error != null && result.latestVersion == null) {
+                Toast.makeText(
+                    this@MainActivity,
+                    "Update check failed: ${result.error}",
+                    Toast.LENGTH_LONG
+                ).show()
+                return@launch
+            }
+            if (result.hasUpdate) {
+                AlertDialog.Builder(this@MainActivity, R.style.AlertDialogTheme)
+                    .setTitle("Update available")
+                    .setMessage(
+                        "New version: ${result.latestVersion}\nCurrent: $currentVersion"
+                    )
+                    .setPositiveButton("Open release") { _, _ ->
+                        openExternal(result.downloadUrl)
                     }
-
-                    if (compareVersions(latest, currentVersion) > 0) {
-                        AlertDialog.Builder(this)
-                            .setTitle("Update available")
-                            .setMessage("New version: $latest\nCurrent: $currentVersion")
-                            .setPositiveButton("Open Uptodown") { _, _ ->
-                                openExternal(UPDATE_SITE)
-                            }
-                            .setNegativeButton("Later", null)
-                            .show()
-                    } else {
-                        Toast.makeText(this, "You already have the latest version", Toast.LENGTH_LONG).show()
-                    }
-                }
-            } catch (_: Throwable) {
-                runOnUiThread {
-                    Toast.makeText(this, "Update check failed", Toast.LENGTH_LONG).show()
-                }
+                    .setNegativeButton("Later", null)
+                    .show()
+            } else {
+                Toast.makeText(
+                    this@MainActivity,
+                    "You already have the latest version",
+                    Toast.LENGTH_LONG
+                ).show()
             }
         }
     }
-
-    private fun extractLatestVersionFromUptodownHtml(html: String): String {
-        val patterns = listOf(
-            Regex("""\b(\d+\.\d+\.\d+)\b"""),
-            Regex("""version["'\s:>]+(\d+\.\d+\.\d+)""", RegexOption.IGNORE_CASE),
-            Regex("""AuryxBrowser[^\d]*(\d+\.\d+\.\d+)""", RegexOption.IGNORE_CASE)
-        )
-
-        val matches = mutableListOf<String>()
-
-        for (pattern in patterns) {
-            pattern.findAll(html).forEach { match ->
-                val value = match.groupValues.getOrNull(1).orEmpty()
-                if (value.matches(Regex("""\d+\.\d+\.\d+"""))) {
-                    matches.add(value)
-                }
-            }
-        }
-
-        if (matches.isEmpty()) return ""
-
-        return matches.distinct().maxWithOrNull { a, b -> compareVersions(a, b) } ?: ""
-    }
-
-    private fun compareVersions(a: String, b: String): Int {
-        val pa = a.split(".").mapNotNull { it.toIntOrNull() }
-        val pb = b.split(".").mapNotNull { it.toIntOrNull() }
-        val max = maxOf(pa.size, pb.size)
-        for (i in 0 until max) {
-            val ai = pa.getOrElse(i) { 0 }
-            val bi = pb.getOrElse(i) { 0 }
-            if (ai != bi) return ai.compareTo(bi)
-        }
-        return 0
-    }
-
-    private fun httpGetText(url: String): String {
-        val conn = (URL(url).openConnection() as HttpURLConnection).apply {
-            connectTimeout = 10000
-            readTimeout = 10000
-            instanceFollowRedirects = true
-            setRequestProperty("User-Agent", "Mozilla/5.0")
-        }
-
-        conn.inputStream.use { input ->
-            BufferedReader(InputStreamReader(input)).use { br ->
-                val sb = StringBuilder()
-                var line: String?
-                while (true) {
-                    line = br.readLine() ?: break
-                    sb.append(line).append('\n')
-                }
-                return sb.toString()
-            }
-        }
-    }
-
-    private fun isNetworkAvailable(): Boolean {
-        val cm = getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
-        val net = cm.activeNetwork ?: return false
-        val caps = cm.getNetworkCapabilities(net) ?: return false
-        return caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
-    }
-
-
 
     fun getCurrentPageUrl(): String {
         return webView.url ?: urlBar.text?.toString().orEmpty()
