@@ -60,6 +60,12 @@ class BrowserStore(ctx: Context) {
         writeList(KEY_HISTORY, current.take(300))
     }
 
+    fun removeHistory(url: String) {
+        val current = readList(KEY_HISTORY)
+        current.removeAll { it == url }
+        writeList(KEY_HISTORY, current)
+    }
+
     fun clearHistory() {
         prefs.edit().remove(KEY_HISTORY).apply()
     }
