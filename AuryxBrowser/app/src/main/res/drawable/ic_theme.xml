@@ -1,0 +1,25 @@
+<!-- Theme palette. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#1400E65C"
+        android:strokeColor="#00E65C"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M12,3 a9,9 0 1,0 0,18 c1.5,0 2,-1 1.6,-2.2 C13.2,17.6 13.8,16.4 15.2,16.4 h1.6 a4.2,4.2 0 0,0 4.2,-4.2 C21,7.3 17,3 12,3 z" />
+    <path
+        android:fillColor="#00E65C"
+        android:pathData="M7.6,10.4 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:fillColor="#4DFF8F"
+        android:pathData="M12,7.2 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:fillColor="#00B84A"
+        android:pathData="M16.4,10.4 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8.6,15 m-1.4,0 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0" />
+</vector>

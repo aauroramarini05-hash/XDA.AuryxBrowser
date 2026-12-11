@@ -1,0 +1,10 @@
+<!-- Twitch shortcut icon: purple Twitch mark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#9146FF"
+        android:pathData="M6.5,2.5 L3,7 v11.5 h5.5 V21 l3,-2.5 h4 L20.5,14 V2.5 z M18.5,13.1 l-2.7,2.7 h-4.3 l-2.3,2.3 v-2.3 H5.5 V4.5 h13 z M15.8,7.3 h1.9 v4.4 h-1.9 z M11.4,7.3 h1.9 v4.4 h-1.9 z" />
+</vector>

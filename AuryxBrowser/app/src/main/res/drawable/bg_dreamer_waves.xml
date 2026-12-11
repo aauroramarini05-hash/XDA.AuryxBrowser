@@ -1,0 +1,121 @@
+<!-- Thin neon-green glow waves hugging the edges of a pure black
+     background, as in the DreamerBrowser reference photo.
+     Each wave is drawn three times: wide/low-alpha (glow),
+     medium, then a thin bright core. Transparent centre so text
+     and cards stay readable. Stretches to fill its bounds. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="800dp"
+    android:viewportWidth="400"
+    android:viewportHeight="800">
+
+    <!-- Left edge waves -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1400E65C"
+        android:strokeWidth="14"
+        android:strokeLineCap="round"
+        android:pathData="M-10,-20 C60,120 -30,260 30,400 C80,520 0,660 50,820" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3300E65C"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M-10,-20 C60,120 -30,260 30,400 C80,520 0,660 50,820" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9900E65C"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M-10,-20 C60,120 -30,260 30,400 C80,520 0,660 50,820" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#0F00E65C"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:pathData="M-30,60 C40,200 -50,340 5,480 C50,600 -25,720 20,830" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5900E65C"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M-30,60 C40,200 -50,340 5,480 C50,600 -25,720 20,830" />
+
+    <!-- Right edge waves -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1400E65C"
+        android:strokeWidth="14"
+        android:strokeLineCap="round"
+        android:pathData="M410,-20 C340,120 430,260 370,400 C320,520 400,660 350,820" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3300E65C"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M410,-20 C340,120 430,260 370,400 C320,520 400,660 350,820" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9900E65C"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M410,-20 C340,120 430,260 370,400 C320,520 400,660 350,820" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#0F00E65C"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:pathData="M430,60 C360,200 450,340 395,480 C350,600 425,720 380,830" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5900E65C"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M430,60 C360,200 450,340 395,480 C350,600 425,720 380,830" />
+
+    <!-- Top corner sweep -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1A00E65C"
+        android:strokeWidth="9"
+        android:strokeLineCap="round"
+        android:pathData="M-20,90 C90,10 210,-30 330,15 C380,34 410,30 430,10" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#7300E65C"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:pathData="M-20,90 C90,10 210,-30 330,15 C380,34 410,30 430,10" />
+
+    <!-- Bottom waves -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1A00E65C"
+        android:strokeWidth="12"
+        android:strokeLineCap="round"
+        android:pathData="M-20,760 C80,700 170,790 260,745 C330,710 390,750 430,720" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4000E65C"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M-20,760 C80,700 170,790 260,745 C330,710 390,750 430,720" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#B300E65C"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M-20,760 C80,700 170,790 260,745 C330,710 390,750 430,720" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#0F00E65C"
+        android:strokeWidth="9"
+        android:strokeLineCap="round"
+        android:pathData="M-20,800 C90,745 190,825 285,780 C355,748 400,785 430,765" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5900E65C"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M-20,800 C90,745 190,825 285,780 C355,748 400,785 430,765" />
+</vector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DreamerBrowser screen background: pure black with thin
+     neon-green glow waves at the edges (bg_dreamer_waves). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="?attr/dreamerBackground" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/bg_dreamer_waves" />
+</layer-list>

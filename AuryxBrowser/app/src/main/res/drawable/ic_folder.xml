@@ -1,0 +1,13 @@
+<!-- Yellow folder. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#E0A81C"
+        android:pathData="M3,5 a2,2 0 0 1 2,-2 h4.2 L11,5 h8 a2,2 0 0 1 2,2 v2 H3 z" />
+    <path
+        android:fillColor="#FFC531"
+        android:pathData="M2.6,8.2 a1.6,1.6 0 0 1 1.6,-0.7 h15.6 a1.6,1.6 0 0 1 1.6,2 l-1.5,8.2 a2,2 0 0 1 -2,1.6 H5.2 a2,2 0 0 1 -2,-1.8 L2.6,9.2 a1.6,1.6 0 0 1 0,-1 z" />
+</vector>

@@ -2,12 +2,12 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp" android:height="24dp"
     android:viewportWidth="24" android:viewportHeight="24">
-    <path android:fillColor="@color/neon_green"
+    <path android:fillColor="@color/accent"
         android:pathData="M4,21h16v-2H4v2z"/>
-    <path android:fillColor="@color/neon_green"
+    <path android:fillColor="@color/accent"
         android:pathData="M6,17h3V9H6v8z"/>
-    <path android:fillColor="@color/neon_green"
+    <path android:fillColor="@color/accent"
         android:pathData="M11,17h3V5h-3v12z"/>
-    <path android:fillColor="@color/neon_green"
+    <path android:fillColor="@color/accent"
         android:pathData="M16,17h3v-6h-3v6z"/>
 </vector>

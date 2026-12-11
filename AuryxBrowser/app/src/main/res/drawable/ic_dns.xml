@@ -1,0 +1,31 @@
+<!-- DNS server stack. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#1400E65C"
+        android:strokeColor="#00E65C"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M4,4.6 a1.6,1.6 0 0,1 1.6,-1.6 h12.8 A1.6,1.6 0 0,1 20,4.6 v3.6 a1.6,1.6 0 0,1 -1.6,1.6 H5.6 A1.6,1.6 0 0,1 4,8.2 z" />
+    <path
+        android:fillColor="#1400E65C"
+        android:strokeColor="#00E65C"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M4,14.2 a1.6,1.6 0 0,1 1.6,-1.6 h12.8 A1.6,1.6 0 0,1 20,14.2 v3.6 a1.6,1.6 0 0,1 -1.6,1.6 H5.6 A1.6,1.6 0 0,1 4,17.8 z" />
+    <path
+        android:fillColor="#4DFF8F"
+        android:pathData="M7,6.4 m-1.2,0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+    <path
+        android:fillColor="#4DFF8F"
+        android:pathData="M7,16 m-1.2,0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E65C"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:pathData="M11,6.4 h6 M11,16 h6" />
+</vector>

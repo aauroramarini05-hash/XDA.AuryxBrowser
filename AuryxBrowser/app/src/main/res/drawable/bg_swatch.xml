@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colour swatch in Settings: a plain circle; the fill colour is set
+     in code by AuryxAccent.swatchBackground(), the tint here is only
+     a placeholder so the shape is visible in the layout preview. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/accent" />
+</shape>

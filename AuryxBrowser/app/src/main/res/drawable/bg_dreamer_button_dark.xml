@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark secondary pill button: near-black fill, thin border,
+     accent outline while pressed. Use with white/green text. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <solid android:color="#1A261A" />
+            <stroke
+                android:width="1dp"
+                android:color="?attr/colorPrimary" />
+        </shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <solid android:color="?attr/dreamerSurface" />
+            <stroke
+                android:width="1dp"
+                android:color="?attr/dreamerBorder" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="999dp" />
+            <solid android:color="?attr/dreamerCard" />
+            <stroke
+                android:width="1dp"
+                android:color="?attr/dreamerBorder" />
+        </shape>
+    </item>
+</selector>
