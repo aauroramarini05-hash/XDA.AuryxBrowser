@@ -18,8 +18,11 @@ android {
         applicationId = "com.xdustatom.auryxbrowser"
         minSdk = 23
         targetSdk = 34
-        versionCode = 1422007
-        versionName = "1.422.07"
+        // Version encoding: 1*1_000_000 + 1211*1000 + 8 = 2211008.
+        // 2211008 > 1422007 (1.422.07), so devices on 1.422.07 still
+        // receive 1.1211.08 as an update.
+        versionCode = 2211008
+        versionName = "1.1211.08"
         buildConfigField("String", "GEMINI_API_KEY", "\"$geminiApiKey\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
