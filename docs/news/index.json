@@ -1,6 +1,314 @@
 {
-  "updatedAt": "2026-12-11T21:35:58.437845+00:00",
+  "updatedAt": "2026-12-12T11:38:00.899973+00:00",
   "items": [
+    {
+      "id": "32e5e80d4fe51018a316c943",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-12T11:33:13+00:00"
+    },
+    {
+      "id": "9b8be038c98f9e87274d8d62",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-12T11:25:39+00:00"
+    },
+    {
+      "id": "4c272bc5e7a169fb15f74302",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-12T11:14:55+00:00"
+    },
+    {
+      "id": "db0f651441a78806f5477864",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-12T07:42:08+00:00"
+    },
+    {
+      "id": "9420557bcbe18f556881cc24",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-12T06:02:14+00:00"
+    },
+    {
+      "id": "b12a6d5bc177931c2bf3883e",
+      "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
+      "summary": "La demande de courant de la part des centres de données prévus au Royaume-Uni dépasse les capacités du réseau. Plusieurs opérateurs ont déjà jeté l’éponge.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-12T06:00:11+00:00"
+    },
+    {
+      "id": "9916b1c55be008c7d6fe56d3",
+      "title": "L’Europe du Nord met un coup de frein sur les data centers",
+      "summary": "Pour justifier les moratoires et les restrictions mises en place, les autorités des pays nordiques évoquent la nécessité de garantir la stabilité du réseau électrique, ainsi que l’intérêt stratégique de ces infrastructures.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-12T05:30:17+00:00"
+    },
+    {
+      "id": "18ede7b4aa72ed13161681cf",
+      "title": "Cryptorapts : quatre suspects mis en examen pour séquestrations et extorsions",
+      "summary": "Les vols de cryptomonnaies et violences reprochées ont été commis à Dompierre-sur-Mer (Charente-Maritime) et Challes-les-Eaux (Savoie) entre novembre et décembre 2025.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/12/cryptorapts-quatre-suspects-mis-en-examen-pour-sequestrations-et-extorsions_6821121_3224.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-12T05:14:47+00:00"
+    },
+    {
+      "id": "c49f934f5eb1f15af80df223",
+      "title": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
+      "summary": "En quelques années seulement, l’intelligence artificielle s’est immiscée dans toutes nos projections, des plus intimes aux plus structurelles. Une révolution imposée par les milliardaires de la tech à leur profit, en faisant fi du choix démocratique.",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-12T05:00:36+00:00"
+    },
+    {
+      "id": "2a25038db1db696f5bfcf413",
+      "title": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
+      "summary": "Les nouvelles restrictions émises le 19 novembre par l’administration Trump sur les centres de données de Malaisie, de Singapour, Thaïlande et d’Indonésie freinent un secteur en surchauffe, alors que les gouvernements peinaient à limiter les retombées négatives en termes d’environnement, de consommation d’énergie et de voisinage.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-12T05:00:30+00:00"
+    },
+    {
+      "id": "c050addb8d3992fe7b216442",
+      "title": "Ils ont peur de l’IA mais sont prêts à s’y former : le rapport de plus en plus ambivalent des jeunes à cette technologie",
+      "summary": "Si la jeunesse est au fait des avancées technologiques, elle s’en méfie aussi de plus en plus. Mais ses réticences ne l’empêchent ni d’y recourir ni de vouloir apprendre à la maîtriser.",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/12/ils-ont-peur-de-l-ia-mais-sont-prets-a-s-y-former-le-rapport-de-plus-en-plus-ambivalent-des-jeunes-a-cette-technologie_6821104_3232.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-12T04:30:08+00:00"
+    },
+    {
+      "id": "5bd23079690e5ef786f2a504",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-12T03:54:14+00:00"
+    },
+    {
+      "id": "d5028f6718021a472ca436d6",
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-12T03:26:49+00:00"
+    },
+    {
+      "id": "d08a93e39eaa267578e5253b",
+      "title": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+      "summary": "L’Etat fédéral a trois mois pour traquer ses failles de sécurité, les risques ayant augmenté ces derniers mois avec les progrès fulgurants de l’intelligence artificielle.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-12T03:16:38+00:00"
+    },
+    {
+      "id": "bdcae6bd1f219814f5b9f2eb",
+      "title": "Les Etats-Unis durcissent les règles d’exportation sur l’informatique quantique pour protéger la sécurité nationale",
+      "summary": "Les nouvelles restrictions s’appliqueront notamment à certains outils de refroidissement à grande échelle, qui permettent d’accroître la vitesse de calcul des ordinateurs quantiques.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-12T02:03:44+00:00"
+    },
+    {
+      "id": "644628910cb6de9a44796882",
+      "title": "Avengers: Doomsday Fans Stunned After Marvel Actually Uses MF DOOM Song in Official Teaser",
+      "summary": "Marvel has released a new Avengers: Doomsday teaser that features an incredible MF DOOM needle drop, and fans can't believe they actually did it.",
+      "url": "https://www.ign.com/articles/avengers-doomsday-fans-stunned-after-marvel-actually-uses-mf-doom-song-in-official-teaser",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-12T02:01:55+00:00"
+    },
+    {
+      "id": "bea8ee301707e3841d9ab61b",
+      "title": "ICYMI: IGN Launched Its Own Gift Generator for the 2026 Holidays for Every Geek and Gamer on Your List",
+      "summary": "From practical to fun, we've got something for everyone.",
+      "url": "https://www.ign.com/articles/ign-new-2026-holiday-gift-generator-for-gamers-and-beyond",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-12T01:37:50+00:00"
+    },
+    {
+      "id": "17f6d13d9672dea3ec73e74f",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-12T01:25:30+00:00"
+    },
+    {
+      "id": "fb098c7c77c9fdaf369a894c",
+      "title": "Professor Layton and the New World of Steam Review So Far",
+      "summary": "A brain teasing revival with a cautiously optimistic start.",
+      "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-12T01:01:26+00:00"
+    },
+    {
+      "id": "7ff463c769bcab83663b5b20",
+      "title": "Tech Now",
+      "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-12T01:00:00+00:00"
+    },
+    {
+      "id": "0eda01f38b96bc7b581f8137",
+      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+      "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-12T00:32:35+00:00"
+    },
+    {
+      "id": "0be1631fc932d45d640a323b",
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+      "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-11T23:37:14+00:00"
+    },
+    {
+      "id": "a350fab90ffa36404ade8d24",
+      "title": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video",
+      "summary": "CD Projekt Red officially cast Lady Gaga in The Witcher 4, and this creepy new behind-the-scenes video makes it look like she'll fit right in with its dark fantasy world.",
+      "url": "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-11T23:20:29+00:00"
+    },
+    {
+      "id": "055e5850ba10f1bdfa392e53",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-11T23:09:01+00:00"
+    },
+    {
+      "id": "cbf76cf84a5799b38da889be",
+      "title": "Not Sure What Game to Get For a Switch 2 Gamer? Gift a Memory Card Instead and Save 38% Off",
+      "summary": "Every avid Switch 2 gamer will need extra storage space eventually, so get it while it's on sale.",
+      "url": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-11T22:35:00+00:00"
+    },
+    {
+      "id": "086e1fcee583d46d3edd49f9",
+      "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
+      "summary": "Get two years for 70% off.",
+      "url": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-11T22:35:00+00:00"
+    },
+    {
+      "id": "276e52a70d24021c55529833",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-11T21:49:15+00:00"
+    },
+    {
+      "id": "7174d06718224993bb11f201",
+      "title": "Path of Exile 2 Review So Far",
+      "summary": "The 1.0 version of this deep ARPG already feels like it's fulfilled a whole lot of its potential.",
+      "url": "https://www.ign.com/articles/path-of-exile-2-review",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-11T21:37:07+00:00"
+    },
     {
       "id": "2b49583cae1856130077b803",
       "title": "McDonald’s U.S. Is Getting the Uno x Anime Happy Meal — But Some Fans Aren’t Pleased With the Featured Characters",
@@ -22,28 +330,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-11T21:27:28+00:00"
-    },
-    {
-      "id": "cf2fabc518b7e1bde740a9b2",
-      "title": "Ryanair reports data breach, affecting half a million passengers",
-      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-11T21:22:27+00:00"
-    },
-    {
-      "id": "2b75cd7c527afa79a583bfa3",
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-11T21:09:39+00:00"
     },
     {
       "id": "ac54e992d5ae0de082dcff85",
@@ -110,6 +396,17 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-11T19:50:55+00:00"
+    },
+    {
+      "id": "30d3035393135402501b2ab1",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-11T19:32:10+00:00"
     },
     {
       "id": "95edb8055b1dcc8d04ee27d5",
@@ -189,81 +486,15 @@
       "publishedAt": "2026-12-11T18:32:10+00:00"
     },
     {
-      "id": "db8aefce958d87babbd4ab9e",
-      "title": "Start Your Christmas Shopping Early and Save Big During the Sonos Recertified Sale",
-      "summary": "Certified refurbished in retail packaging and the same 1 year warranty as buying new.",
-      "url": "https://www.ign.com/articles/sonos-holiday-recertified-sale",
+      "id": "6b3f295d9ac0a9ccea5a016f",
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-11T18:30:00+00:00"
-    },
-    {
-      "id": "b6a2389b25264c5e7354ef50",
-      "title": "The Just-Discounted Apple AirPods 5 Noise Canceling Earbuds Is the Best Gift Under $100 for an iPhone User",
-      "summary": "The least expensive AirPods you can get with active noise cancelation.",
-      "url": "https://www.ign.com/articles/apple-airpods-5-noise-canceling-earbuds-deal-december-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-11T18:25:00+00:00"
-    },
-    {
-      "id": "ac30a317b76073667f3b8e48",
-      "title": "Today’s Best Deals: GTA 6 for Xbox, Nex Playground, and Marvel’s Wolverine",
-      "summary": "Grab more PS5 games on sale and save on other gaming essentials as we head into the weekend.",
-      "url": "https://www.ign.com/articles/best-deals-for-december-11-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-11T17:55:00+00:00"
-    },
-    {
-      "id": "fe4f1d16d25bfeb1f032c468",
-      "title": "Percy Jackson and the Olympians Season 3 Finale Review",
-      "summary": "",
-      "url": "https://www.ign.com/articles/percy-jackson-and-the-olympians-season-3-episodes-7-and-8-review",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-11T17:39:06+00:00"
-    },
-    {
-      "id": "7e7b89e1dd4b855240bf4653",
-      "title": "The iBUYPOWER Ryzen X3D Edition GeForce RTX 5070 Gaming PC Drops Hits Nearly $2,000 at Best Buy",
-      "summary": "An ideal 1080p/1440p gaming rig that can even run most games in 4K.",
-      "url": "https://www.ign.com/articles/ibuypower-rtx-5070-gaming-pc-deal-december-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-11T17:25:00+00:00"
-    },
-    {
-      "id": "482760a1469adf74c781273e",
-      "title": "CD Projekt Red On Why “Larger Than Life” Lady Gaga is a Perfect Fit for The Witcher 4",
-      "summary": "CD Projekt Red explained to IGN why “larger than life” Lady Gaga is a perfect fit for The Witcher 4.",
-      "url": "https://www.ign.com/articles/cd-projekt-red-on-why-larger-than-life-lady-gaga-is-a-perfect-fit-for-the-witcher-4",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-11T17:11:00+00:00"
-    },
-    {
-      "id": "c8d1021f1f18f852d0b00d7d",
-      "title": "The Lord of the Rings: Legolas Details Reveal What Kind of Game Crystal Dynamics Is Making",
-      "summary": "Crystal Dynamics has revealed more about The Lord of the Rings: Legolas and what kind of game it's going to be.",
-      "url": "https://www.ign.com/articles/the-lord-of-the-rings-legolas-details-reveal-what-kind-of-game-crystal-dynamics-is-making",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-11T17:05:33+00:00"
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-11T17:48:41+00:00"
     },
     {
       "id": "0bc12859a6ce53d494d230ea",
@@ -275,17 +506,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-11T17:03:26+00:00"
-    },
-    {
-      "id": "a6d11edc39042cb1f7ab3145",
-      "title": "What to know about the new US ban on popular hemp products",
-      "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-11T16:54:17+00:00"
     },
     {
       "id": "5005f82bad1a53425a0d6934",
@@ -343,17 +563,6 @@
       "publishedAt": "2026-12-11T15:11:21+00:00"
     },
     {
-      "id": "b0a2070a3e49eec06ff60aec",
-      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-      "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-11T14:55:06+00:00"
-    },
-    {
       "id": "23440b6a67bb8168d237f168",
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
       "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
@@ -363,6 +572,17 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-11T13:53:36+00:00"
+    },
+    {
+      "id": "1236a026cf545281239d7930",
+      "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+      "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-11T13:18:53+00:00"
     },
     {
       "id": "9580042af31dcbc270496c48",
@@ -464,17 +684,6 @@
       "publishedAt": "2026-12-11T07:15:49+00:00"
     },
     {
-      "id": "cf1184ec6015402c76552892",
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-11T06:03:06+00:00"
-    },
-    {
       "id": "78ebd1abaaf888265c3aedcb",
       "title": "Anne Canteaut, cryptographe : « Une attaque majeure sur un système cryptographique mettrait en péril la sécurité des échanges en ligne »",
       "summary": "Dans un entretien au « Monde », la directrice de recherche en informatique à l’Inria analyse les menaces qui pèsent sur les communications et les transactions mondiales, provoquées par des avancées de l’intelligence artificielle.",
@@ -517,17 +726,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-11T05:00:23+00:00"
-    },
-    {
-      "id": "e3b4bdf604d28c9ede4ac410",
-      "title": "Africa's $10bn startup boom in question as firms close shop",
-      "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-11T04:57:17+00:00"
     },
     {
       "id": "87c8ec12aeed570dde0dfb14",
@@ -596,17 +794,6 @@
       "publishedAt": "2026-12-11T00:27:50+00:00"
     },
     {
-      "id": "cd91733d7cf7e40a0106a96c",
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-11T00:12:22+00:00"
-    },
-    {
       "id": "bfb290e0bb43cd237fa92ab4",
       "title": "Why packaging is becoming collectable",
       "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
@@ -649,17 +836,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-10T22:12:55+00:00"
-    },
-    {
-      "id": "55623130d2b0c5b2b149eaa4",
-      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-      "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-10T21:37:53+00:00"
     },
     {
       "id": "0380bb6cc72494f5bbb210c4",
@@ -706,28 +882,6 @@
       "publishedAt": "2026-12-10T18:01:01+00:00"
     },
     {
-      "id": "ebaa3fa693f1b6cc5891db49",
-      "title": "« GTA VI », une manne financière pour la Bibliothèque nationale de France",
-      "summary": "Pendant un mois, les façades du site de Tolbiac, à Paris, sont recouvertes d’immenses appels publicitaires célébrant le lancement de la nouvelle version du jeu vidéo, dans le cadre d’un partenariat entre le mastodonte Rockstar Games et la BNF.",
-      "url": "https://www.lemonde.fr/culture/article/2026/12/10/gta-vi-une-manne-financiere-pour-la-bibliotheque-nationale-de-france_6820360_3246.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-10T17:00:02+00:00"
-    },
-    {
-      "id": "2bfb599173e9ebcd66e507d6",
-      "title": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
-      "summary": "Mme El Haïry avait déjà alerté, le 1ᵉʳ décembre, « sur les risques que représentent les jouets conversationnels avec IA pour les enfants » et demandé que les plateformes suspendent leur vente « tant que leur innocuité pour les enfants n’est pas démontrée ».",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-10T16:58:08+00:00"
-    },
-    {
       "id": "5ab328a9b59028305e9039c5",
       "title": "ChatGPT spots man is having stroke in chat about tech support",
       "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
@@ -737,17 +891,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-10T16:09:02+00:00"
-    },
-    {
-      "id": "dcfba27c2e88f22da9a89b14",
-      "title": "Dario Amodei, patron d’Anthropic, nommé « personnalité de l’année » par le magazine « Time »",
-      "summary": "Le magazine américain estime que le cofondateur de l’une des plus grandes entreprises d’intelligence artificielle (IA) du monde est « l’artisan » d’un « moment vertigineux », que constitue l’augmentation rapide des capacités de l’IA en 2026.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/10/dario-amodei-patron-d-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time_6820343_3210.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-10T15:51:07+00:00"
     },
     {
       "id": "4f35e564a0e114f18bab461f",
@@ -770,72 +913,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-10T11:25:53+00:00"
-    },
-    {
-      "id": "b9b669277187e976d3ba7c20",
-      "title": "Piratages de données : la CNIL met en demeure la direction générale des finances publiques pour « manquements à son obligation de sécurité »",
-      "summary": "La CNIL souligne notamment des lacunes sur la conservation et la sécurisation des données, et sur les dispositifs d’alerte permettant de détecter des attaques. Le ministère a six mois pour se mettre en conformité.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/10/piratages-de-donnees-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-pour-manquements-a-son-obligation-de-securite_6820303_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-10T10:15:47+00:00"
-    },
-    {
-      "id": "67c01a37464cbf4dbddcc54b",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-10T10:10:25+00:00"
-    },
-    {
-      "id": "f03b4bd8a3f82320d844d839",
-      "title": "TF1 relance les grandes manœuvres pour racheter M6 et créer un géant de l’audiovisuel face aux plateformes de streaming",
-      "summary": "Le groupe Bouygues et sa filiale TF1 ont annoncé mercredi soir l’ouverture de négociations exclusives avec RTL Group pour acquérir la participation de 49,5 % que ce dernier détient dans le Groupe M6, étape nécessaire pour obtenir la totalité du capital. Si elle devait aller à son terme, l’opération aboutirait, en 2028, à la création d’un poids lour",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/10/tf1-relance-les-grandes-man-uvres-pour-racheter-m6-et-creer-un-geant-de-l-audiovisuel-face-aux-plateformes-de-streaming_6820298_3234.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-10T09:38:27+00:00"
-    },
-    {
-      "id": "c59688505657ecac16c187ee",
-      "title": "Presight AI, le vendeur de logiciels de surveillance par IA préféré de la France",
-      "summary": "La société émiratie, filiale du groupe G42, vend des solutions de vidéosurveillance au Kazakhstan et investit en France avec la bénédiction du gouvernement.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/10/presight-ai-le-vendeur-de-logiciels-de-surveillance-par-ia-prefere-de-la-france_6820217_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-10T05:00:18+00:00"
-    },
-    {
-      "id": "9ae3637e887ef1708574e6c2",
-      "title": "IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT",
-      "summary": "Une étude de l’entreprise américaine, qui ne permet pas néanmoins de mesurer un impact écologique réel, révèle qu’une demande adressée à l’agent conversationnel d’intelligence artificielle de l’entreprise consomme, en moyenne, 2,9 wattheures d’électricité, soit l’équivalent d’un peu plus de deux minutes de télévision.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-10T01:24:17+00:00"
-    },
-    {
-      "id": "772d67bab06f39872117280d",
-      "title": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
-      "summary": "Poussé à la démission après avoir reconnu une liaison controversée, sur fond d’affaire de contrebande de puces électroniques vers la Chine, puis réintégré, le patron de Nvidia a aussi renoncé à toute rémunération en actions jusqu’en 2028.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-10T00:18:05+00:00"
     },
     {
       "id": "94e8aa187a14b2411f392578",
@@ -913,17 +990,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-11-17T20:30:00+00:00"
-    },
-    {
-      "id": "e7809e5287f54a38f1594c18",
-      "title": "Tech Now",
-      "summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-11-14T01:00:00+00:00"
     },
     {
       "id": "9ce8f889ca2dfc9a57b9eca4",
