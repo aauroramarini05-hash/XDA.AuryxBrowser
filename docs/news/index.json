@@ -1,49 +1,478 @@
 {
-  "updatedAt": "2026-12-16T13:00:05.850590+00:00",
+  "updatedAt": "2026-12-16T21:34:49.120538+00:00",
   "items": [
     {
-      "id": "3756b3cf9f954b3c520957c6",
-      "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
-      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+      "id": "090f178892ebdacb57ce2d17",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T21:25:11+00:00"
+    },
+    {
+      "id": "bbcb3680955028f5d7d17a52",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T21:19:43+00:00"
+    },
+    {
+      "id": "5f18d71137c7a3b4ece0cd21",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-16T21:15:58+00:00"
+    },
+    {
+      "id": "5acd0b66290b41741f967f5c",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T20:46:34+00:00"
+    },
+    {
+      "id": "6d7a79d303343e8edbe76854",
+      "title": "The Ultra-Slim Baseus Blade 20,000mAh 100W Power Bank Drops to $39.49 With Delivery Before Christmas",
+      "summary": "",
+      "url": "https://www.ign.com/articles/baseus-blade-slim-power-bank-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T20:15:00+00:00"
+    },
+    {
+      "id": "4459cfa48a326b023496b40d",
+      "title": "L’application Linxo victime d’un vol de données ; 400 000 personnes « potentiellement concernées »",
+      "summary": "Linxo assure que les identifiants et mots de passe des comptes bancaires agrégés au sein de l’application n’ont pas été compromis et qu’aucune opération bancaire n’a pu être réalisée sans l’accord des utilisateurs.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/16/l-application-linxo-victime-d-un-vol-de-donnees-400-000-personnes-potentiellement-concernees_6822276_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-16T20:09:54+00:00"
+    },
+    {
+      "id": "85ddd32cbf2737a1c12054e8",
+      "title": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
+      "summary": "An ex-Bungie creative lead is returning to the Halo franchise under Activision's new studio, Methodical Games.",
+      "url": "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T19:40:50+00:00"
+    },
+    {
+      "id": "390a2eec811ce2878fad821b",
+      "title": "Obsession Is Getting Two New Special Edition 4K Steelbooks",
+      "summary": "",
+      "url": "https://www.ign.com/articles/obsession-is-getting-two-new-special-edition-4k-steelbooks",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T19:40:16+00:00"
+    },
+    {
+      "id": "b9d93de4ca40f28a21c336b0",
+      "title": "The ASUS ROG Ryzen 9 X3D Edition Radeon RX 9070 XT Gaming PC with 64GB of RAM Drops to $2,800",
+      "summary": "Best deal right now on a stacked 4K-capable gaming PC with more RAM than most of us will ever need.",
+      "url": "https://www.ign.com/articles/asus-rog-gaming-pc-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T19:35:00+00:00"
+    },
+    {
+      "id": "ead7cc0d96ae4a7768adadef",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T19:26:16+00:00"
+    },
+    {
+      "id": "6b9febc9e81687370181477e",
+      "title": "Kai Cenat Convinced Robert Downey Jr. Tested Him For Possible Miles Morales Role After Viral Avengers: Doomsday Stream",
+      "summary": "After his viral live stream with the cast of Avengers: Doomsday, Kai Cenat revealed that Robert Downey Jr. pulled him to the side for a conversation that the influencer is convinced was a ‘test’ to see if he’s up for playing Miles Morales in a future Marvel movie.",
+      "url": "https://www.ign.com/articles/kai-cenat-convinced-robert-downey-jr-tested-him-for-possible-miles-morales-role-after-viral-avengers-doomsday-stream",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T19:16:03+00:00"
+    },
+    {
+      "id": "78d2b57ae17ef3390d181b53",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-16T19:05:16+00:00"
+    },
+    {
+      "id": "bc158f9fd2a6b96322716671",
+      "title": "World of Warcraft Forever's Hardcore Mode Launches February 4",
+      "summary": "World of Warcraft Classic's Hardcore ruleset has been one of the most popular ways to play the game ever since it came out in 2023, especially among streamers. Now, World of Warcraft Forever will finally get its own Hardcore ruleset on February 4.",
+      "url": "https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T18:45:07+00:00"
+    },
+    {
+      "id": "f1a713bc2ab449468a2192f1",
+      "title": "This $22 Genuine Forged Damascus Steel Pocket Knife Would Make a Unique Christmas Gift",
+      "summary": "50% off coupon code drops it to the lowest price of the year.",
+      "url": "https://www.ign.com/articles/damascus-steel-pocket-knife-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T18:30:00+00:00"
+    },
+    {
+      "id": "284409892402f6e9e710d4ce",
+      "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+      "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
+      "url": "https://www.ign.com/articles/audible-holiday-sale-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T18:20:00+00:00"
+    },
+    {
+      "id": "6555c5154bab84515f954f91",
+      "title": "Not Sure What Game to Get For a Switch 2 Gamer? Gift a Memory Card Instead and Save 40% Off",
+      "summary": "Every avid Switch 2 gamer will need extra storage space eventually, so get it while it's on sale.",
+      "url": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T18:20:00+00:00"
+    },
+    {
+      "id": "6608ce027dc5fd91c3cf6853",
+      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+      "summary": "Catch up on the complete first season of Avatar: Seven Havens.",
+      "url": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T18:20:00+00:00"
+    },
+    {
+      "id": "3167a3e2163d03326c35dca7",
+      "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
+      "summary": "Twitch streamer English_Ben just beat GTA 6 in about 21 hours and 38 minutes, making it the current world record.",
+      "url": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T18:10:55+00:00"
+    },
+    {
+      "id": "4f25c6faa9a33152a6f3a614",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T18:10:29+00:00"
+    },
+    {
+      "id": "31fd90763b15cb7f69a9b0ff",
+      "title": "« Les Techno-prophètes », une BD qui dénonce les méfaits environnementaux de l’IA",
+      "summary": "L’ingénieur Philippe Bihouix et le dessinateur Vincent Perriot mettent en scène, dans leur nouvel album, l’extractivisme sous-jacent aux espoirs nourris par les barons de la tech de voir les services qu’ils développent régler chacun des problèmes rencontrés par l’humanité.",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/16/les-techno-prophetes-une-bd-qui-denonce-les-mefaits-environnementaux-de-l-ia_6822258_3232.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-16T18:00:28+00:00"
+    },
+    {
+      "id": "018e548c73d62f25330730a8",
+      "title": "What to Expect from GTA 6 in 2027",
+      "summary": "Grand Theft Auto 6 may have already launched on console, but there's still plenty more to come from Rockstar's latest. From \"sideways expansion\", story DLC, a PC version, and Online, here's what to expect from GTA 6 in 2027.",
+      "url": "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T18:00:00+00:00"
+    },
+    {
+      "id": "674d3a0fa61b48f86a9abb6a",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T17:46:06+00:00"
+    },
+    {
+      "id": "805d698a0ace50b5f0083b8a",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T17:45:34+00:00"
+    },
+    {
+      "id": "e613b1c986550ed8818ba8db",
+      "title": "Today’s Top Deals: 40% Off Star Wars Toys, SteelSeries Arctis GameBuds, and Diablo IV for Switch 2",
+      "summary": "Save on other Switch 2 games, GTA V for PS5, LEGO, PlayStation Gift Cards, and more",
+      "url": "https://www.ign.com/articles/best-deals-for-december-16-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T17:45:00+00:00"
+    },
+    {
+      "id": "883e2f0dd1f4d450aca3472b",
+      "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite une entrée en vigueur le 1er avril",
+      "summary": "Le texte inscrit à l’ordre du jour de l’Assemblée nationale les 18 et 19 janvier pourrait ainsi entrer en vigueur avant la fin du second quinquennat d’Emmanuel Macron.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/16/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-souhaite-une-entree-en-vigueur-le-1er-avril_6822251_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-16T17:35:55+00:00"
+    },
+    {
+      "id": "1b7b8dc4b2d74636a4759840",
+      "title": "GTA V Is $9.99 Today Only in Best Buy’s 12 Days of Gaming Sale",
+      "summary": "Best Buy's 12 Days of Gaming sale features a one-day-only deal on GTA V for $9.99, alongside discounts on Sonic Frontiers and select LEGO Minecraft sets.",
+      "url": "https://www.ign.com/articles/gta-v-is-on-sale-today-only-in-best-buys-12-days-of-gaming-sale",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T17:20:43+00:00"
+    },
+    {
+      "id": "1c1117e194eca70853791ae6",
+      "title": "Nvidia CEO Jensen Huang Reportedly Had Even More Affairs With Foreign Nationals",
+      "summary": "The last month or so has been painful for Nvidia, after its CEO Jensen Huang had to temporarily step down after admitting to a number of affairs, including one with Alice Huang, who has been accused of smuggling AI chips to China. Now, it is reported that Huang allegedly had even more affairs with foreign nationals.",
+      "url": "https://www.ign.com/articles/nvidia-ceo-jensen-huang-reportedly-had-even-more-affairs-with-foreign-nationals",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T16:56:43+00:00"
+    },
+    {
+      "id": "928e081fa428233d94c22881",
+      "title": "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028",
+      "summary": "The long-awaited creature-collecting game from Pearl Abyss finally has a release window. DokeV is coming in 2028, and to celebrate that announcement, we just got a look at fresh gameplay and some new details.",
+      "url": "https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T16:48:15+00:00"
+    },
+    {
+      "id": "347e620e22d01de805a6ad1f",
+      "title": "South Park Spoofs Skydance Merger and Confirms Season 30 for 2027 Release",
+      "summary": "South Park is ditching the \"South America\" title change and returning for a ten-episode Season 30 in 2027.",
+      "url": "https://www.ign.com/articles/south-park-spoofs-skydance-merger-and-confirms-season-30-for-2027-release",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T16:43:17+00:00"
+    },
+    {
+      "id": "abfd9565961a729aca8a545e",
+      "title": "Fortnite Gets Uncanny New Paul Atreides Skin to Celebrate Dune: Part 3",
+      "summary": "Fortnite fans are reacting to a new Paul Atreides skin released to coincide with the release of Dune: Part 3.",
+      "url": "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T16:42:15+00:00"
+    },
+    {
+      "id": "f8561ff9e7d154b6b1977b8e",
+      "title": "STMicroelectronics conclut un accord « à plusieurs milliards de dollars » pour muscler les data centers d’Amazon",
+      "summary": "Le champion franco-italien des semi-conducteurs fournira à la branche cloud du géant de l’e-commerce des composants pour améliorer l’efficacité des centres de données, essentiels à l’IA. Amazon aura aussi la possibilité d’entrer à son capital.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-16T16:24:27+00:00"
+    },
+    {
+      "id": "ae0bfe0b7aa6310873f39114",
+      "title": "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes",
+      "summary": "Avengers: Doomsday may end up breaking box office records, but it has failed to do the business with critics.",
+      "url": "https://www.ign.com/articles/avengers-doomsday-debuts-as-one-of-the-lowest-rated-mcu-films-of-all-time-with-50-on-rotten-tomatoes",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T16:11:06+00:00"
+    },
+    {
+      "id": "35d82f3c1db06e3db93d37ea",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T16:02:12+00:00"
+    },
+    {
+      "id": "bf649ae96f78b81f219d5e1a",
+      "title": "Stage Tour Review",
+      "summary": "Stage Tour is a traditional music game refreshingly free of FOMO garbage, but it too many bugs and too few iconic tracks to be the life of the party yet.",
+      "url": "https://www.ign.com/articles/stage-tour-review",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T16:00:00+00:00"
+    },
+    {
+      "id": "35e0fef2521df769fcb4c7b7",
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T15:46:04+00:00"
+    },
+    {
+      "id": "70fe44f84315e1fadb33808d",
+      "title": "Cdiscount victime d’un piratage ; les coordonnées bancaires des clients non compromises",
+      "summary": "Il n’y a pas eu d’intrusion dans le système d’information de l’entreprise, mais les noms, prénoms, dates de naissance, adresses et mots de passe ont pu être récupérés, dit-elle.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/16/cdiscount-victime-d-un-piratage-les-coordonnees-bancaires-des-clients-non-compromises_6822218_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-16T15:11:42+00:00"
+    },
+    {
+      "id": "53dedcaffb2d9d60d6fbf254",
+      "title": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+      "summary": "Le territoire de Plaine Commune regroupant huit villes de Seine-Saint-Denis a voté un moratoire sur l’installation de nouveaux centres de données. La Seine-Saint-Denis a longtemps été un eldorado pour les opérateurs de data centers.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-16T14:58:16+00:00"
+    },
+    {
+      "id": "cf91180d184a6fc9f3fdbf85",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-16T14:30:12+00:00"
+    },
+    {
+      "id": "d183c6af62086ca73aa35a22",
+      "title": "L’influenceuse Lou Suco, placée en garde à vue pour « menaces de mort » contre Rodolphe Saadé, comparaîtra en mars 2027",
+      "summary": "Auprès du « Monde », le parquet de Marseille explique que la créatrice de contenu, suivie sur Instagram par 45 000 personnes, avait partagé, le 6 décembre, un portrait du milliardaire franco-libanais accompagné d’un émoji « pistolet » et de la mention « kill the rich ».",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-16T14:23:31+00:00"
+    },
+    {
+      "id": "cdbeefe5aec89cd477dad76d",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-16T12:45:48+00:00"
+      "publishedAt": "2026-12-16T14:22:58+00:00"
     },
     {
-      "id": "534ebdafe8567f3e594b4b14",
-      "title": "What is Infinity Vision and Should You Worry About Watching Avengers: Doomsday On It?",
-      "summary": "What is Infinity Vision and should you worry about watching Avengers: Doomsday on it?",
-      "url": "https://www.ign.com/articles/what-is-infinity-vision-and-should-you-worry-about-watching-avengers-doomsday-on-it",
+      "id": "10f32b8bbdb85907a33bffd0",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T12:31:11+00:00"
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T14:21:56+00:00"
     },
     {
-      "id": "edec8aa788f31835706405d4",
-      "title": "BioWare Co-Founder Says the Canadian Government's Interest in Saving the Studio Has Died Down",
-      "summary": "Trent Oster fears that government interest in saving BioWare has \"died down,\" despite officials previously fighting to get the studio back from EA.",
-      "url": "https://www.ign.com/articles/bioware-canadian-government-interest-died-down",
+      "id": "710e53ec714e378f0a49243c",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T12:22:39+00:00"
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-16T13:31:55+00:00"
     },
     {
-      "id": "13ec688443bd59e1881e66b4",
-      "title": "Where to Buy Pokémon Cards",
-      "summary": "Trying to buy Pokémon cards without significant markup? Here is where to find Booster Bundles, ETBs, and restocks at MSRP or \"market price\" from Amazon, Target, and Walmart.",
-      "url": "https://www.ign.com/articles/where-to-buy-pokemon-cards",
+      "id": "6433511c3795d16d2bf4554b",
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T12:22:29+00:00"
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T13:27:46+00:00"
     },
     {
       "id": "2335fb93af1862950dc491cf",
@@ -68,39 +497,6 @@
       "publishedAt": "2026-12-16T11:44:47+00:00"
     },
     {
-      "id": "820ce74727c7a09551fac75e",
-      "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
-      "summary": "The song that we help write in GTA 6 has finally been released, and the credits include a nod to Jason's contributions to the very NSFW lyrics.",
-      "url": "https://www.ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T11:29:36+00:00"
-    },
-    {
-      "id": "6e5c0d4e13c906c20185dcf3",
-      "title": "Robert Downey Jr. Re-Recorded All His Avengers: Doomsday Dialogue Halfway Through Shooting the Movie After a Chance Encounter With a Latvian Hotel Worker",
-      "summary": "Robert Downey Jr. changed his Doctor Doom accent halfway through shooting Avengers: Doomsday after hearing a hotel worker from Latvia speak, he has revealed.",
-      "url": "https://www.ign.com/articles/robert-downey-jr-re-recorded-all-his-avengers-doomsday-dialogue-halfway-through-shooting-the-movie-after-a-chance-encounter-with-a-latvian-hotel-worker",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T10:57:00+00:00"
-    },
-    {
-      "id": "ef54b4df67cdd76eaeb9a017",
-      "title": "Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point",
-      "summary": "The sedate pacing at the start of GTA 6 is a perfect onramp to the Bonnie & Clyde relationship between Jason and Lucia.",
-      "url": "https://www.ign.com/articles/missing-chapter-1s-carefree-vibe-in-gta-6-thats-the-point",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T10:13:06+00:00"
-    },
-    {
       "id": "aff5b2ca201e7d30897028a8",
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
@@ -110,28 +506,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-16T10:02:36+00:00"
-    },
-    {
-      "id": "ba6fb0b865d2a6b6cea7919a",
-      "title": "Spider-Man: Brand New Day Extended Version Swings Onto Netflix in the US Just in Time for New Year",
-      "summary": "The Extended Version of Spider-Man: Brand New Day hits Netflix in the U.S. just in time for New Year.",
-      "url": "https://www.ign.com/articles/spider-man-brand-new-day-extended-version-swings-onto-netflix-in-the-us-just-in-time-for-new-year",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T09:21:52+00:00"
-    },
-    {
-      "id": "0e8c0b2a70c74240915c97bc",
-      "title": "Best New Books of December 2026: 9 Must-Read Releases From Brandon Sanderson, Neal Shusterman and More",
-      "summary": "From Tarantino to Sanderson, these are the best new books to close out the year that was 2026.",
-      "url": "https://www.ign.com/articles/best-new-books-of-december-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T09:08:23+00:00"
     },
     {
       "id": "bf4a14b9795fbd896d1a2931",
@@ -178,6 +552,17 @@
       "publishedAt": "2026-12-16T07:42:40+00:00"
     },
     {
+      "id": "726ab3e6e5e960542be6ff0c",
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T07:38:40+00:00"
+    },
+    {
       "id": "44fe0a37ecc2abb24fef21ef",
       "title": "'Deepfake' among 100 new AI terms developed for BSL users",
       "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
@@ -189,15 +574,26 @@
       "publishedAt": "2026-12-16T06:21:05+00:00"
     },
     {
-      "id": "cf91180d184a6fc9f3fdbf85",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "id": "0de7c8b5e18332dcbc88a3fa",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
-      "source": "BBC Technology",
+      "source": "BBC World",
       "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-16T05:55:59+00:00"
+      "category": "general",
+      "publishedAt": "2026-12-16T06:09:13+00:00"
+    },
+    {
+      "id": "5ad272ab78bf7b2e93b5f89a",
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T05:41:11+00:00"
     },
     {
       "id": "fe1a273da0bd624d4cc58f1b",
@@ -244,28 +640,6 @@
       "publishedAt": "2026-12-16T01:44:27+00:00"
     },
     {
-      "id": "a8a4aed4f752804405592e6d",
-      "title": "Audible's Holiday Deal Is the Best Way to Prepare For the Dungeon Crawler Carl TV Series",
-      "summary": "Get through the first half of the series for just $4.",
-      "url": "https://www.ign.com/articles/audibles-holiday-deal-is-the-best-way-to-prepare-for-the-dungeon-crawler-carl-tv-series",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T01:15:06+00:00"
-    },
-    {
-      "id": "9ab2c6a94c778fa2bb30c268",
-      "title": "Avengers: Doomsday Post-Credits Scene Limited to Infinity Vision Screenings Only",
-      "summary": "Disney has confirmed to IGN that Avengers: Doomsday’s post-credits scene is limited to Infinity Vision screenings of the film.",
-      "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T00:45:38+00:00"
-    },
-    {
       "id": "634e94d773c6f70e392767ee",
       "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
       "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
@@ -288,37 +662,15 @@
       "publishedAt": "2026-12-16T00:23:55+00:00"
     },
     {
-      "id": "f3cedb382547bfa000c1a004",
-      "title": "New York Game Awards 2027 Nominees Revealed Alongside Three New Categories",
-      "summary": "The New York Game Awards Critics Circle has officially revealed the nominees for the 16th annual New York Game Awards.",
-      "url": "https://www.ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories",
+      "id": "74fa6820fdd4daad726a1d47",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T00:18:16+00:00"
-    },
-    {
-      "id": "d5513b595c90299ef7400189",
-      "title": "Save 27% Off SCUF's Valor Pro Wireless TMR Pro-Grade Gaming Controller for PC and Xbox",
-      "summary": "There aren't many better gifts for the hardcore gamer than an endgame controller.",
-      "url": "https://www.ign.com/articles/scuf-valor-pro-gaming-controller-deal-december-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "id": "7412e61de8f94b493ceeb9b4",
-      "title": "Snap’s SPECS AR Glasses Have Landed: Here’s What You Should Know",
-      "summary": "A new form of computing is here.",
-      "url": "https://www.ign.com/articles/snaps-specs-ar-glasses-have-landed-heres-what-you-should-know",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-15T23:15:00+00:00"
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T00:07:01+00:00"
     },
     {
       "id": "b0e85a1f6c5ec75deb73dc8e",
@@ -332,94 +684,6 @@
       "publishedAt": "2026-12-15T23:08:57+00:00"
     },
     {
-      "id": "a28a94b4d7bb47947435204a",
-      "title": "MCU Fans Have Streamed More Than 1 Billion Hours of Marvel Movies in the Run Up to Avengers: Doomsday",
-      "summary": "Marvel fans have streamed over a billion hours of MCU movies ahead of Avengers: Doomsday's release.",
-      "url": "https://www.ign.com/articles/mcu-fans-have-streamed-more-than-1-billion-hours-of-marvel-movies-in-the-run-up-to-avengers-doomsday",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-15T23:07:57+00:00"
-    },
-    {
-      "id": "69e4a301473006dd3d25c9f5",
-      "title": "Avengers: Doomsday Review",
-      "summary": "Review: The bleak Avengers: Doomsday may have a compelling villain in the returning Robert Downey, Jr., but it buckles under its own weight.",
-      "url": "https://www.ign.com/articles/avengers-doomsday-review",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-15T23:00:00+00:00"
-    },
-    {
-      "id": "d9ae4cb9f779edc7961d2329",
-      "title": "Channing Tatum Says Marvel Turned Down Gambit's Black and Red Eyes Because They Were 'Not Relatable' Enough for Audiences",
-      "summary": "Channing Tatum has revealed why Gambit doesn’t have his signature black and red eyes in Avengers: Doomsday and Deadpool & Wolverine, despite doing his best to advocate for this particular aspect of the character’s appearance.",
-      "url": "https://www.ign.com/articles/channing-tatum-says-marvel-turned-down-gambits-black-and-red-eyes-because-they-were-not-relatable-enough-for-audiences",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-15T22:54:54+00:00"
-    },
-    {
-      "id": "0a06c1d0973cddb7438489cb",
-      "title": "Save Over 50% Off the SteelSeries Arctis Nova Pro PS5 Wireless Gaming Headset",
-      "summary": "Wireless freedom with ZERO downtime.",
-      "url": "https://www.ign.com/articles/steelseries-arctis-nova-pro-gaming-headset-deal-december-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-15T22:25:00+00:00"
-    },
-    {
-      "id": "d891921c3859f150b762a707",
-      "title": "HBO's Harry Potter Series Could Repeat One of the Films' Most Controversial Gimmicks",
-      "summary": "HBO's Harry Potter series isn't ruling out a multi-season adaptation of The Deathly Hallows, if the writers feel it's necessary.",
-      "url": "https://www.ign.com/articles/hbos-harry-potter-series-could-repeat-one-of-the-films-most-controversial-gimmicks",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-15T21:54:30+00:00"
-    },
-    {
-      "id": "bd9f874a2bab947dff3cdfa9",
-      "title": "WoW Forever May Have Helped Tennis Player Taylor Fritz Win a Huge Tournament",
-      "summary": "World of Warcraft has long had a reputation for being addictive and possibly ruining your potential, but it turns out that playing the game may have actually helped tennis player Taylor Fritz win a tournament.",
-      "url": "https://www.ign.com/articles/wow-forever-may-have-helped-tennis-player-taylor-fritz-win-a-huge-tournament",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-15T21:47:33+00:00"
-    },
-    {
-      "id": "e304daf61448c8c3e640dde2",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T21:32:38+00:00"
-    },
-    {
-      "id": "604906d2af8e5af749bd6759",
-      "title": "Avengers: Doomsday Liveblog - 2026's Most Anticipated Movie Review",
-      "summary": "Join us for a live countdown to the moment when IGN's Avengers: Doomsday review goes live.",
-      "url": "https://www.ign.com/articles/avengers-doomsday-liveblog-counting-down-to-2026s-most-anticipated-movie-review",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-15T21:30:51+00:00"
-    },
-    {
       "id": "b2f394f87d1e4758a947d357",
       "title": "Tech Life",
       "summary": "A music streaming platform is banning fully AI-generated content.",
@@ -429,17 +693,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-15T21:00:00+00:00"
-    },
-    {
-      "id": "f4c04f2d193c8ae21f1620eb",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T19:32:53+00:00"
     },
     {
       "id": "e33cc55ceaa0d314c64476b6",
@@ -453,17 +706,6 @@
       "publishedAt": "2026-12-15T19:05:55+00:00"
     },
     {
-      "id": "f229385b16b86aae5abecc6e",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T18:22:58+00:00"
-    },
-    {
       "id": "0a77beda8a09123ca767d214",
       "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
       "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
@@ -475,81 +717,15 @@
       "publishedAt": "2026-12-15T18:02:43+00:00"
     },
     {
-      "id": "f7ab339663fce0944b46b243",
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T17:42:03+00:00"
-    },
-    {
-      "id": "d7e25fb7150db0ae4ce10529",
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T17:32:27+00:00"
-    },
-    {
-      "id": "ddce3ed988b381f10fef1c7f",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T17:02:38+00:00"
-    },
-    {
-      "id": "cb1f701bceeef93ab8de63f5",
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T16:49:17+00:00"
-    },
-    {
-      "id": "44ce944c7f9982ec8ea94863",
-      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T16:49:01+00:00"
-    },
-    {
-      "id": "56d65d054f0a2ca3b6ebd2d3",
-      "title": "« L’anthropomorphisation des IA relève d’un choix de conception que l’on peut contester »",
+      "id": "864fdb4a2349acfd6009410b",
+      "title": "Anthropomorphisation des IA : « Plutôt que de condamner les mots que nous employons, nous devons encadrer les choix de conception »",
       "summary": "A la suite de la proposition de réglementation européenne Kids Act sur la protection des mineurs contre les chatbots, un collectif de philosophes et d’experts de l’intelligence artificielle appelle, dans une tribune au « Monde », à ne pas dédouaner les concepteurs de leur responsabilité et à encadrer l’imitation de l’humain de ces outils.",
       "url": "https://www.lemonde.fr/idees/article/2026/12/15/l-anthropomorphisation-des-ia-releve-d-un-choix-de-conception-que-l-on-peut-contester_6821857_3232.html",
       "imageUrl": null,
       "source": "Le Monde Pixels",
       "country": "fr",
       "category": "technology",
-      "publishedAt": "2026-12-15T15:00:11+00:00"
-    },
-    {
-      "id": "25f1c73ee84ab2a8f930547a",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T14:46:47+00:00"
+      "publishedAt": "2026-12-15T15:00:01+00:00"
     },
     {
       "id": "136b7bf0718a4247ada141db",
@@ -629,61 +805,6 @@
       "publishedAt": "2026-12-15T13:00:09+00:00"
     },
     {
-      "id": "05c681e3aa9be1f3fe084757",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T12:51:18+00:00"
-    },
-    {
-      "id": "61f5cbbc7e0096fb1b05b7fb",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T11:32:52+00:00"
-    },
-    {
-      "id": "27bd9f0e97bdeb76ea02c8cd",
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T11:29:12+00:00"
-    },
-    {
-      "id": "cf3a4f7d59be36729e38433d",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T11:21:45+00:00"
-    },
-    {
-      "id": "36b7ce3f1a78c5336820dfd8",
-      "title": "South Africa's poet laureate Wally Serote dies aged 82",
-      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T11:19:06+00:00"
-    },
-    {
       "id": "621709723aaad5761595fcbf",
       "title": "Publicité en ligne : Meta sanctionné en France à hauteur de 275 millions d’euros",
       "summary": "L’Autorité française de la concurrence reproche au groupe d’avoir imposé des conditions d’accès inéquitables à ses partenariats de vérification publicitaire et d’avoir refusé de manière « discriminatoire » d’y intégrer la société française Adloox.",
@@ -695,28 +816,6 @@
       "publishedAt": "2026-12-15T11:09:00+00:00"
     },
     {
-      "id": "c456ef47d7e7542aae8dab37",
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T11:08:09+00:00"
-    },
-    {
-      "id": "850f0fd46b3972fefdfa42c3",
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T11:00:17+00:00"
-    },
-    {
       "id": "ff1c8a606d0194d90cc22f7d",
       "title": "Karan Johar on ending 'Koffee', single parenting and AI",
       "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
@@ -726,83 +825,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-15T10:00:20+00:00"
-    },
-    {
-      "id": "7a05378ff65c69fc64e4542f",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T07:53:08+00:00"
-    },
-    {
-      "id": "b2ce1708cae37a3c3c48e469",
-      "title": "« Les “jouets IA” sont, pour les enfants, un parent de substitution, une figure d’attachement artificielle »",
-      "summary": "Les jouets dotés d’intelligence artificielle créent une emprise sur l’enfant et entravent le développement de sa pensée, alerte, dans une tribune au « Monde », à l’approche de Noël, un collectif de médecins et de spécialistes de l’enfance.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/15/les-jouets-ia-sont-pour-les-enfants-un-parent-de-substitution-une-figure-d-attachement-artificielle_6821790_3232.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-15T06:00:08+00:00"
-    },
-    {
-      "id": "ab7a88453d6bc61a16f1c947",
-      "title": "« 19/12 » : des appels à une nouvelle manifestation, sur le modèle du 17 octobre, se multiplient sur les boucles de messagerie",
-      "summary": "Dans les boucles de messagerie les plus mobilisées contre la vie chère et la défense des lycéens, on espère que le premier samedi des vacances conduira à une mobilisation comparable à celle du mois d’octobre. Mais ces appels font face à l’essoufflement du mouvement, et à la modération des plateformes.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/15/manifestations-du-19-decembre-en-ligne-des-appels-a-raviver-la-contestation-sur-le-modele-du-17-octobre_6821791_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-15T06:00:05+00:00"
-    },
-    {
-      "id": "4dbd2474e03a07538ac1fbc5",
-      "title": "Avec l’IA, l’inquiétude des développeurs web pour leur emploi : « J’ai l’impression d’être un ébéniste se faisant remplacer par Ikea »",
-      "summary": "En position de force sur le marché du travail après la période du Covid-19, les développeurs se heurtent désormais à la déferlante de l’intelligence artificielle dans leur quotidien professionnel. Les jeunes diplômés sont en première ligne de cette contraction.",
-      "url": "https://www.lemonde.fr/campus/article/2026/12/15/l-ia-etait-un-assistant-du-dev-aujourd-hui-le-dev-est-l-assistant-de-l-ia-l-inquietude-des-developpeurs-pour-leur-emploi_6821783_4401467.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-15T05:30:01+00:00"
-    },
-    {
-      "id": "0d89c6c87fdffa50f2b12f44",
-      "title": "Lire dans le cerveau ce que nous voyons et le retranscrire en vidéo, l’avancée fulgurante de Meta vers un modèle d’IA « universel » en neurosciences",
-      "summary": "Le laboratoire parisien du géant du numérique associé à des laboratoires académiques présente un dispositif capable d’interpréter des données cérébrales d’origines diverses. Un décodeur qui lui est associé peut retranscrire en textes et en images animées.",
-      "url": "https://www.lemonde.fr/sciences/article/2026/12/15/lire-dans-le-cerveau-ce-que-nous-voyons-et-le-retranscrire-en-video-l-avancee-fulgurante-de-meta-vers-un-modele-d-ia-universel-en-neurosciences_6821777_1650684.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-15T05:00:19+00:00"
-    },
-    {
-      "id": "2b901da0ff890f45e3ae491d",
-      "title": "Données confidentielles et relations amoureuses au travail : que dit le droit français ?",
-      "summary": "Après l’affaire Nvidia, le juriste Jean-Emmanuel Ray analyse dans sa chronique ce que risque un salarié à l’origine d’une fuite de données, notamment du fait d’une relation. Concernant la situation amoureuse ou familiale, c’est sur la question du conflit d’intérêts que la jurisprudence est le plus développée.",
-      "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/15/donnees-confidentielles-et-relations-amoureuses-au-travail-que-dit-le-droit-francais_6821774_6768900.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-15T05:00:08+00:00"
-    },
-    {
-      "id": "255a717582ad177e73dff55b",
-      "title": "Jean-Rémi King, chercheur CNRS chez Meta AI : « Notre modèle de cerveau offre une voie pour unifier les neurosciences »",
-      "summary": "Le laboratoire parisien de Meta IA, associé à des laboratoires académiques essentiellement français, vient de rendre public un modèle d’intelligence artificielle capable d’interpréter des signaux cérébraux issus de sources diverses. Jean-Rémi King, qui a coordonné ces travaux, revient sur leur genèse et leurs implications.",
-      "url": "https://www.lemonde.fr/sciences/article/2026/12/15/jean-remi-king-chercheur-cnrs-chez-meta-ai-notre-modele-de-cerveau-offre-une-voie-pour-unifier-les-neurosciences_6821769_1650684.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-15T04:30:13+00:00"
     },
     {
       "id": "66e94f3846a11ee280d33f50",
@@ -849,17 +871,6 @@
       "publishedAt": "2026-12-14T23:08:01+00:00"
     },
     {
-      "id": "52c493b740e93a1e562dc57c",
-      "title": "Cybercriminalité : vaste opération internationale contre le groupe de pirates Akira, soupçonné d’avoir extorqué plus de 355 millions d’euros",
-      "summary": "Actif depuis mars 2023, Akira a fait plus de 12 000 victimes dans le monde, dont des entreprises, des hôpitaux, des établissements scolaires et des administrations publiques.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/14/cybercriminalite-vaste-operation-internationale-contre-le-groupe-de-pirates-akira-soupconne-d-avoir-extorque-plus-de-355-millions-d-euros_6821610_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-14T17:28:49+00:00"
-    },
-    {
       "id": "6ab3b4bd5acbece7f357df1e",
       "title": "UK must build more data centres to support AI, says ex-PM Blair",
       "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
@@ -869,50 +880,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-14T15:57:56+00:00"
-    },
-    {
-      "id": "b4ce8fc9314d26870382c293",
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-14T14:56:59+00:00"
-    },
-    {
-      "id": "cf732b83a95414b23a9ce67c",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-14T12:53:07+00:00"
-    },
-    {
-      "id": "3f8a5e3737747af0e9a14602",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-14T04:45:19+00:00"
-    },
-    {
-      "id": "9a0747b625c72873a83d1470",
-      "title": "Should India's bank customers be worried about their money?",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-13T23:34:11+00:00"
     },
     {
       "id": "7ff463c769bcab83663b5b20",
