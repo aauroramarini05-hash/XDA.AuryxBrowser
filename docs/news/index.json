@@ -1,16 +1,269 @@
 {
-  "updatedAt": "2026-12-16T21:34:49.120538+00:00",
+  "updatedAt": "2026-12-17T01:59:14.216454+00:00",
   "items": [
     {
-      "id": "090f178892ebdacb57ce2d17",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "id": "cf91180d184a6fc9f3fdbf85",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-17T01:55:34+00:00"
+    },
+    {
+      "id": "5234072c7878dc5b09f05724",
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-17T01:42:43+00:00"
+    },
+    {
+      "id": "2f7e5c41c2206aee5023e569",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-17T01:28:36+00:00"
+    },
+    {
+      "id": "78d2b57ae17ef3390d181b53",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-17T01:19:32+00:00"
+    },
+    {
+      "id": "282ed04e082cfe90752cfb67",
+      "title": "Wall Street Analyst Fears Avengers: Doomsday's Reception May Damage Performance of Future MCU Projects",
+      "summary": "Avengers: Doomsday's negative critical reception has caused one analyst to express concern over how this will impact Marvel's brand going forward.",
+      "url": "https://www.ign.com/articles/wall-street-analyst-fears-avengers-doomsdays-reception-may-damage-performance-of-future-mcu-projects",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T01:04:08+00:00"
+    },
+    {
+      "id": "b3ee91b8d33f5b9914417f71",
+      "title": "Searches for ‘Doomsday Refund’ Skyrocket on Google as Early Reviews Cause Fans to Lose Faith in Latest MCU Movie",
+      "summary": "Early reviews for Avengers: Doomsday have painted the latest Marvel movie in a less-than-flattering light, to the point where fans are flocking to Google for help refunding their tickets.",
+      "url": "https://www.ign.com/articles/searches-for-doomsday-refund-skyrocket-on-google-as-early-reviews-cause-fans-to-lose-faith-in-latest-mcu-movie",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T01:01:08+00:00"
+    },
+    {
+      "id": "5acd0b66290b41741f967f5c",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-17T01:00:52+00:00"
+    },
+    {
+      "id": "939ca8a7923e5fc47a18d5bf",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-17T00:59:09+00:00"
+    },
+    {
+      "id": "5926afe0ea91fad0bbe474c9",
+      "title": "These $12 Roller Blade Style Caster Wheels Are a Big Upgrade For Your Gaming Chair",
+      "summary": "Easy and affordable drop-in solution for your Secretlab, Razerm Herman Miller, Steelcase, and more",
+      "url": "https://www.ign.com/articles/roller-blade-style-gaming-chair-caster-wheels-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T00:35:00+00:00"
+    },
+    {
+      "id": "00655c2ef5433d9ed033f461",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-17T00:30:57+00:00"
+    },
+    {
+      "id": "635a1cb7ab0ce6fc66ea9126",
+      "title": "'The EA of Movies' — Marvel Fans Aren't Happy With Avengers: Doomsday's Exclusive Infinity Vision Post-Credits Scene",
+      "summary": "Disney confirmed to IGN that the post-credits scene in Avengers: Doomsday is limited to Infinity Vision screenings only, and it’s safe to say that fans aren’t exactly happy about this news.",
+      "url": "https://www.ign.com/articles/the-ea-of-movies-marvel-fans-arent-happy-with-avengers-doomsdays-exclusive-infinity-vision-post-credits-scene",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T00:26:34+00:00"
+    },
+    {
+      "id": "b3f4969df5a325bc291addbe",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-17T00:18:13+00:00"
+    },
+    {
+      "id": "baecc05e5bcae0110863c159",
+      "title": "Channing Tatum Has One Requirement for Inde Navarrette’s Rogue",
+      "summary": "Channing Tatum revealed how he feels about Inde Navarrette getting cast as Rogue in Marvel’s upcoming X-Men reboot film, and there’s one thing he hopes she nails about the part.",
+      "url": "https://www.ign.com/articles/channing-tatum-has-one-requirement-for-inde-navarrettes-rogue",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T23:45:06+00:00"
+    },
+    {
+      "id": "2b35740ed95783d017513d31",
+      "title": "The $1,399 MSI Claw 8 EX AI+ Intel Arc G3 Extreme Is the Most Powerful Handheld Gaming PC You Can Get",
+      "summary": "Intel's new Arc G3 Extreme APU is noticeablly better at gaming than AMD's Ryzen Z2 Extreme.",
+      "url": "https://www.ign.com/articles/msi-claw-8-ex-ai-intel-arc-g3-extreme-handheld-gaming-pc-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T23:35:00+00:00"
+    },
+    {
+      "id": "775162e772837ad4b26c56bf",
+      "title": "Adam Scott Lands Voice Over Role for Droid in Star Wars: Starfighter",
+      "summary": "Beloved comedy actor Adam Scott will join Ryan Gosling in Star Wars: Starfighter.",
+      "url": "https://www.ign.com/articles/adam-scott-lands-voice-over-role-for-droid-in-star-wars-starfighter",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T23:21:22+00:00"
+    },
+    {
+      "id": "c3af4be247b891a3555a35d3",
+      "title": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
+      "summary": "World of Warcraft Forever's first raids opened last week, and now that players are further into its true endgame, Blizzard is trying to tone down the difficulty.",
+      "url": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T23:18:41+00:00"
+    },
+    {
+      "id": "ce22eb35598748e5affb33c0",
+      "title": "Get a $16 Cordless Electric Air Duster and Say Goodbye to Diposable Compressed Air Canisters",
+      "summary": "Very practical and affordable Christmas gift idea.",
+      "url": "https://www.ign.com/articles/best-cordless-electric-air-duster-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T22:45:00+00:00"
+    },
+    {
+      "id": "92725b17c4b4a643c3965097",
+      "title": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
+      "summary": "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone. But rather than rest on its laurels, developer Grinding Gear Games already has a huge list of changes it's making to the game.",
+      "url": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T22:34:19+00:00"
+    },
+    {
+      "id": "0add9cca32e5cbaf76dce4a9",
+      "title": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
+      "summary": "Halo Studios boss Pierre Hintze has exited the company following big changes for the franchise.",
+      "url": "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T22:28:07+00:00"
+    },
+    {
+      "id": "54bfd5f5abb825b805053e7e",
+      "title": "Mega Man: Dual Override Gets April 23, 2027 Release Date",
+      "summary": "Mega Man: Dual Override is launching on April 23, 2027, as revealed during a Mega Man Anniversary Special Stream from Capcom today.",
+      "url": "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T22:15:49+00:00"
+    },
+    {
+      "id": "08d75cac22abcc2aa543f2dd",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T22:15:30+00:00"
+    },
+    {
+      "id": "b6a2389b25264c5e7354ef50",
+      "title": "The Just-Discounted Apple AirPods 5 Noise Canceling Earbuds Is the Best Gift Under $100 for an iPhone User",
+      "summary": "The least expensive AirPods you can get with active noise cancelation.",
+      "url": "https://www.ign.com/articles/apple-airpods-5-noise-canceling-earbuds-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T21:55:00+00:00"
+    },
+    {
+      "id": "a9ef0b2da068c7d0c200624a",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
       "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-16T21:25:11+00:00"
+      "publishedAt": "2026-12-16T21:50:42+00:00"
+    },
+    {
+      "id": "a48ec5e15add8ec0ff4693fb",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-16T21:30:21+00:00"
     },
     {
       "id": "bbcb3680955028f5d7d17a52",
@@ -35,15 +288,15 @@
       "publishedAt": "2026-12-16T21:15:58+00:00"
     },
     {
-      "id": "5acd0b66290b41741f967f5c",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "id": "88a6bd5e5d9a0bc8f5ee6613",
+      "title": "The SteelSeries Arctis Gamebuds (Gaming Earbuds) Drops to the Lowest Price Ever",
+      "summary": "An excellent gift idea for a PS5, Xbox, or PC gamer who benefits from 360-degree spatial audio.",
+      "url": "https://www.ign.com/articles/steelseries-arctis-gamebuds-earbuds-deal-december-2026",
       "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-16T20:46:34+00:00"
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-16T20:35:00+00:00"
     },
     {
       "id": "6d7a79d303343e8edbe76854",
@@ -101,8 +354,8 @@
       "publishedAt": "2026-12-16T19:35:00+00:00"
     },
     {
-      "id": "ead7cc0d96ae4a7768adadef",
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "id": "cb7998da19add02a247f6d8b",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
       "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
@@ -123,17 +376,6 @@
       "publishedAt": "2026-12-16T19:16:03+00:00"
     },
     {
-      "id": "78d2b57ae17ef3390d181b53",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-16T19:05:16+00:00"
-    },
-    {
       "id": "bc158f9fd2a6b96322716671",
       "title": "World of Warcraft Forever's Hardcore Mode Launches February 4",
       "summary": "World of Warcraft Classic's Hardcore ruleset has been one of the most popular ways to play the game ever since it came out in 2023, especially among streamers. Now, World of Warcraft Forever will finally get its own Hardcore ruleset on February 4.",
@@ -143,61 +385,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-16T18:45:07+00:00"
-    },
-    {
-      "id": "f1a713bc2ab449468a2192f1",
-      "title": "This $22 Genuine Forged Damascus Steel Pocket Knife Would Make a Unique Christmas Gift",
-      "summary": "50% off coupon code drops it to the lowest price of the year.",
-      "url": "https://www.ign.com/articles/damascus-steel-pocket-knife-deal-december-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T18:30:00+00:00"
-    },
-    {
-      "id": "284409892402f6e9e710d4ce",
-      "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
-      "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
-      "url": "https://www.ign.com/articles/audible-holiday-sale-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T18:20:00+00:00"
-    },
-    {
-      "id": "6555c5154bab84515f954f91",
-      "title": "Not Sure What Game to Get For a Switch 2 Gamer? Gift a Memory Card Instead and Save 40% Off",
-      "summary": "Every avid Switch 2 gamer will need extra storage space eventually, so get it while it's on sale.",
-      "url": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T18:20:00+00:00"
-    },
-    {
-      "id": "6608ce027dc5fd91c3cf6853",
-      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
-      "summary": "Catch up on the complete first season of Avatar: Seven Havens.",
-      "url": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T18:20:00+00:00"
-    },
-    {
-      "id": "3167a3e2163d03326c35dca7",
-      "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
-      "summary": "Twitch streamer English_Ben just beat GTA 6 in about 21 hours and 38 minutes, making it the current world record.",
-      "url": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T18:10:55+00:00"
     },
     {
       "id": "4f25c6faa9a33152a6f3a614",
@@ -222,17 +409,6 @@
       "publishedAt": "2026-12-16T18:00:28+00:00"
     },
     {
-      "id": "018e548c73d62f25330730a8",
-      "title": "What to Expect from GTA 6 in 2027",
-      "summary": "Grand Theft Auto 6 may have already launched on console, but there's still plenty more to come from Rockstar's latest. From \"sideways expansion\", story DLC, a PC version, and Online, here's what to expect from GTA 6 in 2027.",
-      "url": "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T18:00:00+00:00"
-    },
-    {
       "id": "674d3a0fa61b48f86a9abb6a",
       "title": "Florida couple charged after pet raccoon kills baby at nursery",
       "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
@@ -255,17 +431,6 @@
       "publishedAt": "2026-12-16T17:45:34+00:00"
     },
     {
-      "id": "e613b1c986550ed8818ba8db",
-      "title": "Today’s Top Deals: 40% Off Star Wars Toys, SteelSeries Arctis GameBuds, and Diablo IV for Switch 2",
-      "summary": "Save on other Switch 2 games, GTA V for PS5, LEGO, PlayStation Gift Cards, and more",
-      "url": "https://www.ign.com/articles/best-deals-for-december-16-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T17:45:00+00:00"
-    },
-    {
       "id": "883e2f0dd1f4d450aca3472b",
       "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite une entrée en vigueur le 1er avril",
       "summary": "Le texte inscrit à l’ordre du jour de l’Assemblée nationale les 18 et 19 janvier pourrait ainsi entrer en vigueur avant la fin du second quinquennat d’Emmanuel Macron.",
@@ -275,61 +440,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-16T17:35:55+00:00"
-    },
-    {
-      "id": "1b7b8dc4b2d74636a4759840",
-      "title": "GTA V Is $9.99 Today Only in Best Buy’s 12 Days of Gaming Sale",
-      "summary": "Best Buy's 12 Days of Gaming sale features a one-day-only deal on GTA V for $9.99, alongside discounts on Sonic Frontiers and select LEGO Minecraft sets.",
-      "url": "https://www.ign.com/articles/gta-v-is-on-sale-today-only-in-best-buys-12-days-of-gaming-sale",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T17:20:43+00:00"
-    },
-    {
-      "id": "1c1117e194eca70853791ae6",
-      "title": "Nvidia CEO Jensen Huang Reportedly Had Even More Affairs With Foreign Nationals",
-      "summary": "The last month or so has been painful for Nvidia, after its CEO Jensen Huang had to temporarily step down after admitting to a number of affairs, including one with Alice Huang, who has been accused of smuggling AI chips to China. Now, it is reported that Huang allegedly had even more affairs with foreign nationals.",
-      "url": "https://www.ign.com/articles/nvidia-ceo-jensen-huang-reportedly-had-even-more-affairs-with-foreign-nationals",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T16:56:43+00:00"
-    },
-    {
-      "id": "928e081fa428233d94c22881",
-      "title": "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028",
-      "summary": "The long-awaited creature-collecting game from Pearl Abyss finally has a release window. DokeV is coming in 2028, and to celebrate that announcement, we just got a look at fresh gameplay and some new details.",
-      "url": "https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T16:48:15+00:00"
-    },
-    {
-      "id": "347e620e22d01de805a6ad1f",
-      "title": "South Park Spoofs Skydance Merger and Confirms Season 30 for 2027 Release",
-      "summary": "South Park is ditching the \"South America\" title change and returning for a ten-episode Season 30 in 2027.",
-      "url": "https://www.ign.com/articles/south-park-spoofs-skydance-merger-and-confirms-season-30-for-2027-release",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T16:43:17+00:00"
-    },
-    {
-      "id": "abfd9565961a729aca8a545e",
-      "title": "Fortnite Gets Uncanny New Paul Atreides Skin to Celebrate Dune: Part 3",
-      "summary": "Fortnite fans are reacting to a new Paul Atreides skin released to coincide with the release of Dune: Part 3.",
-      "url": "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T16:42:15+00:00"
     },
     {
       "id": "f8561ff9e7d154b6b1977b8e",
@@ -343,17 +453,6 @@
       "publishedAt": "2026-12-16T16:24:27+00:00"
     },
     {
-      "id": "ae0bfe0b7aa6310873f39114",
-      "title": "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes",
-      "summary": "Avengers: Doomsday may end up breaking box office records, but it has failed to do the business with critics.",
-      "url": "https://www.ign.com/articles/avengers-doomsday-debuts-as-one-of-the-lowest-rated-mcu-films-of-all-time-with-50-on-rotten-tomatoes",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T16:11:06+00:00"
-    },
-    {
       "id": "35d82f3c1db06e3db93d37ea",
       "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
       "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
@@ -363,17 +462,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-16T16:02:12+00:00"
-    },
-    {
-      "id": "bf649ae96f78b81f219d5e1a",
-      "title": "Stage Tour Review",
-      "summary": "Stage Tour is a traditional music game refreshingly free of FOMO garbage, but it too many bugs and too few iconic tracks to be the life of the party yet.",
-      "url": "https://www.ign.com/articles/stage-tour-review",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-16T16:00:00+00:00"
     },
     {
       "id": "35e0fef2521df769fcb4c7b7",
@@ -407,17 +495,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-16T14:58:16+00:00"
-    },
-    {
-      "id": "cf91180d184a6fc9f3fdbf85",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-16T14:30:12+00:00"
     },
     {
       "id": "d183c6af62086ca73aa35a22",
@@ -662,17 +739,6 @@
       "publishedAt": "2026-12-16T00:23:55+00:00"
     },
     {
-      "id": "74fa6820fdd4daad726a1d47",
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-16T00:07:01+00:00"
-    },
-    {
       "id": "b0e85a1f6c5ec75deb73dc8e",
       "title": "Watch: Trying out South Korea's free official AI chatbot",
       "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
@@ -827,28 +893,6 @@
       "publishedAt": "2026-12-15T10:00:20+00:00"
     },
     {
-      "id": "66e94f3846a11ee280d33f50",
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T04:14:31+00:00"
-    },
-    {
-      "id": "937094ad77b3195706caf7cf",
-      "title": "How India became the world's 'protest capital'",
-      "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-15T00:31:52+00:00"
-    },
-    {
       "id": "e8f8260cb20fcc99666e211f",
       "title": "Will the Nvidia scandal help rival chip makers?",
       "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
@@ -858,28 +902,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-15T00:03:13+00:00"
-    },
-    {
-      "id": "576a3e34f714e213b016e689",
-      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-      "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-14T23:08:01+00:00"
-    },
-    {
-      "id": "6ab3b4bd5acbece7f357df1e",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-14T15:57:56+00:00"
     },
     {
       "id": "7ff463c769bcab83663b5b20",
