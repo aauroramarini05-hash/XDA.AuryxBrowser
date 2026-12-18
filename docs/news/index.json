@@ -1,16 +1,192 @@
 {
-  "updatedAt": "2026-12-17T20:10:26.095800+00:00",
+  "updatedAt": "2026-12-18T00:03:31.686164+00:00",
   "items": [
+    {
+      "id": "dabc30e772ed7877c306b6b3",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-18T00:02:50+00:00"
+    },
+    {
+      "id": "15df67aa9beff4f462d58453",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-17T23:57:19+00:00"
+    },
+    {
+      "id": "a807b933de1511a796f650ce",
+      "title": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month",
+      "summary": "Just in time for the Winter 2027 simulcasts.",
+      "url": "https://www.ign.com/articles/crunchyroll-year-end-sale-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T23:30:00+00:00"
+    },
+    {
+      "id": "2bd2578895e910f887441668",
+      "title": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+      "summary": "Masayoshi Yokoyama, the head of Ryu Ga Gotoku studios, says he refuses to “pander” to female fans of the Yakuza games despite them making up nearly 40% of the series’ playerbase.",
+      "url": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T23:22:50+00:00"
+    },
     {
       "id": "20c843f872d39717594a9923",
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC Technology",
       "country": "uk",
       "category": "technology",
-      "publishedAt": "2026-12-17T19:29:17+00:00"
+      "publishedAt": "2026-12-17T23:22:33+00:00"
+    },
+    {
+      "id": "664589293403419e3c3eb282",
+      "title": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
+      "summary": "Paradox released Silk & Silver, yet another DLC for Crusader Kings 3 last month, and it immediately drew controversy when players found AI-authored events throughout the add-on. Paradox then doubled down, published a blog about AI, and now it turns out that using AI is mandatory for its employees.",
+      "url": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T22:46:03+00:00"
+    },
+    {
+      "id": "3ae37f459467d9b983eab8fb",
+      "title": "Attack on Titan Live-Action Movie in the Works for Warner Bros.",
+      "summary": "Attack on Titan is getting the Hollywood treatment in the acclaimed anime series’ first-ever live-action adaptation in the West.",
+      "url": "https://www.ign.com/articles/attack-on-titan-live-action-movie-in-the-works-for-warner-bros",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T22:42:45+00:00"
+    },
+    {
+      "id": "a8cb31bdaa2baebcbcb8db44",
+      "title": "Hisense 55-Inch 4K ULED TV Gets Another Discount at Amazon, Beating Its Black Friday Deal",
+      "summary": "Amazon has further discounted a 55-inch Hisense 4K ULED TV post-Black Friday, offering a 165Hz display and anti-glare screen ideal for GTA 6.",
+      "url": "https://www.ign.com/articles/hisense-55-inch-4k-uled-tv-gets-a-gta-6-ready-black-friday-discount-at-amazon",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T22:40:00+00:00"
+    },
+    {
+      "id": "22ef21ddd84b37f6ac24f51c",
+      "title": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December",
+      "summary": "Roblox's Giftsplosion event runs Dec. 17-31 with free avatar items, gift wrapping and three Unwrapping Days. Here's how the holiday event works.",
+      "url": "https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T22:16:22+00:00"
+    },
+    {
+      "id": "8e9a0e57ede19681a9f51946",
+      "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+      "summary": "Rockstar Games is officially teaming up with Sideshow for a mysterious new line of GTA 6 collectibles.",
+      "url": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T22:14:34+00:00"
+    },
+    {
+      "id": "78587c823e667d7c8ed2ccab",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-17T22:13:02+00:00"
+    },
+    {
+      "id": "6e4aa6aaae9ccba4ae3ff886",
+      "title": "Who Died in Avengers: Doomsday? Every Major Death Explained",
+      "summary": "Can we truly say with any certainty who is definitely dead in the MCU anymore? Nothing’s impossible, but some characters’ possible return seem less likely than others. Let’s recap who appeared to really perish in Avengers: Doomsday.",
+      "url": "https://www.ign.com/articles/avengers-doomsday-who-died-every-death",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T22:02:30+00:00"
+    },
+    {
+      "id": "e912352a9d9ec1350f0bca14",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-17T20:51:07+00:00"
+    },
+    {
+      "id": "6df6c32cf34338d5de17a923",
+      "title": "The Acer Nitro GeForce RTX 5070 Prebuilt Gaming PC Drops to $1,599 Shipped at Walmart",
+      "summary": "Excellent rig for 1080p and 1440p gaming, and it's capable enough to run games in 4K as well.",
+      "url": "https://www.ign.com/articles/acer-nitro-rtx-5070-prebuilt-gaming-pc-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T20:50:00+00:00"
+    },
+    {
+      "id": "e4fcd4447771a1dd98756c6f",
+      "title": "Why the Harry Potter TV Series Features Electricity While the Books and Movies Don't",
+      "summary": "The Harry Potter show puts electricity in Hogwarts. Here's the creators' 'lumos' explanation and how it fits the books' rule that magic disrupts tech.",
+      "url": "https://www.ign.com/articles/why-the-harry-potter-tv-series-features-electricity-while-the-books-and-movies-dont",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T20:48:08+00:00"
+    },
+    {
+      "id": "c0ec9de580523553b53ab92f",
+      "title": "Avengers: Doomsday - What That Perplexing Final Scene Means for Secret Wars",
+      "summary": "The final scene of Avengers: Doomsday has a lot of fans scratching their heads right now. Here's what you need to know about *that* character and how they'll change the game in Secret Wars.",
+      "url": "https://www.ign.com/articles/avengers-doomsday-final-scene-tony-stark-secret-wars",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T20:45:28+00:00"
+    },
+    {
+      "id": "53a0fd9c4d395bf4ec03ad9d",
+      "title": "Outlast Movie in the Works From NEON, JT Petty to Write Script",
+      "summary": "A live-action Outlast movie is in the works from NEON, and its script is being penned by the game's original writer.",
+      "url": "https://www.ign.com/articles/outlast-movie-in-the-works-from-neon-jt-petty-to-write-script",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-17T19:49:55+00:00"
     },
     {
       "id": "e0a764cc60428e93ba99b0c7",
@@ -134,61 +310,6 @@
       "publishedAt": "2026-12-17T17:25:00+00:00"
     },
     {
-      "id": "2bf41032c220f2ce8b954698",
-      "title": "Clutch Is an Interesting Blend of Forza Horizon, Need for Speed, and 007 | IGN Preview",
-      "summary": "Clutch, if you haven’t heard, is the first game from startup studio Maverick Games, started by former Forza Horizon game director Mike Brown. On the surface, it shares a number of similarities with the driving-game juggernaut he helped build at Microsoft: you drive a wide array of fun cars around the open roads of a fictionalized version of a beaut",
-      "url": "https://www.ign.com/articles/clutch-is-an-interesting-blend-of-forza-horizon-need-for-speed-and-007-ign-preview",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "c3c810234350f4a892c0bd79",
-      "title": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
-      "summary": "Preorders for the official GTA 6: Sports Trading Card Collection from Rockstar Games and Panini open soon, with limited boxes available at the IGN Store. Here's all the info you need to know.",
-      "url": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "de927c4126274315366d8788",
-      "title": "Metal Gear Solid: Master Collection Vol. 2 Gets 50% Discount in Best Buy's 12 Days of Gaming Sale",
-      "summary": "Metal Gear Solid: Master Collection Vol. 2 leads Best Buy's 12 Days of Gaming sale today with a 50% discount across PS5, Switch, and Switch 2. Plus, save on Marvel Tōkon: Fighting Souls, NBA 2K27, and select Fortnite LEGO sets.",
-      "url": "https://www.ign.com/articles/metal-gear-solid-master-collection-vol-2-gets-50-discount-in-best-buys-12-days-of-gaming-sale",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T16:47:50+00:00"
-    },
-    {
-      "id": "013bc536bfe4aa5b81039fdf",
-      "title": "World First Path of Exile 2 Level 100 Character Comes After 92 Hours of Grinding and Hundreds of Exalted Orbs",
-      "summary": "Path of Exile 2 hasn't even been out a week, but the race to be the \"Herald of the First Edict\" finally ended last night as ResurrectEndlessFlame, piloted by heygyus#0416, became the first level 100 character at the tail end of a 24-hour stream.",
-      "url": "https://www.ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T16:46:01+00:00"
-    },
-    {
-      "id": "cc941dbc1ab4947dbe8e1954",
-      "title": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
-      "summary": "CD Projekt Red built an entire team just to make The Witcher 4’s side activities as exciting and rewarding as the main quests. It’s all thanks to a certain cowboy.",
-      "url": "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T16:45:45+00:00"
-    },
-    {
       "id": "4f93a5777aba2b7df163abbe",
       "title": "Five countries first to receive cash from UN loss and damage climate fund",
       "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
@@ -211,17 +332,6 @@
       "publishedAt": "2026-12-17T16:20:05+00:00"
     },
     {
-      "id": "a695bdf99de1debec1da14a3",
-      "title": "Expedition 33 Fans Think the Next Clair Obscur Title Was Teased During The Game Awards",
-      "summary": "Sandfall Interactive teased one big sendoff, a final concert for music from Clair Obscur: Expedition 33 during The Game Awards. The short trailer used in-game environment assets, and ended with a shot of rose petals falling through the night sky in front of a big bright moon.",
-      "url": "https://www.ign.com/articles/clair-obscur-the-game-awards-sequel-tease",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T16:06:01+00:00"
-    },
-    {
       "id": "3fd4f19c1673271193443bc8",
       "title": "Les « sharp boys » du Kenya, ces escrocs en ligne qui étendent leur toile jusqu’aux Etats-Unis",
       "summary": "Version locale des brouteurs d’Afrique de l’Ouest ou des Yahoo Boys nigérians, les « sharp boys » kényans multiplient les arnaques en tous genres, s’aidant volontiers de l’intelligence artificielle. Une fraude massive aux « étudiants fantômes », aux Etats-Unis, a mis les autorités américaines sur leurs traces.",
@@ -231,17 +341,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-17T16:00:14+00:00"
-    },
-    {
-      "id": "8d55698624ed5e518f2cae3d",
-      "title": "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview",
-      "summary": "Thanks to its compelling retro-sci-fi aesthetic, array of strange characters, and memorable boss fights, Atomic Heart was one of the freshest, most original, and best-looking single-player first-person shooters I’d played in a long time back when it first released in 2023. Developer Mundfish has been busy since then, shipping four sizable DLC expan",
-      "url": "https://www.ign.com/articles/atomic-heart-the-cube-is-a-compelling-solo-friendly-take-on-destiny-ign-preview",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T16:00:00+00:00"
     },
     {
       "id": "dbed8ecd1ba2e68046f499dd",
@@ -277,17 +376,6 @@
       "publishedAt": "2026-12-17T15:54:00+00:00"
     },
     {
-      "id": "d21cbd8b045d644578c345ed",
-      "title": "The Newest Amazon Kindle Is on Sale for 20% Off (Today Only)",
-      "summary": "",
-      "url": "https://www.ign.com/articles/the-newest-amazon-kindle-is-on-sale-for-20-off-today-only",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T15:52:30+00:00"
-    },
-    {
       "id": "e4fbc2553fc4dcaa490fb317",
       "title": "De la condamnation de Mounim Sabhi à l’affaire Pormanove, les premiers pas du « bannissement numérique »",
       "summary": "Née en 2024, cette sanction avait notamment été prononcée contre les streameurs Safine Hamadi et Owen Cenazandotti, après la mort de Jean Pormanove. Elle vient à nouveau d’être prononcée, jeudi, contre l’influenceur derrière « la Team du château ».",
@@ -310,17 +398,6 @@
       "publishedAt": "2026-12-17T15:17:46+00:00"
     },
     {
-      "id": "184d79d34b08a3720385b289",
-      "title": "How Metro 2039’s Post-Apocalyptic Guns Are Built to Actually Work – IGN First",
-      "summary": "In a shooter that’s as focused on story as Metro 2039, you might think you’d run the risk of the actual weapons you get to play with taking a backseat. But per their pedigree for being absolutely obsessed with guns, 4A Games is poised to once again create some of the most memorable and meticulously well thought out boomsticks in the business. In my",
-      "url": "https://www.ign.com/articles/how-metro-2039s-post-apocalyptic-guns-are-built-to-actually-work-ign-first",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T15:00:00+00:00"
-    },
-    {
       "id": "5f5d98ad54ff2cc8e0ff31e6",
       "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
       "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
@@ -330,17 +407,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-17T14:55:05+00:00"
-    },
-    {
-      "id": "7fb198b0f157ae868702899f",
-      "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
-      "summary": "China bans plenty of games, but players often find workarounds to get hold of them. Meanwhile, livestreaming banned games on services like Bilibili and Douyin generally aren’t policed. For GTA 6, this changed on December 12 when an outright ban on showing the game on streaming services kicked in.",
-      "url": "https://www.ign.com/articles/china-bans-gta-6-livestreaming",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T14:46:57+00:00"
     },
     {
       "id": "5eb66b395c25b9aaf1a60b67",
@@ -374,28 +440,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-17T14:01:04+00:00"
-    },
-    {
-      "id": "aaef9b896f9a72ecd2fd4f5d",
-      "title": "The Legend of Zelda: Ocarina of Time for Switch 2 Is Down to an All-Time Low Price",
-      "summary": "",
-      "url": "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T14:00:16+00:00"
-    },
-    {
-      "id": "93ef3f5fab4aa68280b9054d",
-      "title": "Avengers: Doomsday Post-Credits Scene Explained - Trying to Make Sense of What We Just Saw",
-      "summary": "What the heck did I just witness in that Avengers: Doomsday post-credits scene!?",
-      "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-red-hulk-dinosaur-explained",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-17T14:00:00+00:00"
     },
     {
       "id": "ebd9d596c0b120707b85a629",
@@ -836,17 +880,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-16T00:23:55+00:00"
-    },
-    {
-      "id": "b0e85a1f6c5ec75deb73dc8e",
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-15T23:08:57+00:00"
     },
     {
       "id": "b2f394f87d1e4758a947d357",
