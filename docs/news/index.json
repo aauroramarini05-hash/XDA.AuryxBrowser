@@ -1,9 +1,119 @@
 {
-  "updatedAt": "2026-12-23T21:43:33.700068+00:00",
+  "updatedAt": "2026-12-24T02:04:31.878883+00:00",
   "items": [
     {
-      "id": "23b93bc99c9073d6d9a8352c",
-      "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare For the Race to World First",
+      "id": "0bc432a7f2afcc7c380d5279",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T01:46:12+00:00"
+    },
+    {
+      "id": "dad86db3423269b156ba1566",
+      "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
+      "summary": "Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development.",
+      "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-24T01:35:01+00:00"
+    },
+    {
+      "id": "7e3b7f0ffb2f8d66abfd93ae",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T00:39:29+00:00"
+    },
+    {
+      "id": "9305a07633bfb45e8f374cf1",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-23T23:54:02+00:00"
+    },
+    {
+      "id": "44b7736c5dfcbaa1fd5447a1",
+      "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+      "summary": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
+      "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-23T23:15:34+00:00"
+    },
+    {
+      "id": "7a375c452cdc41994659b885",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-23T23:00:52+00:00"
+    },
+    {
+      "id": "269ce0357c6bed8feef0ae7b",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-23T23:00:48+00:00"
+    },
+    {
+      "id": "7466099e1e468c11d733f125",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-23T22:54:43+00:00"
+    },
+    {
+      "id": "936b4a159277698e15327ce4",
+      "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
+      "summary": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
+      "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-23T22:49:53+00:00"
+    },
+    {
+      "id": "62a3df5da74c946ca379fe7a",
+      "title": "'I'm Trying to Get Into the Mind of Those Guys' — Jonathan Majors Reacts to Kang the Conqueror's Fate in Avengers: Doomsday",
+      "summary": "Jonathan Majors says he’s keen on seeing Avengers: Doomsday and is supportive of the movie, despite his dramatic exit from the MCU as Kang the Conqueror.",
+      "url": "https://www.ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-23T22:28:32+00:00"
+    },
+    {
+      "id": "51dd173e49ff22a05a0913a2",
+      "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
       "summary": "Even though Blizzard has delayed World of Warcraft Midnight's final season, the best guilds in the world are actively preparing for the Race to World First. Ahead of the season start, Team Liquid's raid leader has described how the team is using AI to prepare for the next raid.",
       "url": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
       "imageUrl": null,
@@ -46,6 +156,17 @@
       "publishedAt": "2026-12-23T20:05:00+00:00"
     },
     {
+      "id": "9dc68138b047da265eaa241e",
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-23T19:55:03+00:00"
+    },
+    {
       "id": "6d6b4ee00f5d73ae919d98c9",
       "title": "Obsession Director Curry Barker's Next Movie, Anything But Ghosts, Has a Hilarious Easter Egg in Its First Trailer",
       "summary": "If you’ve seen the trailer for Curry Barker’s next movie, Anything But Ghosts, you probably spotted The Polterguys’ business card at the very beginning, which has a QR code on it (along with a cute illustration of a cartoon ghost).",
@@ -70,13 +191,13 @@
     {
       "id": "d7e5699bf2cf18f0c07a93e6",
       "title": "Depuis la sortie de « GTA VI », le duo français Justice se place en pole position de l’électro internationale",
-      "summary": "Xavier de Rosnay et Gaspard Augé, qui ont composé « Grand Theft Auto VI : Original Score », la bande originale du très populaire jeu vidéo, se sont hissé en tête des écoutes des plateformes de musique streaming grâce au single « Flower in a Hurricane ».",
+      "summary": "Xavier de Rosnay et Gaspard Augé, qui ont composé « Grand Theft Auto VI : Original Score », la bande originale du très populaire jeu vidéo, se sont hissés en tête des écoutes des plateformes de musique streaming grâce au single « Flower in a Hurricane ».",
       "url": "https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html",
       "imageUrl": null,
       "source": "Le Monde Pixels",
       "country": "fr",
       "category": "technology",
-      "publishedAt": "2026-12-23T19:00:09+00:00"
+      "publishedAt": "2026-12-23T19:00:07+00:00"
     },
     {
       "id": "9dc694812ec61251cddaf174",
@@ -198,50 +319,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-23T18:00:00+00:00"
-    },
-    {
-      "id": "b8df2aefbfcdbc884fe0066d",
-      "title": "The 54th Annual Saturn Awards Date Revealed, IGN to Livestream the Show Worldwide",
-      "summary": "The Academy of Science Fiction, Fantasy, and Horror Films have announced that the 54th Annual Saturn Awards will take place on March 7, 2027, and that IGN will be livestreaming the event worldwide.",
-      "url": "https://www.ign.com/articles/the-54th-annual-saturn-awards-date-revealed-ign-to-livestream-the-show-worldwide",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T18:00:00+00:00"
-    },
-    {
-      "id": "f3dbbff729f3b542538940e1",
-      "title": "Avengers: Doomsday as It Currently Exists 'Is the Director's Cut,' the Russo Brothers Insist",
-      "summary": "Don't hold your breath for a Director's Cut of Avengers: Doomsday — the Russo Brothers insist it doesn't exist.",
-      "url": "https://www.ign.com/articles/avengers-doomsday-as-it-currently-exists-is-the-directors-cut-the-russo-brothers-insist",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T17:46:05+00:00"
-    },
-    {
-      "id": "32cd50bde160954f02b8ded5",
-      "title": "The New 2026 Legion 5a 15\" OLED RTX 5070 Gaming Laptop Drops to Just $1,299 at Walmart",
-      "summary": "Best deal on a Lenovo gaming laptop right now.",
-      "url": "https://www.ign.com/articles/lenovo-legion-5a-gaming-laptop-deal-december-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T17:35:00+00:00"
-    },
-    {
-      "id": "6555c5154bab84515f954f91",
-      "title": "Not Sure What Game to Get For a Switch 2 Gamer? Gift a Memory Card Instead and Save 40% Off",
-      "summary": "Every avid Switch 2 gamer will need extra storage space eventually, so get it while it's on sale.",
-      "url": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T17:30:00+00:00"
     },
     {
       "id": "59dce59a826c7beee1e6a44e",
@@ -552,17 +629,6 @@
       "publishedAt": "2026-12-22T20:13:34+00:00"
     },
     {
-      "id": "abfe1c17f17e7ccec29e4b58",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-22T20:04:03+00:00"
-    },
-    {
       "id": "6ab60b045477929857cd4252",
       "title": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
       "summary": "La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi, avoir subi une intrusion. Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données ».",
@@ -607,17 +673,6 @@
       "publishedAt": "2026-12-22T17:21:29+00:00"
     },
     {
-      "id": "a2abaaa39c0f9f3425aafd35",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-22T16:41:08+00:00"
-    },
-    {
       "id": "e9dd282cc38135cb37e071ef",
       "title": "Dans les data centers d’OVHcloud, la grève pour les salaires et de meilleures conditions de travail se prolonge",
       "summary": "Dénonçant le manque de reconnaissance de la pénibilité de leurs conditions de travail, notamment pendant l’été caniculaire de 2026, les salariés d’OVHcloud ont entamé leur 13ᵉ jour de grève, mardi, alors qu’un protocole de fin de conflit est en discussion avec la direction.",
@@ -649,17 +704,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-22T13:21:58+00:00"
-    },
-    {
-      "id": "11838e2edc20fe61c2f1b059",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-22T12:25:25+00:00"
     },
     {
       "id": "fc91e4738a629ff75920d40a",
@@ -717,17 +761,6 @@
       "publishedAt": "2026-12-22T08:00:04+00:00"
     },
     {
-      "id": "0a39f972c4085ab8a3d72140",
-      "title": "India bans foreigners from joining anti-government protests",
-      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-22T07:46:08+00:00"
-    },
-    {
       "id": "3ec818336b0280c1c55ccb82",
       "title": "Inside the fight to stop Ebola spreading in DR Congo",
       "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
@@ -750,17 +783,6 @@
       "publishedAt": "2026-12-22T07:00:08+00:00"
     },
     {
-      "id": "da5a8513e922f766fdafe898",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-22T06:00:17+00:00"
-    },
-    {
       "id": "0998805e8555dba0f2f75bc7",
       "title": "SkinnyTok : derrière la panique autour du hashtag, « un effet de loupe médiatique » et politique",
       "summary": "Le gouvernement et la presse s’étaient émus de la diffusion de contenus faisant l’apologie de l’anorexie sous ce mot-clé. Seule une poignée de vidéos, n’ayant quasiment aucune audience, avaient en réalité été diffusées en France, d’après un rapport de l’Arcom obtenu par « Le Monde ».",
@@ -781,17 +803,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-22T02:55:57+00:00"
-    },
-    {
-      "id": "20e791ac0d6c2213d9214842",
-      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-      "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
-      "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-22T00:34:03+00:00"
     },
     {
       "id": "788f9a971d953d41bf1b93f8",
@@ -880,17 +891,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-18T18:08:57+00:00"
-    },
-    {
-      "id": "e6b4d9b9f7893dc1e98daa1c",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-18T16:25:48+00:00"
     },
     {
       "id": "b2f394f87d1e4758a947d357",
