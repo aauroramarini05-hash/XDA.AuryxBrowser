@@ -1,6 +1,193 @@
 {
-  "updatedAt": "2026-12-24T16:56:00.767809+00:00",
+  "updatedAt": "2026-12-24T21:45:44.816974+00:00",
   "items": [
+    {
+      "id": "9c9cb533319eae6c967b426d",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T21:22:33+00:00"
+    },
+    {
+      "id": "62e67aab9b2f524ab225566d",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T20:56:02+00:00"
+    },
+    {
+      "id": "8366c4f4c27809bf91736259",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T20:54:43+00:00"
+    },
+    {
+      "id": "0ad60991dd5c5a61942a36b0",
+      "title": "Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects",
+      "summary": "Sugar, Dark Matter, Man on Fire, Citadel, and more TV shows are reportedly dead after some of the biggest streaming services quietly canceled an extensive list of series today.",
+      "url": "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-24T20:47:39+00:00"
+    },
+    {
+      "id": "3d15783378c5ad16876f61d5",
+      "title": "Why talk of US military action against Cuba is growing",
+      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T19:30:36+00:00"
+    },
+    {
+      "id": "20305b37b86f6d784b2d06af",
+      "title": "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »",
+      "summary": "La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles professionnels des agents administratifs du ministère de l’intérieur.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-24T18:58:46+00:00"
+    },
+    {
+      "id": "8d42e6bda54a99e02e8d7384",
+      "title": "Save 20% on Select eGift Cards for the Perfect Last-Minute Gift",
+      "summary": "Wrap up your holiday shopping with gift card deals from DoorDash, Starbucks, Fandango, Nintendo, and more.",
+      "url": "https://www.ign.com/articles/egift-card-deals-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-24T18:40:00+00:00"
+    },
+    {
+      "id": "8579f272656560fdf1df631c",
+      "title": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
+      "summary": "You can still marry whoever you want in Fable, but if they divorce you, they're taking half your money.",
+      "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-24T18:26:12+00:00"
+    },
+    {
+      "id": "6608ce027dc5fd91c3cf6853",
+      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+      "summary": "Catch up on the complete first season of Avatar: Seven Havens.",
+      "url": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-24T18:15:00+00:00"
+    },
+    {
+      "id": "a807b933de1511a796f650ce",
+      "title": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month",
+      "summary": "Just in time for the Winter 2027 simulcasts.",
+      "url": "https://www.ign.com/articles/crunchyroll-year-end-sale-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-24T18:15:00+00:00"
+    },
+    {
+      "id": "f835cba4761b896b80aa6cff",
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T18:08:52+00:00"
+    },
+    {
+      "id": "ac6cecdf81e7de78d6bb0523",
+      "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
+      "summary": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-24T18:00:09+00:00"
+    },
+    {
+      "id": "32cd50bde160954f02b8ded5",
+      "title": "The New 2026 Legion 5a 15\" OLED RTX 5070 Gaming Laptop Drops to Just $1,299 at Walmart",
+      "summary": "Best deal on a Lenovo gaming laptop right now.",
+      "url": "https://www.ign.com/articles/lenovo-legion-5a-gaming-laptop-deal-december-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-24T17:55:00+00:00"
+    },
+    {
+      "id": "284409892402f6e9e710d4ce",
+      "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+      "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase.",
+      "url": "https://www.ign.com/articles/audible-holiday-sale-2026",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-24T17:50:00+00:00"
+    },
+    {
+      "id": "c209c9b44f3376a76a13cdb9",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T17:33:06+00:00"
+    },
+    {
+      "id": "448514d15546675c4368b73a",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T17:14:35+00:00"
+    },
+    {
+      "id": "ea33d9a646d421e31d4de367",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T16:58:08+00:00"
+    },
     {
       "id": "fef5d9c248a462c82b7576fc",
       "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -33,17 +220,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-24T16:00:00+00:00"
-    },
-    {
-      "id": "3d15783378c5ad16876f61d5",
-      "title": "Why talk of US military action against Cuba is growing",
-      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T15:55:15+00:00"
     },
     {
       "id": "94cf388e514ec3de4759e3d0",
@@ -121,28 +297,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-24T13:46:31+00:00"
-    },
-    {
-      "id": "fdc7458277e1393172d5d201",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T13:27:00+00:00"
-    },
-    {
-      "id": "abc3bd468115e8649b67c3b9",
-      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-      "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T13:22:27+00:00"
     },
     {
       "id": "d7b213a41facd1a4c3954c63",
@@ -332,17 +486,6 @@
       "publishedAt": "2026-12-24T03:20:17+00:00"
     },
     {
-      "id": "095a93a892b824d80d29f533",
-      "title": "Watch: Santa's many faces and festivities around the world",
-      "summary": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T02:57:57+00:00"
-    },
-    {
       "id": "dad86db3423269b156ba1566",
       "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
       "summary": "Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development.",
@@ -442,17 +585,6 @@
       "publishedAt": "2026-12-23T20:40:43+00:00"
     },
     {
-      "id": "8d7b4214311db8b3abc00831",
-      "title": "The Bose Smart Ultra Soundbar Just Hit a New All-Time Low on Amazon",
-      "summary": "Upgrade your home theater setup with savings that beat Black Friday.",
-      "url": "https://www.ign.com/articles/bose-smart-ultra-soundbar-amazon-deal-december-2026",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T20:05:00+00:00"
-    },
-    {
       "id": "f7219d286d8fc327cb3b8c37",
       "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
       "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
@@ -462,28 +594,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-23T19:55:03+00:00"
-    },
-    {
-      "id": "6d6b4ee00f5d73ae919d98c9",
-      "title": "Obsession Director Curry Barker's Next Movie, Anything But Ghosts, Has a Hilarious Easter Egg in Its First Trailer",
-      "summary": "If you’ve seen the trailer for Curry Barker’s next movie, Anything But Ghosts, you probably spotted The Polterguys’ business card at the very beginning, which has a QR code on it (along with a cute illustration of a cartoon ghost).",
-      "url": "https://www.ign.com/articles/obsession-director-curry-barkers-next-movie-anything-but-ghosts-has-a-hilarious-easter-egg-in-its-first-trailer",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T19:45:49+00:00"
-    },
-    {
-      "id": "e469dbdc615bb4fd1af4e33d",
-      "title": "OpenAI Counters 'Speculation' That Sam Altman Is Spending Millions Upgrading His Compound to Prepare for an AI Doomsday",
-      "summary": "Sam Altman, who famously joked about AI ending the world, is spending millions of dollars to build a bunker at his Napa Valley property.",
-      "url": "https://www.ign.com/articles/sam-altman-is-spending-millions-on-doomsday-bunker-but-insists-its-not-to-prepare-for-ai-apocalypse",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T19:02:52+00:00"
     },
     {
       "id": "d7e5699bf2cf18f0c07a93e6",
@@ -497,72 +607,6 @@
       "publishedAt": "2026-12-23T19:00:07+00:00"
     },
     {
-      "id": "9dc694812ec61251cddaf174",
-      "title": "Silver Palace Quick Review",
-      "summary": "Though the detective work is light, Silver Palace's lovely Victorian-inspired open world elevates familiar action RPG and gacha mechanics.",
-      "url": "https://www.ign.com/articles/silver-palace-quick-review",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T19:00:00+00:00"
-    },
-    {
-      "id": "986117e6dae92a44cdaccade",
-      "title": "Avengers: Secret Wars Directors Are Confident It Will Release Next December",
-      "summary": "The directors of Avengers: Secret Wars have expressed confidence that the film will hit theaters in December, despite concerns about a possible delay.",
-      "url": "https://www.ign.com/articles/avengers-secret-wars-directors-are-confident-it-will-release-next-december",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T18:35:28+00:00"
-    },
-    {
-      "id": "615f2428dc53acc16eaa5efc",
-      "title": "After Critical Mauling, Doomsday Director Says 'People Forget Sometimes' That Avengers Movies Are for Kids",
-      "summary": "The Russo brothers have said \"people forget sometimes\" that Avengers: Doomsday and indeed all the Avengers movies are kids' films designed to appeal to 10-year-olds, amid negative reviews from critics.",
-      "url": "https://www.ign.com/articles/russo-brothers-avengers-doomsday-made-for-children",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T18:29:56+00:00"
-    },
-    {
-      "id": "2c74f775c761f47dab64ea72",
-      "title": "Jurassic Park: Survival Update: Saber CEO on Why It's Taken So Long and Why It 'Has to Blow People Away'",
-      "summary": "Jurassic Park: Survival was announced three years ago at The Game Awards, and we've hardly had any updates since (save for an internal Q&A released six months later in June 2024). There have been no in-game screenshots, no gameplay trailers, and no one outside of developer and publisher Saber Interactive has seen the game running. But now, Saber CE",
-      "url": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T18:17:30+00:00"
-    },
-    {
-      "id": "59dce59a826c7beee1e6a44e",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-23T16:56:28+00:00"
-    },
-    {
-      "id": "93afc2470a6e45eb77f99102",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-23T16:54:36+00:00"
-    },
-    {
       "id": "c64c325d0b7bf8f0abef0857",
       "title": "Piratage de la Commission de la carte de presse : un homme de 19 ans interpellé à Tours",
       "summary": "L’individu est soupçonné d’être à l’origine de la fuite de données dont a été victime, lundi, l’instance qui délivre chaque année leur carte aux journalistes professionnels.",
@@ -572,28 +616,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-23T16:21:10+00:00"
-    },
-    {
-      "id": "e907c26feffa1b4de382852a",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-23T16:02:19+00:00"
-    },
-    {
-      "id": "e1206e8dce7c88a90b034589",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-23T15:26:37+00:00"
     },
     {
       "id": "b337c6d96b7b9efd5658dace",
@@ -618,28 +640,6 @@
       "publishedAt": "2026-12-23T12:30:11+00:00"
     },
     {
-      "id": "66da6e9c289cd3318a8d4fbd",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-23T11:09:01+00:00"
-    },
-    {
-      "id": "90e2c4058506dec7625a3325",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-23T10:54:54+00:00"
-    },
-    {
       "id": "4db93f84340d88328b797999",
       "title": "Why new US chip controls will be all but impossible to enforce",
       "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
@@ -649,28 +649,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-23T09:57:01+00:00"
-    },
-    {
-      "id": "07166d1f409b7e6d9abbc669",
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-23T08:04:26+00:00"
-    },
-    {
-      "id": "53ee0896ca34e1e976add57d",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-23T08:03:46+00:00"
     },
     {
       "id": "a96f954bbd35772faea45e4f",
@@ -704,17 +682,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-23T05:00:06+00:00"
-    },
-    {
-      "id": "3c9d306e6f5f4221e20f3d9d",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-23T01:18:57+00:00"
     },
     {
       "id": "25c804b75466dd161eea88df",
@@ -783,17 +750,6 @@
       "publishedAt": "2026-12-22T18:12:43+00:00"
     },
     {
-      "id": "d559387c4bc7da9c3d092be1",
-      "title": "Après l’affaire Nvidia, les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
-      "summary": "Le Congrès américain a adopté, lundi, un texte visant à renforcer les restrictions d’exportations des puces d’entreprises américaines mais aussi des équipements nécessaires à leur fabrication. Pékin menace de lancer des représailles.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-22T17:38:50+00:00"
-    },
-    {
       "id": "2ca0fd3afdb691b090343106",
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
       "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
@@ -803,17 +759,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-22T17:21:29+00:00"
-    },
-    {
-      "id": "e9dd282cc38135cb37e071ef",
-      "title": "Dans les data centers d’OVHcloud, la grève pour les salaires et de meilleures conditions de travail se prolonge",
-      "summary": "Dénonçant le manque de reconnaissance de la pénibilité de leurs conditions de travail, notamment pendant l’été caniculaire de 2026, les salariés d’OVHcloud ont entamé leur 13ᵉ jour de grève, mardi, alors qu’un protocole de fin de conflit est en discussion avec la direction.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/22/dans-les-data-centers-d-ovhcloud-la-greve-pour-les-salaires-s-etend-a-la-contestation-des-conditions-de-travail-degradees_6824522_3234.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-22T15:25:15+00:00"
     },
     {
       "id": "fc91e4738a629ff75920d40a",
