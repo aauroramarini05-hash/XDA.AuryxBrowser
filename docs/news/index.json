@@ -1,16 +1,60 @@
 {
-  "updatedAt": "2026-12-24T21:45:44.816974+00:00",
+  "updatedAt": "2026-12-25T01:59:43.696836+00:00",
   "items": [
     {
-      "id": "9c9cb533319eae6c967b426d",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "id": "803cc4ef7cb7f537897e9d41",
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
       "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-24T21:22:33+00:00"
+      "publishedAt": "2026-12-25T01:21:15+00:00"
+    },
+    {
+      "id": "70dc29bd6b8b2d32a298d27d",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T23:45:25+00:00"
+    },
+    {
+      "id": "acfd2fa520be1f825bdda9ce",
+      "title": "The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery",
+      "summary": "Directors the Russo Brothers have fueled speculation online after Avengers: Doomsday left the fate of a few much-loved MCU characters up in the air.",
+      "url": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-24T23:06:36+00:00"
+    },
+    {
+      "id": "5b020081cc8286b789e8ca03",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T22:55:49+00:00"
+    },
+    {
+      "id": "8787e012f9bfe10508c069f0",
+      "title": "Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom's Failed Experiment",
+      "summary": "Avengers: Doomsday directors Joe and Anthony Russo said they have an off-screen explanation for what Doctor Doom's failed experiment was, but fans wish they had just included it in the movie.",
+      "url": "https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-24T21:56:58+00:00"
     },
     {
       "id": "62e67aab9b2f524ab225566d",
@@ -46,6 +90,17 @@
       "publishedAt": "2026-12-24T20:47:39+00:00"
     },
     {
+      "id": "39134a46b99be4fcba5539d1",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T19:53:56+00:00"
+    },
+    {
       "id": "3d15783378c5ad16876f61d5",
       "title": "Why talk of US military action against Cuba is growing",
       "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
@@ -55,6 +110,17 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-24T19:30:36+00:00"
+    },
+    {
+      "id": "26b813af36d1ab7fd26dd740",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T19:16:27+00:00"
     },
     {
       "id": "20305b37b86f6d784b2d06af",
@@ -110,17 +176,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-24T18:15:00+00:00"
-    },
-    {
-      "id": "f835cba4761b896b80aa6cff",
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-      "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T18:08:52+00:00"
     },
     {
       "id": "ac6cecdf81e7de78d6bb0523",
@@ -354,17 +409,6 @@
       "publishedAt": "2026-12-24T12:35:23+00:00"
     },
     {
-      "id": "5d95a413b720afe35ce6e712",
-      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T12:22:55+00:00"
-    },
-    {
       "id": "75526cdff6b195b6c3477a6d",
       "title": "OpenAI Investor Amazon Ditched Sam Altman Biopic Artificial After CEO Watched It, Report Claims",
       "summary": "A new report says that Amazon ditched Sam Altman biopic Artificial after its CEO watched the movie.",
@@ -374,17 +418,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-24T11:45:38+00:00"
-    },
-    {
-      "id": "70dc29bd6b8b2d32a298d27d",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T11:29:05+00:00"
     },
     {
       "id": "d098899821d845a3f8b113a2",
@@ -561,28 +594,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-23T20:56:22+00:00"
-    },
-    {
-      "id": "794923d3b3ccd752c7b6b116",
-      "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
-      "summary": "Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new character in Canine as opposed to sticking with a tried-and-true fan-favorite like Chris or Leon.",
-      "url": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T20:45:25+00:00"
-    },
-    {
-      "id": "2caf1bbe02488deb906eaf37",
-      "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
-      "summary": "Lucia actress Manni L. Perez has reprised her GTA 6 role in a newly released music video of Travis Scott's \"Burn This S**t Down.\"",
-      "url": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T20:40:43+00:00"
     },
     {
       "id": "f7219d286d8fc327cb3b8c37",
