@@ -1,27 +1,104 @@
 {
-  "updatedAt": "2026-12-25T08:44:40.135210+00:00",
+  "updatedAt": "2026-12-25T16:08:01.174148+00:00",
   "items": [
     {
-      "id": "875b6a25ec0569408e96d68c",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "id": "6f21811bbef2d8705b9a4dea",
+      "title": "HBO's Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon",
+      "summary": "Daniel Rigby, who plays Vernon Dursley in HBO's Harry Potter series, told IGN he begged to do his own stair fall. The show premieres December 25.",
+      "url": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-25T15:00:00+00:00"
+    },
+    {
+      "id": "0c2409069f44bdc66b2c6df1",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-25T14:55:53+00:00"
+    },
+    {
+      "id": "0b9d00d99650a9c0083f9ed5",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-25T14:01:20+00:00"
+    },
+    {
+      "id": "0209d8e9e39f17e8357f976a",
+      "title": "Harry Potter HBO Premiere Adds a Non-Canon Scene, Director Explains Why",
+      "summary": "Harry Potter HBO director Mark Mylod explains why the premiere shows Harry searching phone books for the Potters, and what it says about the series.",
+      "url": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-25T14:00:00+00:00"
+    },
+    {
+      "id": "73f130640d69d30012fba6d2",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-25T13:26:26+00:00"
+    },
+    {
+      "id": "8fe62e78ca19a835dc58efdb",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-25T05:56:40+00:00"
+      "publishedAt": "2026-12-25T13:03:48+00:00"
     },
     {
-      "id": "9c9cb533319eae6c967b426d",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "id": "cf2aeaa3da4019cbc4f3b69d",
+      "title": "« C’est aussi émouvant que les mains de la grotte de Lascaux » : les vieilles photos de famille, une gageure à conserver et à transmettre",
+      "summary": "Les amoureux des clichés de leurs aïeux y trouvent des preuves d’amour qui ont traversé le temps et un témoignage de leurs racines. Préserver ces photos représente un défi, celui de les léguer à son tour à ses descendants.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/25/c-est-aussi-emouvant-que-les-mains-de-la-grotte-de-lascaux-les-vieilles-photos-de-famille-une-gageure-a-conserver-et-a-transmettre_6825249_4408996.html",
       "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-25T01:21:15+00:00"
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-25T10:00:03+00:00"
+    },
+    {
+      "id": "f9e5cd1de37ec33984824cfd",
+      "title": "Harry Potter and the Philosopher’s Stone Episodes 1 & 2 Recap and Review",
+      "summary": "HBO's Harry Potter and the Philosopher's Stone pairs book-faithful reverence with bold new scenes. Here's our review of the first two episodes, now on HBO Max.",
+      "url": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-25T09:01:00+00:00"
+    },
+    {
+      "id": "6da7a8398853a0b32dfb74a7",
+      "title": "« GTA » dans « Le Monde », des premiers scandales au phénomène mondial de la pop culture",
+      "summary": "Sorti le 19 novembre, le sixième opus du jeu vidéo, au lancement record, a été salué par la presse. C’est le 14 janvier 1998 que « Grand Theft Auto », son nom complet, est apparu pour la première fois dans le quotidien, au sein de la rubrique Société, alors que des policiers français réclamaient son interdiction.",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/gta-dans-le-monde-des-premiers-scandales-au-phenomene-mondial-de-la-pop-culture_6825243_4500055.html",
+      "imageUrl": null,
+      "source": "Le Monde Pixels",
+      "country": "fr",
+      "category": "technology",
+      "publishedAt": "2026-12-25T09:00:15+00:00"
     },
     {
       "id": "069200192e03da6a85c10ab7",
@@ -35,6 +112,17 @@
       "publishedAt": "2026-12-25T00:22:28+00:00"
     },
     {
+      "id": "f9fe2563e8b905ac394eb54c",
+      "title": "The Nairobi roundabout home to 50 churches",
+      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-25T00:09:13+00:00"
+    },
+    {
       "id": "70dc29bd6b8b2d32a298d27d",
       "title": "Australian mainland set for first white Christmas in 20 years",
       "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
@@ -44,6 +132,17 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-24T23:45:25+00:00"
+    },
+    {
+      "id": "350ba59b557809593dfdcf19",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-24T23:14:26+00:00"
     },
     {
       "id": "acfd2fa520be1f825bdda9ce",
@@ -202,7 +301,7 @@
     {
       "id": "ac6cecdf81e7de78d6bb0523",
       "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
-      "summary": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
+      "summary": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie qui auront marqué l’année 2026.",
       "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
       "imageUrl": null,
       "source": "Le Monde Pixels",
@@ -365,17 +464,6 @@
       "publishedAt": "2026-12-24T13:46:31+00:00"
     },
     {
-      "id": "d7b213a41facd1a4c3954c63",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T13:07:54+00:00"
-    },
-    {
       "id": "7d0171bdb8123e45858317f1",
       "title": "Avengers: Doomsday, Dune: Part 3, and Why We Keep Falling for Tyrants",
       "summary": "Avengers: Doomsday, Dune: Part 3, and why we keep falling for tyrants: With characters that represent the best and worst of us, what are audiences looking for and what do they see?",
@@ -396,17 +484,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-24T12:52:12+00:00"
-    },
-    {
-      "id": "269ce0357c6bed8feef0ae7b",
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T12:46:02+00:00"
     },
     {
       "id": "a8106340ab96a6b7a46b5127",
@@ -552,17 +629,6 @@
       "publishedAt": "2026-12-23T23:15:34+00:00"
     },
     {
-      "id": "7a375c452cdc41994659b885",
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-23T23:00:52+00:00"
-    },
-    {
       "id": "7466099e1e468c11d733f125",
       "title": "The doctor taking on India's healthcare giants to save children",
       "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
@@ -572,39 +638,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-23T22:54:43+00:00"
-    },
-    {
-      "id": "936b4a159277698e15327ce4",
-      "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
-      "summary": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
-      "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T22:49:53+00:00"
-    },
-    {
-      "id": "62a3df5da74c946ca379fe7a",
-      "title": "'I'm Trying to Get Into the Mind of Those Guys' — Jonathan Majors Reacts to Kang the Conqueror's Fate in Avengers: Doomsday",
-      "summary": "Jonathan Majors says he’s keen on seeing Avengers: Doomsday and is supportive of the movie, despite his dramatic exit from the MCU as Kang the Conqueror.",
-      "url": "https://www.ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T22:28:32+00:00"
-    },
-    {
-      "id": "51dd173e49ff22a05a0913a2",
-      "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
-      "summary": "Even though Blizzard has delayed World of Warcraft Midnight's final season, the best guilds in the world are actively preparing for the Race to World First. Ahead of the season start, Team Liquid's raid leader has described how the team is using AI to prepare for the next raid.",
-      "url": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T20:56:22+00:00"
     },
     {
       "id": "f7219d286d8fc327cb3b8c37",
@@ -750,28 +783,6 @@
       "publishedAt": "2026-12-22T22:30:00+00:00"
     },
     {
-      "id": "6ab60b045477929857cd4252",
-      "title": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
-      "summary": "La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi, avoir subi une intrusion. Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données ».",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-22T19:39:22+00:00"
-    },
-    {
-      "id": "3274b1a88e5b2f63b095ddcf",
-      "title": "Cyberattaques dans les médias français : « Le JDD », « Charlie Hebdo » et « L’Humanité » parmi les nombreux titres touchés",
-      "summary": "Depuis vendredi, de nombreux sites de presse connaissent des perturbations à la suite d’actions malveillantes. La plupart sont liées à une attaque menée contre un même prestataire, mais d’autres intrusions, concernant notamment le « Journal du dimanche » et « Les Jours », semblent avoir des causes différentes.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/22/cyberattaques-dans-les-medias-francais-le-jdd-charlie-hebdo-et-l-humanite-parmi-les-nombreux-titres-touches_6824555_4408996.html",
-      "imageUrl": null,
-      "source": "Le Monde Pixels",
-      "country": "fr",
-      "category": "technology",
-      "publishedAt": "2026-12-22T18:12:43+00:00"
-    },
-    {
       "id": "2ca0fd3afdb691b090343106",
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
       "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
@@ -847,17 +858,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-20T00:40:33+00:00"
-    },
-    {
-      "id": "9f201fba6cf2533c98c58218",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-19T23:05:29+00:00"
     },
     {
       "id": "dcd6fba38803ea883b76615a",
