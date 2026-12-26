@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-25T21:45:52.854087+00:00",
+  "updatedAt": "2026-12-26T01:55:58.411429+00:00",
   "items": [
+    {
+      "id": "f61f6032f5505c00fc8c87f1",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-26T01:15:47+00:00"
+    },
+    {
+      "id": "3e13c7fd51ae42013da85c2f",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC Technology",
+      "country": "uk",
+      "category": "technology",
+      "publishedAt": "2026-12-26T00:15:05+00:00"
+    },
     {
       "id": "857c62360df39e5225fbc255",
       "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -11,17 +33,6 @@
       "country": "uk",
       "category": "general",
       "publishedAt": "2026-12-25T21:15:05+00:00"
-    },
-    {
-      "id": "6028c505ee97720351a5dbdc",
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-25T21:14:34+00:00"
     },
     {
       "id": "d352937a9ed5728f9ffc95d5",
@@ -814,17 +825,6 @@
       "country": "uk",
       "category": "technology",
       "publishedAt": "2026-12-21T15:54:41+00:00"
-    },
-    {
-      "id": "25342b1a312889294e1abd33",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC Technology",
-      "country": "uk",
-      "category": "technology",
-      "publishedAt": "2026-12-20T00:40:33+00:00"
     },
     {
       "id": "dcd6fba38803ea883b76615a",
