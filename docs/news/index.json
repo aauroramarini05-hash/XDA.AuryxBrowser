@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-26T14:45:33.961182+00:00",
+  "updatedAt": "2026-12-26T19:13:40.435848+00:00",
   "items": [
+    {
+      "id": "acaa80b217670e1d17e3bbb6",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-26T19:03:59+00:00"
+    },
+    {
+      "id": "44ba846245a72c55cfe81ded",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-26T18:27:47+00:00"
+    },
+    {
+      "id": "2ac5d5edc26e8a51caa283d1",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-26T18:18:43+00:00"
+    },
+    {
+      "id": "0c2409069f44bdc66b2c6df1",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-26T17:10:46+00:00"
+    },
+    {
+      "id": "e7aff6bbd47b701dc9e8f570",
+      "title": "What to Expect From Nintendo in 2027",
+      "summary": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
+      "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-26T17:00:00+00:00"
+    },
     {
       "id": "6fe2d981447f4e5ade5e5a3b",
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -10,12 +65,56 @@
       "source": "BBC World",
       "country": "uk",
       "category": "general",
-      "publishedAt": "2026-12-26T13:50:26+00:00"
+      "publishedAt": "2026-12-26T16:48:08+00:00"
     },
     {
-      "id": "120c8172f1640a2fb29cab70",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "id": "005cd3cd9c4eb6841813c820",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-26T16:14:23+00:00"
+    },
+    {
+      "id": "d83d13521cabe37b01916e3f",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-26T15:19:58+00:00"
+    },
+    {
+      "id": "8484eeed88cdfd9e316896c6",
+      "title": "US storm continues to disrupt holiday travel",
+      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "source": "BBC World",
+      "country": "uk",
+      "category": "general",
+      "publishedAt": "2026-12-26T15:12:08+00:00"
+    },
+    {
+      "id": "44b038e61a910e5ed212dfe1",
+      "title": "The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods?",
+      "summary": "The new Jason movie can’t use Crystal Lake, but can it still deliver the Friday the 13th goods in 2027?",
+      "url": "https://www.ign.com/articles/the-new-jason-movie-cant-use-crystal-lake-but-can-it-still-deliver-the-friday-the-13th-goods",
+      "imageUrl": null,
+      "source": "IGN All",
+      "country": "us",
+      "category": "gaming",
+      "publishedAt": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "id": "f21c86dc94a17ad1957d53e8",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "source": "BBC World",
@@ -44,17 +143,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-26T09:00:10+00:00"
-    },
-    {
-      "id": "d83d13521cabe37b01916e3f",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-26T08:34:20+00:00"
     },
     {
       "id": "07632e8a06fb47fc74feb0b5",
@@ -145,17 +233,6 @@
       "publishedAt": "2026-12-26T00:02:20+00:00"
     },
     {
-      "id": "857c62360df39e5225fbc255",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-25T21:15:05+00:00"
-    },
-    {
       "id": "7ac80b80c4e5dc7be6461ff9",
       "title": "Bruce Willis' wife calls for US dementia registry",
       "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
@@ -209,17 +286,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-25T15:00:00+00:00"
-    },
-    {
-      "id": "0c2409069f44bdc66b2c6df1",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-25T14:55:53+00:00"
     },
     {
       "id": "0b9d00d99650a9c0083f9ed5",
@@ -519,17 +585,6 @@
       "publishedAt": "2026-12-24T16:00:00+00:00"
     },
     {
-      "id": "94cf388e514ec3de4759e3d0",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T15:31:12+00:00"
-    },
-    {
       "id": "c57e1298f1f57812fe6a6c2b",
       "title": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding'",
       "summary": "OpenAI's full report on the AI agents who were encouraged to generate \"art\" and pursue relationships makes for a bizarre read.",
@@ -539,17 +594,6 @@
       "country": "us",
       "category": "gaming",
       "publishedAt": "2026-12-24T14:42:17+00:00"
-    },
-    {
-      "id": "e9d10854cbb2b8f9089df2e7",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "source": "BBC World",
-      "country": "uk",
-      "category": "general",
-      "publishedAt": "2026-12-24T14:22:48+00:00"
     },
     {
       "id": "6709cebe59f990686e49ff78",
@@ -693,28 +737,6 @@
       "country": "fr",
       "category": "technology",
       "publishedAt": "2026-12-24T04:00:07+00:00"
-    },
-    {
-      "id": "dad86db3423269b156ba1566",
-      "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
-      "summary": "Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development.",
-      "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-24T01:35:01+00:00"
-    },
-    {
-      "id": "44b7736c5dfcbaa1fd5447a1",
-      "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
-      "summary": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
-      "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
-      "imageUrl": null,
-      "source": "IGN All",
-      "country": "us",
-      "category": "gaming",
-      "publishedAt": "2026-12-23T23:15:34+00:00"
     },
     {
       "id": "7466099e1e468c11d733f125",
